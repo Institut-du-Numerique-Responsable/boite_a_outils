@@ -540,6 +540,26 @@
    "verifie_le": "2026-08-15"
   },
   {
+   "id": "scanner-d-accessibilite-consentlab",
+   "nom": "Scanner d'accessibilité (ConsentLab)",
+   "description": "Premier diagnostic d'accessibilité d'une page web en quelques secondes : score sur 100 et premiers problèmes détectés au regard du RGAA 4 et des WCAG 2.2 AA. Analyse statique d'une seule page, en français, gratuite, sans compte ni adresse e-mail. Ne remplace pas un audit complet.",
+   "url": "https://consentlab.eu/fr/scanner-accessibilite",
+   "theme": "Accessibilité & inclusivité",
+   "domaine": "Front-end",
+   "type": "Outil",
+   "profil": "Tout public/débutant",
+   "cout": "Gratuit",
+   "tags": [
+    "Accessibilité",
+    "RGAA",
+    "WCAG",
+    "Audit"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-04",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "site-web-design-accessible",
    "nom": "Site web \"Design Accessible\"",
    "description": "Ressources pour concevoir des services utiles et utilisables pour toutes et tous. le site inclu également une checklist",
@@ -2074,6 +2094,27 @@
    "ajoute_le": "2024"
   },
   {
+   "id": "eval-impact-ia",
+   "nom": "eval_impact_ia (INR)",
+   "description": "Base de ressources de l'INR pour construire un calculateur d'impact environnemental de l'IA : méthode (ACV) et briques de code réutilisables, pour quatre indicateurs — carbone (gCO₂e), énergie (kWh), eau (L) et ressources abiotiques (gSb eq). Références documentaires et logicielles sélectionnées, proposition de méthodologie, balayage complet dans SOURCES.md. Remplace la référence à Impact'IA (SNCF).",
+   "url": "https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia",
+   "theme": "IA",
+   "domaine": "Back-End",
+   "type": "Outil",
+   "profil": "Informaticien/Expert",
+   "cout": "Gratuit",
+   "tags": [
+    "IA",
+    "Mesure",
+    "Empreinte Carbone",
+    "ACV",
+    "Open Source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-10-31",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "green-claude",
    "nom": "Green Claude",
    "description": "Skill pour Claude Code qui guide vers un code écoconçu, sans commande à retenir. 106 règles d'écoconception couvrant la sobriété numérique, la consommation d'énergie et d'eau, et l'optimisation CPU/GPU, conformes à RGESN 2024 et GR491 — appliquées automatiquement dès que Claude écrit ou relit du code.",
@@ -2130,24 +2171,24 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "eval-impact-ia",
-   "nom": "eval_impact_ia (INR)",
-   "description": "Base de ressources de l'INR pour construire un calculateur d'impact environnemental de l'IA : méthode (ACV) et briques de code réutilisables, pour quatre indicateurs — carbone (gCO₂e), énergie (kWh), eau (L) et ressources abiotiques (gSb eq). Références documentaires et logicielles sélectionnées, proposition de méthodologie, balayage complet dans SOURCES.md. Remplace la référence à Impact'IA (SNCF).",
-   "url": "https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia",
+   "id": "impactbench-mit-media-lab",
+   "nom": "ImpactBench (MIT Media Lab)",
+   "description": "Banc d'essai ouvert du MIT Media Lab qui mesure l'effet des modèles d'IA générative sur le bien-être des personnes : apprentissage et autonomie de pensée, santé mentale, créativité, prise de décision, liens sociaux et dépendance à l'IA. L'explorateur compare les modèles par scénario et par public (adultes, adolescents), et chaque modèle reçoit une « étiquette nutritionnelle » de ses comportements. Interface en anglais.",
+   "url": "https://impactbench.media.mit.edu/explore",
    "theme": "IA",
-   "domaine": "Back-End",
+   "domaine": "Transverse",
    "type": "Outil",
-   "profil": "Informaticien/Expert",
+   "profil": "Tout public/débutant",
    "cout": "Gratuit",
    "tags": [
     "IA",
-    "Mesure",
-    "Empreinte Carbone",
-    "ACV",
-    "Open Source"
+    "Éthique",
+    "Bien-être",
+    "Évaluation",
+    "Recherche"
    ],
    "lien_ok": "ok",
-   "verifie_le": "2026-10-31",
+   "verifie_le": "2026-12-04",
    "ajoute_le": "2026"
   },
   {
@@ -3326,6 +3367,26 @@
    "verifie_le": "2026-08-15"
   },
   {
+   "id": "scanner-de-cookies-consentlab",
+   "nom": "Scanner de cookies (ConsentLab)",
+   "description": "Analyse en ligne les cookies et traceurs qu'une page dépose avant le consentement de l'internaute, avec leurs durées et les traceurs tiers, puis donne un score de conformité RGPD. Gratuit, sans inscription.",
+   "url": "https://consentlab.eu/fr/scanner-cookies",
+   "theme": "Respect de la vie privée, transparence et éthique",
+   "domaine": "Front-end",
+   "type": "Outil",
+   "profil": "Tout public/débutant",
+   "cout": "Gratuit",
+   "tags": [
+    "RGPD",
+    "Cookie",
+    "Data privacy",
+    "CNIL"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-04",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "ublock-origin",
    "nom": "Ublock origin",
    "description": "Bloqueur de publicités gratuit et open-source",
@@ -4306,6 +4367,26 @@
    "verifie_le": "2026-08-15",
    "description_source": "site officiel",
    "ajoute_le": "2024"
+  },
+  {
+   "id": "load-less",
+   "nom": "Load Less",
+   "description": "Extension gratuite pour Chrome et Firefox qui réduit les données transférées par le streaming vidéo : réglages plus sobres appliqués automatiquement sur YouTube, Netflix, Disney+, Prime Video, Twitch ou Vimeo, qualité abaissée quand la vidéo tourne dans un onglet en arrière-plan, lecteurs intégrés chargés seulement au clic sur Lecture. Aucune donnée personnelle collectée.",
+   "url": "https://loadless.org/",
+   "theme": "Sobriété de ses données",
+   "domaine": "Front-end",
+   "type": "Outil",
+   "profil": "Tout public/débutant",
+   "cout": "Gratuit",
+   "tags": [
+    "Sobriété",
+    "Vidéo",
+    "Streaming",
+    "Extension navigateur"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-04",
+   "ajoute_le": "2026"
   },
   {
    "id": "opptimiz",

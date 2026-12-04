@@ -256,6 +256,26 @@
       "verifie_le": "2026-08-15"
     },
     {
+      "id": "impactbench-mit-media-lab",
+      "nom": "ImpactBench (MIT Media Lab)",
+      "description": "Open benchmark van het MIT Media Lab die meet hoe generatieve AI-modellen het welzijn van mensen beïnvloeden: leren en zelfstandig denken, mentale gezondheid, creativiteit, besluitvorming, sociale banden en afhankelijkheid van AI. De verkenner vergelijkt modellen per scenario en per doelgroep (volwassenen, tieners), en elk model krijgt een \"voedingslabel\" van zijn gedrag. Interface in het Engels.",
+      "url": "https://impactbench.media.mit.edu/explore",
+      "theme": "AI",
+      "domaine": "Transversaal",
+      "type": "Hulpmiddel",
+      "profil": "Algemeen publiek / Beginner",
+      "cout": "Gratis",
+      "tags": [
+        "AI",
+        "Ethiek",
+        "Welzijn",
+        "Beoordeling",
+        "Onderzoek"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-04"
+    },
+    {
       "id": "interpretable-machine-learning",
       "nom": "Interpretable Machine Learning",
       "description": "Interactief boek over interpreteerbare machine learning en methoden om te begrijpen hoe modellen voorspellingen doen.",
@@ -3886,6 +3906,25 @@
       "ajoute_le": "2024"
     },
     {
+      "id": "load-less",
+      "nom": "Load Less",
+      "description": "Gratis extensie voor Chrome en Firefox die de gegevens van videostreaming beperkt: ze past automatisch zuinigere instellingen toe op YouTube, Netflix, Disney+, Prime Video, Twitch of Vimeo, verlaagt de kwaliteit wanneer een video in een tabblad op de achtergrond speelt en laadt ingesloten spelers pas bij een klik op Afspelen. Ze verzamelt geen persoonsgegevens.",
+      "url": "https://loadless.org/",
+      "theme": "Datasoberheid",
+      "domaine": "Front-end",
+      "type": "Hulpmiddel",
+      "profil": "Algemeen publiek / Beginner",
+      "cout": "Gratis",
+      "tags": [
+        "Soberheid",
+        "Video",
+        "Streaming",
+        "Browserextensie"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-04"
+    },
+    {
       "id": "opptimiz",
       "nom": "oPPTimiz",
       "description": "PowerPoint-invoegtoepassing van EDF die presentaties verkleint door afbeeldingen te comprimeren en ongebruikte diamodellen te verwijderen. Voegt een groep Duurzame IT toe aan het lint, met een snelkoppeling naar de toegankelijkheidscontrole van Microsoft. Werkt ook vanaf de opdrachtregel en vanuit de Windows Verkenner. GPL-3.0.",
@@ -5126,6 +5165,25 @@
       "verifie_le": "2026-08-15"
     },
     {
+      "id": "scanner-de-cookies-consentlab",
+      "nom": "Scanner de cookies (ConsentLab)",
+      "description": "Analyseert online de cookies en trackers die een pagina plaatst vóór de toestemming van de bezoeker, met hun looptijd en de trackers van derden, en geeft een AVG-conformiteitsscore. Gratis, zonder registratie.",
+      "url": "https://consentlab.eu/fr/scanner-cookies",
+      "theme": "Privacy, transparantie & ethiek",
+      "domaine": "Front-end",
+      "type": "Hulpmiddel",
+      "profil": "Algemeen publiek / Beginner",
+      "cout": "Gratis",
+      "tags": [
+        "AVG",
+        "Cookie",
+        "Gegevensbescherming",
+        "CNIL"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-04"
+    },
+    {
       "id": "ublock-origin",
       "nom": "uBlock Origin",
       "description": "Vrije en opensource-advertentieblokkeerder.",
@@ -5471,6 +5529,25 @@
       ],
       "lien_ok": "ok",
       "verifie_le": "2026-08-15"
+    },
+    {
+      "id": "scanner-d-accessibilite-consentlab",
+      "nom": "Scanner d'accessibilité (ConsentLab)",
+      "description": "Een eerste toegankelijkheidscheck van een webpagina in enkele seconden: een score op 100 en de eerste problemen volgens RGAA 4 en WCAG 2.2 AA. Statische analyse van één pagina, in het Frans, gratis, zonder account of e-mailadres. Vervangt geen volledige audit.",
+      "url": "https://consentlab.eu/fr/scanner-accessibilite",
+      "theme": "Toegankelijkheid & inclusie",
+      "domaine": "Front-end",
+      "type": "Hulpmiddel",
+      "profil": "Algemeen publiek / Beginner",
+      "cout": "Gratis",
+      "tags": [
+        "Toegankelijkheid",
+        "RGAA",
+        "WCAG",
+        "Audit"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-04"
     },
     {
       "id": "tanaguru",
