@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-11-01. 362 ressources.
+Généré le 2026-12-04. 366 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -139,6 +139,10 @@ Site : https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-don
 ### Rgaa
 Référentiel général d'amélioration de l'accessibilité
 Site : https://www.numerique.gouv.fr/offre-accompagnement/reference-accessibilite-rgaa/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/rgaa.html — Type : Documentation — Public : Créateur contenu/Intermédiaire — Accès : Gratuit — Mots-clés : Accessibilité, Référentiel
+
+### Scanner d'accessibilité (ConsentLab)
+Premier diagnostic d'accessibilité d'une page web en quelques secondes : score sur 100 et premiers problèmes détectés au regard du RGAA 4 et des WCAG 2.2 AA. Analyse statique d'une seule page, en français, gratuite, sans compte ni adresse e-mail. Ne remplace pas un audit complet.
+Site : https://consentlab.eu/fr/scanner-accessibilite — Fiche : https://sustainableit-tools.isit-europe.org/outils/scanner-d-accessibilite-consentlab.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Accessibilité, RGAA, WCAG, Audit
 
 ### Site web "Design Accessible"
 Ressources pour concevoir des services utiles et utilisables pour toutes et tous. le site inclu également une checklist
@@ -534,6 +538,10 @@ Site : https://github.com/Institut-du-Numerique-Responsable/green-codex — Fich
 Le Green AI Standard vise à développer une norme et à sensibiliser aux meilleures pratiques environnementales dans la recherche et le développement de l'IA
 Site : https://github.com/daviddao/green-ai — Fiche : https://sustainableit-tools.isit-europe.org/outils/green-ai.html — Type : Documentation — Public : Informaticien/Expert — Mots-clés : IA
 
+### ImpactBench (MIT Media Lab)
+Banc d'essai ouvert du MIT Media Lab qui mesure l'effet des modèles d'IA générative sur le bien-être des personnes : apprentissage et autonomie de pensée, santé mentale, créativité, prise de décision, liens sociaux et dépendance à l'IA. L'explorateur compare les modèles par scénario et par public (adultes, adolescents), et chaque modèle reçoit une « étiquette nutritionnelle » de ses comportements. Interface en anglais.
+Site : https://impactbench.media.mit.edu/explore — Fiche : https://sustainableit-tools.isit-europe.org/outils/impactbench-mit-media-lab.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : IA, Éthique, Bien-être, Évaluation, Recherche
+
 ### Interpretable machine learning
 Un guide pour comprendre les modèles de la boîte noire.
 Site : https://christophm.github.io/interpretable-ml-book/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/interpretable-machine-learning.html — Type : Documentation — Public : Informaticien/Expert — Mots-clés : Référentiel
@@ -720,6 +728,10 @@ Site : https://github.com/LINCnil/pia — Fiche : https://sustainableit-tools.is
 ### Privacy bager
 Privacy Badger permet de bloquer automatiquement les traqueurs invisibles.
 Site : https://privacybadger.org/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/privacy-bager.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Data Privacy, Navigateur, Outils Bureautique
+
+### Scanner de cookies (ConsentLab)
+Analyse en ligne les cookies et traceurs qu'une page dépose avant le consentement de l'internaute, avec leurs durées et les traceurs tiers, puis donne un score de conformité RGPD. Gratuit, sans inscription.
+Site : https://consentlab.eu/fr/scanner-cookies — Fiche : https://sustainableit-tools.isit-europe.org/outils/scanner-de-cookies-consentlab.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : RGPD, Cookie, Data privacy, CNIL
 
 ### Ublock origin
 Bloqueur de publicités gratuit et open-source
@@ -958,6 +970,10 @@ Site : https://digital-cleanup-day.fr/ — Fiche : https://sustainableit-tools.i
 ### Handbrake - conversion & compression de vidéos
 HandBrake is an open-source, GPL-licensed, multiplatform, multithreaded video transcoder.
 Site : https://handbrake.fr/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/handbrake-conversion-compression-de-videos.html — Type : Outil
+
+### Load Less
+Extension gratuite pour Chrome et Firefox qui réduit les données transférées par le streaming vidéo : réglages plus sobres appliqués automatiquement sur YouTube, Netflix, Disney+, Prime Video, Twitch ou Vimeo, qualité abaissée quand la vidéo tourne dans un onglet en arrière-plan, lecteurs intégrés chargés seulement au clic sur Lecture. Aucune donnée personnelle collectée.
+Site : https://loadless.org/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/load-less.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Sobriété, Vidéo, Streaming, Extension navigateur
 
 ### oPPTimiz
 Extension PowerPoint développée par le groupe EDF qui réduit le poids des présentations en compressant les images et en supprimant les masques de diapositives inutilisés. Ajoute un groupe « Numérique responsable » au ruban, avec un raccourci vers le vérificateur d'accessibilité de Microsoft. Fonctionne aussi en ligne de commande et depuis l'explorateur Windows. Licence GPL-3.0.

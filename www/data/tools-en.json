@@ -212,6 +212,26 @@
       "ajoute_le": "2026"
     },
     {
+      "id": "impactbench-mit-media-lab",
+      "nom": "ImpactBench (MIT Media Lab)",
+      "description": "Open benchmark from the MIT Media Lab that measures how generative AI models affect people's well-being: learning and independent thinking, mental health, creativity, decision-making, social connection and dependence on AI. The explorer compares models by scenario and by audience (adults, teens), and each model gets an \"AI nutrition label\" of its behaviours.",
+      "url": "https://impactbench.media.mit.edu/explore",
+      "theme": "AI",
+      "domaine": "Transverse",
+      "type": "Tool",
+      "profil": "General public / Beginner",
+      "cout": "Free",
+      "tags": [
+        "AI",
+        "Ethics",
+        "Well-being",
+        "Assessment",
+        "Research"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-04"
+    },
+    {
       "id": "interpretable-machine-learning",
       "nom": "Interpretable machine learning",
       "description": "A guide to understanding black box models.",
@@ -734,6 +754,25 @@
       ],
       "lien_ok": "ok",
       "verifie_le": "2026-08-15"
+    },
+    {
+      "id": "scanner-d-accessibilite-consentlab",
+      "nom": "Scanner d'accessibilité (ConsentLab)",
+      "description": "A first accessibility check of a web page in a few seconds: a score out of 100 and the first issues found against RGAA 4 and WCAG 2.2 AA. Static analysis of a single page, in French, free, with no account or email address. It does not replace a full audit.",
+      "url": "https://consentlab.eu/fr/scanner-accessibilite",
+      "theme": "Accessibility & inclusion",
+      "domaine": "Front-end",
+      "type": "Tool",
+      "profil": "General public / Beginner",
+      "cout": "Free",
+      "tags": [
+        "Accessibility",
+        "RGAA",
+        "WCAG",
+        "Audit"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-04"
     },
     {
       "id": "tanaguru",
@@ -1724,6 +1763,25 @@
       "lien_ok": "ok",
       "verifie_le": "2026-08-15",
       "ajoute_le": "2024"
+    },
+    {
+      "id": "load-less",
+      "nom": "Load Less",
+      "description": "Free Chrome and Firefox extension that cuts the data transferred by video streaming: it applies leaner settings automatically on YouTube, Netflix, Disney+, Prime Video, Twitch or Vimeo, lowers quality when a video plays in a background tab, and loads embedded players only when you click Play. It collects no personal data.",
+      "url": "https://loadless.org/",
+      "theme": "Data sobriety",
+      "domaine": "Front-end",
+      "type": "Tool",
+      "profil": "General public / Beginner",
+      "cout": "Free",
+      "tags": [
+        "Sobriety",
+        "Video",
+        "Streaming",
+        "Browser extension"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-04"
     },
     {
       "id": "opptimiz",
@@ -4593,6 +4651,25 @@
       ],
       "lien_ok": "ok",
       "verifie_le": "2026-08-15"
+    },
+    {
+      "id": "scanner-de-cookies-consentlab",
+      "nom": "Scanner de cookies (ConsentLab)",
+      "description": "Scans online the cookies and trackers a page sets before the visitor consents, with their lifetimes and the third-party trackers, then gives a GDPR compliance score. Free, no sign-up.",
+      "url": "https://consentlab.eu/fr/scanner-cookies",
+      "theme": "Privacy, transparency & ethics",
+      "domaine": "Front-end",
+      "type": "Tool",
+      "profil": "General public / Beginner",
+      "cout": "Free",
+      "tags": [
+        "GDPR",
+        "Cookie",
+        "Data privacy",
+        "CNIL"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-04"
     },
     {
       "id": "ublock-origin",

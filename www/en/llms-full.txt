@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — full catalogue
 
 Source: https://sustainableit-tools.isit-europe.org/en/ — Institute for Sustainable IT (ISIT).
-Generated on 2026-11-01. 348 resources.
+Generated on 2026-12-04. 352 resources.
 
 ## AI
 
@@ -60,6 +60,10 @@ Website: https://github.com/Institut-du-Numerique-Responsable/green-codex — En
 ### Green-ai
 The Green AI Standard aims to develop a standard and raise awareness of best environmental practices in AI research and development
 Website: https://github.com/daviddao/green-ai — Entry: https://sustainableit-tools.isit-europe.org/en/tools/green-ai.html — Type: Documentation — Audience: IT professional / Expert — Keywords: AI, Artificial Intelligence
+
+### ImpactBench (MIT Media Lab)
+Open benchmark from the MIT Media Lab that measures how generative AI models affect people's well-being: learning and independent thinking, mental health, creativity, decision-making, social connection and dependence on AI. The explorer compares models by scenario and by audience (adults, teens), and each model gets an "AI nutrition label" of its behaviours.
+Website: https://impactbench.media.mit.edu/explore — Entry: https://sustainableit-tools.isit-europe.org/en/tools/impactbench-mit-media-lab.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: AI, Ethics, Well-being, Assessment, Research
 
 ### Interpretable machine learning
 A guide to understanding black box models.
@@ -198,6 +202,10 @@ Website: https://randoma11y.com/ — Entry: https://sustainableit-tools.isit-eur
 ### Rgaa
 General framework for improving accessibility
 Website: https://www.numerique.gouv.fr/offre-accompagnement/reference-accessibilite-rgaa/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/rgaa.html — Type: Documentation — Audience: Content creator / Intermediate — Access: Free — Keywords: Accessibility, Referential
+
+### Scanner d'accessibilité (ConsentLab)
+A first accessibility check of a web page in a few seconds: a score out of 100 and the first issues found against RGAA 4 and WCAG 2.2 AA. Static analysis of a single page, in French, free, with no account or email address. It does not replace a full audit.
+Website: https://consentlab.eu/fr/scanner-accessibilite — Entry: https://sustainableit-tools.isit-europe.org/en/tools/scanner-d-accessibilite-consentlab.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: Accessibility, RGAA, WCAG, Audit
 
 ### Tanaguru
 Tanaguru Engine, check the accessibility level of a page, a site or a purchasing process is done in a few clicks in the application. Tanaguru Engine the first step towards RGAA compliance, it is the open source solution to audit the accessibility of your websites and web applications!
@@ -434,6 +442,10 @@ Website: https://digital-cleanup-day.fr/ — Entry: https://sustainableit-tools.
 ### HandBrake — video conversion and compression
 Open source, GPL-licensed, multiplatform video transcoder for reducing the weight of video files before publication.
 Website: https://handbrake.fr/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/handbrake-video-conversion-and-compression.html — Type: Tool
+
+### Load Less
+Free Chrome and Firefox extension that cuts the data transferred by video streaming: it applies leaner settings automatically on YouTube, Netflix, Disney+, Prime Video, Twitch or Vimeo, lowers quality when a video plays in a background tab, and loads embedded players only when you click Play. It collects no personal data.
+Website: https://loadless.org/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/load-less.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: Sobriety, Video, Streaming, Browser extension
 
 ### oPPTimiz
 PowerPoint add-in developed by EDF that shrinks presentations by compressing images and removing unused slide masters. Adds a Sustainable IT group to the ribbon, with a shortcut to Microsoft's accessibility checker. Also works from the command line and Windows Explorer. GPL-3.0.
@@ -1136,6 +1148,10 @@ Website: https://github.com/LINCnil/pia — Entry: https://sustainableit-tools.i
 ### Privacy bager
 Privacy Badger allows you to automatically block invisible trackers.
 Website: https://privacybadger.org/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/privacy-bager.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: Browser, Data privacy, Office Tool
+
+### Scanner de cookies (ConsentLab)
+Scans online the cookies and trackers a page sets before the visitor consents, with their lifetimes and the third-party trackers, then gives a GDPR compliance score. Free, no sign-up.
+Website: https://consentlab.eu/fr/scanner-cookies — Entry: https://sustainableit-tools.isit-europe.org/en/tools/scanner-de-cookies-consentlab.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: GDPR, Cookie, Data privacy, CNIL
 
 ### Ublock origin
 Free and open-source ad blocker

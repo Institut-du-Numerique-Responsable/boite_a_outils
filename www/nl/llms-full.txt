@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — volledige catalogus
 
 Bron: https://sustainableit-tools.isit-europe.org/nl/ — Institute for Sustainable IT (ISIT).
-Gegenereerd op 2026-11-01. 348 hulpmiddelen.
+Gegenereerd op 2026-12-04. 352 hulpmiddelen.
 
 ## AI
 
@@ -60,6 +60,10 @@ Website: https://github.com/Institut-du-Numerique-Responsable/green-claude — F
 ### Green Codex
 Skill voor Codex die praktijken van duurzame IT toepast op softwareontwikkeling: codeaudit, implementatiereview en architectuurkeuzes getoetst aan RGESN, GR491, Opquast en RGAA. Dekt databasequery's, API-ontwerp, infrastructuurkeuzes en het gebruik van AI-modellen, met op bewijs gebaseerde bevindingen die vastgestelde problemen onderscheiden van aanbevelingen.
 Website: https://github.com/Institut-du-Numerique-Responsable/green-codex — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/green-codex.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Ecodesign, RGESN, Open source
+
+### ImpactBench (MIT Media Lab)
+Open benchmark van het MIT Media Lab die meet hoe generatieve AI-modellen het welzijn van mensen beïnvloeden: leren en zelfstandig denken, mentale gezondheid, creativiteit, besluitvorming, sociale banden en afhankelijkheid van AI. De verkenner vergelijkt modellen per scenario en per doelgroep (volwassenen, tieners), en elk model krijgt een "voedingslabel" van zijn gedrag. Interface in het Engels.
+Website: https://impactbench.media.mit.edu/explore — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/impactbench-mit-media-lab.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: AI, Ethiek, Welzijn, Beoordeling, Onderzoek
 
 ### Interpretable Machine Learning
 Interactief boek over interpreteerbare machine learning en methoden om te begrijpen hoe modellen voorspellingen doen.
@@ -288,6 +292,10 @@ Website: https://digital-cleanup-day.fr/ — Fiche: https://sustainableit-tools.
 ### HandBrake — video conversion and compression
 Opensource-videotranscoder onder GPL-licentie, voor meerdere platformen, om videobestanden lichter te maken vóór publicatie.
 Website: https://handbrake.fr/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/handbrake-video-conversion-and-compression.html — Type: Hulpmiddel
+
+### Load Less
+Gratis extensie voor Chrome en Firefox die de gegevens van videostreaming beperkt: ze past automatisch zuinigere instellingen toe op YouTube, Netflix, Disney+, Prime Video, Twitch of Vimeo, verlaagt de kwaliteit wanneer een video in een tabblad op de achtergrond speelt en laadt ingesloten spelers pas bij een klik op Afspelen. Ze verzamelt geen persoonsgegevens.
+Website: https://loadless.org/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/load-less.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Soberheid, Video, Streaming, Browserextensie
 
 ### oPPTimiz
 PowerPoint-invoegtoepassing van EDF die presentaties verkleint door afbeeldingen te comprimeren en ongebruikte diamodellen te verwijderen. Voegt een groep Duurzame IT toe aan het lint, met een snelkoppeling naar de toegankelijkheidscontrole van Microsoft. Werkt ook vanaf de opdrachtregel en vanuit de Windows Verkenner. GPL-3.0.
@@ -985,6 +993,10 @@ Website: https://github.com/LINCnil/pia — Fiche: https://sustainableit-tools.i
 Privacy Badger blokkeert automatisch onzichtbare trackers.
 Website: https://privacybadger.org/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/privacy-bager.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Browser, Gegevensbescherming, Kantoorhulpmiddel
 
+### Scanner de cookies (ConsentLab)
+Analyseert online de cookies en trackers die een pagina plaatst vóór de toestemming van de bezoeker, met hun looptijd en de trackers van derden, en geeft een AVG-conformiteitsscore. Gratis, zonder registratie.
+Website: https://consentlab.eu/fr/scanner-cookies — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/scanner-de-cookies-consentlab.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: AVG, Cookie, Gegevensbescherming, CNIL
+
 ### uBlock Origin
 Vrije en opensource-advertentieblokkeerder.
 Website: https://ublockorigin.com/fr — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/ublock-origin.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Trefwoorden: Reclame blokkeren, Kantoorautomatisering, Eindapparatuur
@@ -1156,6 +1168,10 @@ Website: https://randoma11y.com/ — Fiche: https://sustainableit-tools.isit-eur
 ### RGAA
 Algemeen referentiekader voor de verbetering van de toegankelijkheid.
 Website: https://www.numerique.gouv.fr/offre-accompagnement/reference-accessibilite-rgaa/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/rgaa.html — Type: Documentatie — Doelgroep: Contentmaker / Gemiddeld — Toegang: Gratis — Trefwoorden: Toegankelijkheid, Referentiekader
+
+### Scanner d'accessibilité (ConsentLab)
+Een eerste toegankelijkheidscheck van een webpagina in enkele seconden: een score op 100 en de eerste problemen volgens RGAA 4 en WCAG 2.2 AA. Statische analyse van één pagina, in het Frans, gratis, zonder account of e-mailadres. Vervangt geen volledige audit.
+Website: https://consentlab.eu/fr/scanner-accessibilite — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/scanner-d-accessibilite-consentlab.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Toegankelijkheid, RGAA, WCAG, Audit
 
 ### Tanaguru
 Met Tanaguru Engine controleert u in enkele klikken het toegankelijkheidsniveau van een pagina, een site of een aankoopproces. Het is de eerste stap naar RGAA-conformiteit en de opensource-oplossing om de toegankelijkheid van uw websites en webtoepassingen te auditen.

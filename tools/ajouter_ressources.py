@@ -162,22 +162,6 @@ NOUVELLES = [
         "cout": "Gratuit",
         "tags": ["IA", "Mesure", "Empreinte Carbone", "Open Source"],
     },
-    {
-        "nom": "Impact'IA (SNCF)",
-        "description": "Calculateur d'empreinte environnementale des grands modèles de langage, "
-                       "accompagné d'un document de méthodologie détaillé. Couvre 30 modèles "
-                       "d'IA générative de Google, Anthropic, OpenAI et Mistral, et restitue "
-                       "émissions de gaz à effet de serre, consommation d'eau et d'électricité "
-                       "par token, avec une vue cycle de vie et des bonnes pratiques de "
-                       "réduction. Fruit d'un an de travail conjoint SNCF, Resilio et Wavestone.",
-        "url": "https://github.com/SNCFdevelopers/ImpactIA",
-        "theme": "IA",
-        "domaine": "Back-End",
-        "type": "Outil",
-        "profil": "Informaticien/Expert",
-        "cout": "Gratuit",
-        "tags": ["IA", "Mesure", "Empreinte Carbone", "ACV", "Open Source"],
-    },
     # --- Sobriété des documents bureautiques --------------------------------
     {
         "nom": "oPPTimiz",
@@ -492,6 +476,65 @@ NOUVELLES = [
         "profil": "Créateur contenu/Intermédiaire",
         "cout": "Gratuit",
         "tags": ["Accessibilité", "Design", "Contraste", "Couleur", "RGAA"],
+    },
+    # --- Propositions reçues via contact@ (septembre et décembre 2026) -------
+    {
+        "nom": "Load Less",
+        "description": "Extension gratuite pour Chrome et Firefox qui réduit les données transférées "
+                       "par le streaming vidéo : réglages plus sobres appliqués automatiquement sur "
+                       "YouTube, Netflix, Disney+, Prime Video, Twitch ou Vimeo, qualité abaissée "
+                       "quand la vidéo tourne dans un onglet en arrière-plan, lecteurs intégrés "
+                       "chargés seulement au clic sur Lecture. Aucune donnée personnelle collectée.",
+        "url": "https://loadless.org/",
+        "theme": "Sobriété de ses données",
+        "domaine": "Front-end",
+        "type": "Outil",
+        "profil": "Tout public/débutant",
+        "cout": "Gratuit",
+        "tags": ["Sobriété", "Vidéo", "Streaming", "Extension navigateur"],
+    },
+    {
+        "nom": "Scanner d'accessibilité (ConsentLab)",
+        "description": "Premier diagnostic d'accessibilité d'une page web en quelques secondes : "
+                       "score sur 100 et premiers problèmes détectés au regard du RGAA 4 et des "
+                       "WCAG 2.2 AA. Analyse statique d'une seule page, en français, gratuite, sans "
+                       "compte ni adresse e-mail. Ne remplace pas un audit complet.",
+        "url": "https://consentlab.eu/fr/scanner-accessibilite",
+        "theme": "Accessibilité & inclusivité",
+        "domaine": "Front-end",
+        "type": "Outil",
+        "profil": "Tout public/débutant",
+        "cout": "Gratuit",
+        "tags": ["Accessibilité", "RGAA", "WCAG", "Audit"],
+    },
+    {
+        "nom": "Scanner de cookies (ConsentLab)",
+        "description": "Analyse en ligne les cookies et traceurs qu'une page dépose avant le "
+                       "consentement de l'internaute, avec leurs durées et les traceurs tiers, puis "
+                       "donne un score de conformité RGPD. Gratuit, sans inscription.",
+        "url": "https://consentlab.eu/fr/scanner-cookies",
+        "theme": "Respect de la vie privée, transparence et éthique",
+        "domaine": "Front-end",
+        "type": "Outil",
+        "profil": "Tout public/débutant",
+        "cout": "Gratuit",
+        "tags": ["RGPD", "Cookie", "Data privacy", "CNIL"],
+    },
+    {
+        "nom": "ImpactBench (MIT Media Lab)",
+        "description": "Banc d'essai ouvert du MIT Media Lab qui mesure l'effet des modèles d'IA "
+                       "générative sur le bien-être des personnes : apprentissage et autonomie de "
+                       "pensée, santé mentale, créativité, prise de décision, liens sociaux et "
+                       "dépendance à l'IA. L'explorateur compare les modèles par scénario et par "
+                       "public (adultes, adolescents), et chaque modèle reçoit une « étiquette "
+                       "nutritionnelle » de ses comportements. Interface en anglais.",
+        "url": "https://impactbench.media.mit.edu/explore",
+        "theme": "IA",
+        "domaine": "Transverse",
+        "type": "Outil",
+        "profil": "Tout public/débutant",
+        "cout": "Gratuit",
+        "tags": ["IA", "Éthique", "Bien-être", "Évaluation", "Recherche"],
     },
 ]
 
