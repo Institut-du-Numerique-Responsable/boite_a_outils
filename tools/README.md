@@ -111,6 +111,24 @@ Publicité (site de jeu indonésien) et `negaoctet.org`, écarté avant ajout.
 Les signalements à un seul motif sont surtout des produits renommés (Contrast Ratio,
 Electricity Maps, Solidarité Numérique) : à lire, pas à retirer machinalement.
 
+## Signaler les nouvelles pages aux moteurs (IndexNow)
+
+Bing, Yandex, Seznam et Naver acceptent IndexNow. Après une mise en ligne, envoyez-leur
+les URL nouvelles ou modifiées :
+
+```bash
+curl -s -A "Mozilla/5.0" -H "Content-Type: application/json; charset=utf-8" \
+  https://api.indexnow.org/indexnow -d '{
+  "host": "sustainableit-tools.isit-europe.org",
+  "key": "11977888bfca69d02516dd4afdda740d",
+  "keyLocation": "https://sustainableit-tools.isit-europe.org/11977888bfca69d02516dd4afdda740d.txt",
+  "urlList": ["https://sustainableit-tools.isit-europe.org/outils/<id>.html"]
+}'
+```
+
+Le fichier `www/11977888bfca69d02516dd4afdda740d.txt` prouve que le site détient la clé : ne le supprimez pas.
+Google n'utilise pas IndexNow. Pour lui, soumettez le sitemap dans Search Console.
+
 ## Vérifier la cohérence SEO
 
 ```bash
