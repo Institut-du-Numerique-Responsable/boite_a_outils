@@ -135,6 +135,11 @@ LANGUES["en"]["published"] = True
 LANGUES["nl"]["published"] = True
 
 
+# Libellés des catalogues fr, en et nl : un libellé oublié ici prive les fiches
+# de cette langue du type SoftwareApplication ou de leur offre gratuite.
+TYPES_OUTIL = ("Outil", "Tool", "Hulpmiddel")
+COUTS_GRATUITS = ("Gratuit", "Free", "Gratis")
+
 def selecteur_langues(lang, profondeur, page_url=None):
     """Sélecteur de langue replié par défaut.
 
@@ -215,7 +220,7 @@ def entete(lang, conf, titre, description, canonique, profondeur):
         lien_nav(url, libelle)
         for url, libelle in conf["nav"]
     )
-    logo = "logo-inr.svg" if lang == "fr" else "logo-isit.png"
+    logo = "inr-logo-horizontal-couleur.svg" if lang == "fr" else "logo-isit.png"
     logo_alt = ""
     nom_institut = ("Institut du Numérique Responsable" if lang == "fr"
                     else "Institute for Sustainable IT")
@@ -449,7 +454,7 @@ def page_outil(outil, voisines, conf, lang, url_page, url_theme):
 
 
 def jsonld_outil(outil, url_page, url_theme, conf, lang):
-    type_schema = "SoftwareApplication" if outil.get("type") == "Outil" else "CreativeWork"
+    type_schema = "SoftwareApplication" if outil.get("type") in TYPES_OUTIL else "CreativeWork"
     fiche = {
         "@type": type_schema,
         "name": outil["nom"],
@@ -462,7 +467,7 @@ def jsonld_outil(outil, url_page, url_theme, conf, lang):
     if outil.get("url"):
         fiche["sameAs"] = outil["url"]
         fiche["installUrl" if type_schema == "SoftwareApplication" else "mainEntityOfPage"] = outil["url"]
-    if outil.get("cout") in ("Gratuit", "Free"):
+    if outil.get("cout") in COUTS_GRATUITS:
         fiche["offers"] = {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}
     if outil.get("tags"):
         fiche["keywords"] = ", ".join(outil["tags"])
@@ -508,7 +513,7 @@ def jsonld_theme(theme, outils, url_page, lang):
             element["item"]["description"] = outil["description"][:300]
         if outil.get("url"):
             element["item"]["url"] = outil["url"]
-        if outil.get("cout") in ("Gratuit", "Free"):
+        if outil.get("cout") in COUTS_GRATUITS:
             element["item"]["offers"] = {"@type": "Offer", "price": "0",
                                          "priceCurrency": "EUR"}
         elements.append(element)
@@ -547,7 +552,7 @@ def jsonld_accueil(nombre, lang, url):
                         "checked by the ISIT."),
         "publisher": {"@type": "Organization", "name": nom_institut,
                       "url": "https://institutnr.org",
-                        "logo": DOMAINE + "/assets/" + ("logo-inr.svg" if lang == "fr" else "logo-isit.png")},
+                        "logo": DOMAINE + "/assets/" + ("inr-logo-horizontal-couleur.svg" if lang == "fr" else "logo-isit.png")},
         "potentialAction": {
             "@type": "SearchAction",
             "target": {"@type": "EntryPoint", "urlTemplate": url + "?q={search_term_string}"},

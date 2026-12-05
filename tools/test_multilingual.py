@@ -34,11 +34,21 @@ class LocaleRegistryTests(unittest.TestCase):
         for code in ("es", "de"):
             data = __import__("json").loads((root / f"tools-{code}.json").read_text(encoding="utf-8"))
             self.assertEqual(data, {"outils": []})
-        nl = __import__("json").loads((root / "tools-nl.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(nl["outils"]), 341)
+        # Le catalogue NL traduit les mêmes ressources que le catalogue anglais.
+        ids = {}
+        for code in ("en", "nl"):
+            data = __import__("json").loads((root / f"tools-{code}.json").read_text(encoding="utf-8"))
+            ids[code] = {outil["id"] for outil in data["outils"]}
+        self.assertTrue(ids["nl"])
+        self.assertEqual(ids["nl"], ids["en"])
 
     def test_validator_accepts_any_configured_locale_path(self):
-        self.assertEqual(len(list(pages_for("nl"))), 356)
+        root = Path(__file__).parent.parent / "www"
+        nl = __import__("json").loads((root / "data" / "tools-nl.json").read_text(encoding="utf-8"))
+        pages = {page.stem for page in pages_for("nl")}
+        # Une fiche par ressource, plus les pages de thème et leur sommaire.
+        self.assertTrue({outil["id"] for outil in nl["outils"]} <= pages)
+        self.assertIn("index", pages)
 
     def test_data_validator_discovers_all_configured_catalogues(self):
         self.assertEqual(locales_a_verifier(), ("fr", "en", "nl", "es", "de"))
@@ -49,7 +59,9 @@ class LocaleRegistryTests(unittest.TestCase):
         self.assertIn('lang="en"', markup)
         self.assertIn('aria-current="true"', markup)
         self.assertIn('lang="nl"', markup)
-        self.assertIn('aria-disabled="true"', markup)
+        # Les locales prévues mais non publiées (es, de) n'apparaissent pas.
+        self.assertNotIn('lang="es"', markup)
+        self.assertNotIn('lang="de"', markup)
 
     def test_generated_pages_have_a_self_canonical_and_language_links(self):
         page = Path(__file__).parent.parent / "www" / "outils" / "42u.html"
@@ -60,15 +72,15 @@ class LocaleRegistryTests(unittest.TestCase):
         english = (Path(__file__).parent.parent / "www" / "en" / "tools" / "42u.html").read_text(encoding="utf-8")
         self.assertIn('hreflang="x-default" href="https://sustainableit-tools.isit-europe.org/langues/"', english)
         self.assertIn('href="../../outils/42u.html" lang="fr"', english)
-        self.assertIn("(coming soon)", english)
+        self.assertIn('href="../../nl/tools/42u.html" lang="nl"', english)
         theme = (Path(__file__).parent.parent / "www" / "themes" / "evaluation-et-mesure.html").read_text(encoding="utf-8")
         self.assertIn('hreflang="en"', theme)
 
     def test_branding_uses_inr_only_in_french(self):
         root = Path(__file__).parent.parent / "www"
-        self.assertIn('src="../../assets/logo-isit.svg" alt=""',
+        self.assertIn('src="../../assets/logo-isit.png" alt=""',
                       (root / "en" / "tools" / "42u.html").read_text(encoding="utf-8"))
-        self.assertIn('src="../assets/logo-inr.svg"',
+        self.assertIn('src="../assets/inr-logo-horizontal-couleur.svg"',
                       (root / "outils" / "42u.html").read_text(encoding="utf-8"))
 
     def test_non_french_pages_use_isit_name(self):

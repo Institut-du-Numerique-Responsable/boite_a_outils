@@ -1835,6 +1835,27 @@
       "ajoute_le": "2024"
     },
     {
+      "id": "bw-camera",
+      "nom": "BW Camera",
+      "description": "Black-and-white virtual camera for Linux, based on V4L2 loopback: it strips colour from the webcam stream before it reaches Teams, Chrome, Zoom or OBS. The encoder then compresses the chroma information to almost nothing, which cuts network bandwidth and encoding load during video calls. CC BY-SA 4.0 licence.",
+      "url": "https://institut-du-numerique-responsable.github.io/bw_camera/",
+      "theme": "Energy & resource management",
+      "domaine": "",
+      "type": "Tool",
+      "profil": "IT professional / Expert",
+      "cout": "Free",
+      "tags": [
+        "Video conferencing",
+        "Energy",
+        "Sobriety",
+        "Open Source",
+        "ISIT"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
+      "ajoute_le": "2026"
+    },
+    {
       "id": "carbon-aware-sdk-green-software-foundation",
       "nom": "Carbon Aware SDK (Green Software Foundation)",
       "description": "Development kit that lets an application shift its workloads to the times or regions where electricity is least carbon-intensive. Moves from measurement to action without changing the architecture.",
@@ -3687,7 +3708,7 @@
       "id": "perf-sentinel",
       "nom": "perf-sentinel",
       "description": "Open source analyser detecting performance anti-patterns across several languages and scoring them with carbon awareness. Written in Rust under AGPL-3.0, it plugs into the development pipeline so software sobriety is treated as an ordinary quality defect.",
-      "url": "https://github.com/robintra/perf-sentinel",
+      "url": "https://github.com/Institut-du-Numerique-Responsable/perf-sentinel",
       "theme": "Measurement & assessment",
       "domaine": "Back-end",
       "type": "Tool",
@@ -3707,7 +3728,7 @@
       "id": "perfsentinelhub",
       "nom": "PerfSentinelHub",
       "description": "Companion service to perf-sentinel: centralises findings from several instances and exposes them to IDE extensions through a single endpoint, retained for 180 days by default. Pre-1.0, with no stable release published to date.",
-      "url": "https://github.com/robintra/PerfSentinelHub",
+      "url": "https://github.com/Institut-du-Numerique-Responsable/PerfSentinelHub",
       "theme": "Measurement & assessment",
       "domaine": "Back-end",
       "type": "Tool",
@@ -4287,6 +4308,26 @@
       "verifie_le": "2026-08-15"
     },
     {
+      "id": "guide-de-maturite-numerique-responsable-des-parties-prenantes",
+      "nom": "Stakeholder Sustainable IT maturity guide",
+      "description": "ISIT guide for assessing and improving the Sustainable IT maturity of suppliers, service providers and partners: ten families of criteria, 48 open questions and a weighted grid. Available as a website, a PDF, an Excel evaluation grid and questionnaire, and open JSON and CSV data, in French and English. CC BY-SA 4.0 licence.",
+      "url": "https://institut-du-numerique-responsable.github.io/guide-maturite-parties-prenantes/",
+      "theme": "Organisational roadmap",
+      "domaine": "Strategy",
+      "type": "Guide / Framework",
+      "profil": "Content creator / Intermediate",
+      "cout": "Free",
+      "tags": [
+        "Procurement",
+        "Self-assessment",
+        "Roadmap",
+        "ISIT"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
+      "ajoute_le": "2026"
+    },
+    {
       "id": "study-rebound-effects-of-remote-work",
       "nom": "Study: rebound effects of remote work",
       "description": "Field study across 26 French organisations totalling 350,000 employees, plus three focus groups, measuring the rebound effects that offset the expected savings of remote work.",
@@ -4355,6 +4396,26 @@
       ],
       "lien_ok": "ok",
       "verifie_le": "2026-08-15",
+      "ajoute_le": "2026"
+    },
+    {
+      "id": "clausier-numerique-responsable",
+      "nom": "Sustainable IT procurement clauses (Clausier NR)",
+      "description": "Library of 102 model clauses, coordinated by ISIT and the French Tech Corporate Community, for building Sustainable IT into the procurement of hardware, cloud, software, services and AI. RFI and RFP questionnaires to assess bidders, and requirements for tender specifications or the contract, each in a Must have and a Nice to have version. Version 2.0 as a PDF and an Excel workbook, in French, under CC BY 4.0.",
+      "url": "https://institutnr.org/clausier-numerique-ecoresponsable",
+      "theme": "Organisational roadmap",
+      "domaine": "Strategy",
+      "type": "Guide / Framework",
+      "profil": "Content creator / Intermediate",
+      "cout": "Free",
+      "tags": [
+        "Procurement",
+        "Roadmap",
+        "Public sector",
+        "ISIT"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
       "ajoute_le": "2026"
     },
     {
@@ -5903,7 +5964,7 @@
       "id": "skill-nr",
       "nom": "Skill NR",
       "description": "Eco-design rules (RGESN, GR491, Opquast, RGAA) ported to 11 AI coding assistants — Claude Code, Continue, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Mistral Vibe, Kilo, Codex, Kimi, ChatGPT — across 13 languages. Translates these French sustainability frameworks into actionable rules: real-time suggestions while writing code, and after-the-fact review by specialised agents that cite the exact compliance criterion.",
-      "url": "https://github.com/Institut-du-Numerique-Responsable/skill-nr",
+      "url": "https://github.com/Institut-du-Numerique-Responsable/green-skill",
       "theme": "AI",
       "domaine": "Transverse",
       "type": "Tool",
@@ -5940,6 +6001,27 @@
       "ajoute_le": "2026"
     },
     {
+      "id": "energy-languages-edition-inr",
+      "nom": "Energy Languages (ISIT edition)",
+      "description": "ISIT-maintained edition of Green Software Lab's Energy Languages benchmark, which compares the energy use of programming languages. It fixes the RAPL measurement runner, adds a Python 3 orchestrator and tests, and publishes every historical series with documented limitations: read energy, runtime and power together. It is not a new scientific validation of the ranking. MIT licence.",
+      "url": "https://institut-du-numerique-responsable.github.io/Energy-Languages/",
+      "theme": "Energy & resource management",
+      "domaine": "Back-end",
+      "type": "Tool",
+      "profil": "IT professional / Expert",
+      "cout": "Free",
+      "tags": [
+        "Energy",
+        "Programming",
+        "Measurement",
+        "Open Source",
+        "ISIT"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
+      "ajoute_le": "2026"
+    },
+    {
       "id": "nr-analysis-cli",
       "nom": "nr-analysis-cli",
       "description": "A Node.js CLI that audits web pages for eco-design and accessibility. Reproduces the GreenIT-Analysis Chrome extension via Puppeteer/Chromium to compute environmental metrics (CO₂ emissions, water use, EcoIndex score) and check compliance with best practices across sobriety, accessibility, cybersecurity and server performance.",
@@ -5957,6 +6039,46 @@
       ],
       "lien_ok": "ok",
       "verifie_le": "2026-09-07",
+      "ajoute_le": "2026"
+    },
+    {
+      "id": "perf-sentinel-pour-claude-code",
+      "nom": "Perf Sentinel for Claude Code",
+      "description": "Claude Code plugin that adds two skills to Perf Sentinel. The first writes performance integration tests from the current diff and wires them into CI, to catch N+1 queries and redundant or slow I/O before production. The second ranks the findings reported by PerfSentinelHub by avoidable I/O and helps fix them. Apache-2.0 licence.",
+      "url": "https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude",
+      "theme": "Measurement & assessment",
+      "domaine": "Back-end",
+      "type": "Tool",
+      "profil": "IT professional / Expert",
+      "cout": "Free",
+      "tags": [
+        "AI",
+        "Measurement",
+        "Software quality",
+        "Open Source"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
+      "ajoute_le": "2026"
+    },
+    {
+      "id": "perf-sentinel-simulation-lab",
+      "nom": "Perf Sentinel Simulation Lab",
+      "description": "Local Kubernetes lab (k3d) that validates perf-sentinel against simulated but realistic infrastructure: an OpenTelemetry, Tempo, Prometheus and Grafana observability stack, and eighteen services built to reproduce twelve classes of performance anti-patterns across many stacks (Java, .NET, Go, Node, Python, PHP, Ruby, Rust). k6 scenarios check that each anti-pattern is detected. AGPL-3.0 licence.",
+      "url": "https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-simulation-lab",
+      "theme": "Measurement & assessment",
+      "domaine": "Back-end",
+      "type": "Tool",
+      "profil": "IT professional / Expert",
+      "cout": "Free",
+      "tags": [
+        "Measurement",
+        "Software quality",
+        "Cloud",
+        "Open Source"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
       "ajoute_le": "2026"
     },
     {
@@ -5996,6 +6118,27 @@
       ],
       "lien_ok": "ok",
       "verifie_le": "2026-09-07",
+      "ajoute_le": "2026"
+    },
+    {
+      "id": "green-vibe",
+      "nom": "Green Vibe",
+      "description": "Sustainable IT plugin for Mistral Vibe, in Agent Plugins 1.0 format: 312 rules covering Green IT, IT for Green, IT for Social, Social for IT and token sobriety. The agent applies these rules while it writes code, runs a deterministic audit and produces a teaching report. By ISIT.",
+      "url": "https://github.com/Institut-du-Numerique-Responsable/green-vibe",
+      "theme": "AI",
+      "domaine": "Transverse",
+      "type": "Tool",
+      "profil": "IT professional / Expert",
+      "cout": "Free",
+      "tags": [
+        "AI",
+        "Eco-design",
+        "Accessibility",
+        "Open Source",
+        "ISIT"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
       "ajoute_le": "2026"
     },
     {

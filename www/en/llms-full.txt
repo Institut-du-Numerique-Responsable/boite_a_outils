@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — full catalogue
 
 Source: https://sustainableit-tools.isit-europe.org/en/ — Institute for Sustainable IT (ISIT).
-Generated on 2026-12-04. 352 resources.
+Generated on 2026-12-05. 359 resources.
 
 ## AI
 
@@ -57,6 +57,10 @@ Website: https://github.com/Institut-du-Numerique-Responsable/green-claude — E
 A skill for Codex that applies Green IT and responsible digital practices to software development. Draws on RGESN, GR491, Opquast and RGAA to audit code, review implementations and inform architecture choices — from database queries and API design to infrastructure and AI model usage — with evidence-based findings that separate observed issues from recommendations.
 Website: https://github.com/Institut-du-Numerique-Responsable/green-codex — Entry: https://sustainableit-tools.isit-europe.org/en/tools/green-codex.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: AI, Eco-design, RGESN, Open Source
 
+### Green Vibe
+Sustainable IT plugin for Mistral Vibe, in Agent Plugins 1.0 format: 312 rules covering Green IT, IT for Green, IT for Social, Social for IT and token sobriety. The agent applies these rules while it writes code, runs a deterministic audit and produces a teaching report. By ISIT.
+Website: https://github.com/Institut-du-Numerique-Responsable/green-vibe — Entry: https://sustainableit-tools.isit-europe.org/en/tools/green-vibe.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: AI, Eco-design, Accessibility, Open Source, ISIT
+
 ### Green-ai
 The Green AI Standard aims to develop a standard and raise awareness of best environmental practices in AI research and development
 Website: https://github.com/daviddao/green-ai — Entry: https://sustainableit-tools.isit-europe.org/en/tools/green-ai.html — Type: Documentation — Audience: IT professional / Expert — Keywords: AI, Artificial Intelligence
@@ -83,7 +87,7 @@ Website: https://www.academie-nr.org/mooc-ia/fr/index.html — Entry: https://su
 
 ### Skill NR
 Eco-design rules (RGESN, GR491, Opquast, RGAA) ported to 11 AI coding assistants — Claude Code, Continue, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Mistral Vibe, Kilo, Codex, Kimi, ChatGPT — across 13 languages. Translates these French sustainability frameworks into actionable rules: real-time suggestions while writing code, and after-the-fact review by specialised agents that cite the exact compliance criterion.
-Website: https://github.com/Institut-du-Numerique-Responsable/skill-nr — Entry: https://sustainableit-tools.isit-europe.org/en/tools/skill-nr.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: AI, Eco-design, RGESN, Open Source
+Website: https://github.com/Institut-du-Numerique-Responsable/green-skill — Entry: https://sustainableit-tools.isit-europe.org/en/tools/skill-nr.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: AI, Eco-design, RGESN, Open Source
 
 ### Tfjs-models
 This repository hosts a set of pre-trained models that have been ported to TensorFlow.js. The templates are hosted on NPM and unpkg so they can be used in any out-of-the-box project. They can be used directly or in a transfer learning setting with TensorFlow.js.
@@ -461,6 +465,10 @@ Website: https://www.sami.eco/blog/empreinte-carbone-email — Entry: https://su
 
 ## Energy & resource management
 
+### BW Camera
+Black-and-white virtual camera for Linux, based on V4L2 loopback: it strips colour from the webcam stream before it reaches Teams, Chrome, Zoom or OBS. The encoder then compresses the chroma information to almost nothing, which cuts network bandwidth and encoding load during video calls. CC BY-SA 4.0 licence.
+Website: https://institut-du-numerique-responsable.github.io/bw_camera/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/bw-camera.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: Video conferencing, Energy, Sobriety, Open Source, ISIT
+
 ### Carbon Aware SDK (Green Software Foundation)
 Development kit that lets an application shift its workloads to the times or regions where electricity is least carbon-intensive. Moves from measurement to action without changing the architecture.
 Website: https://github.com/Green-Software-Foundation/carbon-aware-sdk — Entry: https://sustainableit-tools.isit-europe.org/en/tools/carbon-aware-sdk-green-software-foundation.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: Energy, Cloud, Open source
@@ -490,6 +498,10 @@ Website: https://greenit-switzerland.ch/de/evaluation-cc/?lang=fr — Entry: htt
 ### Energy languages
 Used to assess energy consumption according to programming languages.
 Website: https://github.com/greensoftwarelab/Energy-Languages — Entry: https://sustainableit-tools.isit-europe.org/en/tools/energy-languages.html — Type: Documentation — Audience: IT professional / Expert — Keywords: Repository
+
+### Energy Languages (ISIT edition)
+ISIT-maintained edition of Green Software Lab's Energy Languages benchmark, which compares the energy use of programming languages. It fixes the RAPL measurement runner, adds a Python 3 orchestrator and tests, and publishes every historical series with documented limitations: read energy, runtime and power together. It is not a new scientific validation of the ranking. MIT licence.
+Website: https://institut-du-numerique-responsable.github.io/Energy-Languages/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/energy-languages-edition-inr.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: Energy, Programming, Measurement, Open Source, ISIT
 
 ### Energy meter logger
 Records energy data on a Raspberry Pi and allows you to plot graphs of your energy consumption.
@@ -921,13 +933,21 @@ Website: https://www.numerik-ea.fr/ — Entry: https://sustainableit-tools.isit-
 openLCA is open source LCA software that can be used for professional ecological, social and economic life cycle assessments. Among others, openLCA can be used for LCA, carbon and water footprints, eco-design, environmental product declarations, life cycle cost and social life cycle analysis.
 Website: https://www.openlca.org/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/openlca.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: LCA software
 
+### Perf Sentinel for Claude Code
+Claude Code plugin that adds two skills to Perf Sentinel. The first writes performance integration tests from the current diff and wires them into CI, to catch N+1 queries and redundant or slow I/O before production. The second ranks the findings reported by PerfSentinelHub by avoidable I/O and helps fix them. Apache-2.0 licence.
+Website: https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude — Entry: https://sustainableit-tools.isit-europe.org/en/tools/perf-sentinel-pour-claude-code.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: AI, Measurement, Software quality, Open Source
+
+### Perf Sentinel Simulation Lab
+Local Kubernetes lab (k3d) that validates perf-sentinel against simulated but realistic infrastructure: an OpenTelemetry, Tempo, Prometheus and Grafana observability stack, and eighteen services built to reproduce twelve classes of performance anti-patterns across many stacks (Java, .NET, Go, Node, Python, PHP, Ruby, Rust). k6 scenarios check that each anti-pattern is detected. AGPL-3.0 licence.
+Website: https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-simulation-lab — Entry: https://sustainableit-tools.isit-europe.org/en/tools/perf-sentinel-simulation-lab.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: Measurement, Software quality, Cloud, Open Source
+
 ### perf-sentinel
 Open source analyser detecting performance anti-patterns across several languages and scoring them with carbon awareness. Written in Rust under AGPL-3.0, it plugs into the development pipeline so software sobriety is treated as an ordinary quality defect.
-Website: https://github.com/robintra/perf-sentinel — Entry: https://sustainableit-tools.isit-europe.org/en/tools/perf-sentinel.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: Measurement, Open source, Software quality, Carbon footprint
+Website: https://github.com/Institut-du-Numerique-Responsable/perf-sentinel — Entry: https://sustainableit-tools.isit-europe.org/en/tools/perf-sentinel.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: Measurement, Open source, Software quality, Carbon footprint
 
 ### PerfSentinelHub
 Companion service to perf-sentinel: centralises findings from several instances and exposes them to IDE extensions through a single endpoint, retained for 180 days by default. Pre-1.0, with no stable release published to date.
-Website: https://github.com/robintra/PerfSentinelHub — Entry: https://sustainableit-tools.isit-europe.org/en/tools/perfsentinelhub.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: Measurement, Open source, Software quality
+Website: https://github.com/Institut-du-Numerique-Responsable/PerfSentinelHub — Entry: https://sustainableit-tools.isit-europe.org/en/tools/perfsentinelhub.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: Measurement, Open source, Software quality
 
 ### Pingdom
 Pingdom offers website availability and performance analysis: monitoring website availability, performance, and interactions.
@@ -1063,6 +1083,10 @@ Website: https://pop-coe.eu/partners/tools — Entry: https://sustainableit-tool
 Research Software Management Plan Template
 Website: https://www.france-grilles.fr/wp-content/uploads/2018/04/ModeleSMP_PRESOFTV3.2.pdf — Entry: https://sustainableit-tools.isit-europe.org/en/tools/presoft.html — Type: Guide / Framework — Keywords: Management plan, Software management plan
 
+### Stakeholder Sustainable IT maturity guide
+ISIT guide for assessing and improving the Sustainable IT maturity of suppliers, service providers and partners: ten families of criteria, 48 open questions and a weighted grid. Available as a website, a PDF, an Excel evaluation grid and questionnaire, and open JSON and CSV data, in French and English. CC BY-SA 4.0 licence.
+Website: https://institut-du-numerique-responsable.github.io/guide-maturite-parties-prenantes/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/guide-de-maturite-numerique-responsable-des-parties-prenantes.html — Type: Guide / Framework — Audience: Content creator / Intermediate — Access: Free — Keywords: Procurement, Self-assessment, Roadmap, ISIT
+
 ### Study: rebound effects of remote work
 Field study across 26 French organisations totalling 350,000 employees, plus three focus groups, measuring the rebound effects that offset the expected savings of remote work.
 Website: https://librairie.ademe.fr/mobilite-et-transport/3776-caracterisation-des-effets-rebond-induits-par-le-teletravail.html — Entry: https://sustainableit-tools.isit-europe.org/en/tools/study-rebound-effects-of-remote-work.html — Type: Study
@@ -1078,6 +1102,10 @@ Website: https://charter.isit-europe.org/?lang=fr_FR — Entry: https://sustaina
 ### Sustainable IT kit — from the administration to the territory (ANCT)
 Kit for extending an internal sustainable IT approach to a whole territory: stakeholders to involve, levers, and ready-made materials.
 Website: https://lesbases.anct.gouv.fr/ressources/kit-nr-passer-de-l-echelle-de-l-administration-a-celle-du-territoire — Entry: https://sustainableit-tools.isit-europe.org/en/tools/sustainable-it-kit-from-the-administration-to-the-territory-anct.html — Type: Guide / Framework — Audience: IT professional / Expert — Access: Free — Keywords: Local authorities, Roadmap, Public sector
+
+### Sustainable IT procurement clauses (Clausier NR)
+Library of 102 model clauses, coordinated by ISIT and the French Tech Corporate Community, for building Sustainable IT into the procurement of hardware, cloud, software, services and AI. RFI and RFP questionnaires to assess bidders, and requirements for tender specifications or the contract, each in a Must have and a Nice to have version. Version 2.0 as a PDF and an Excel workbook, in French, under CC BY 4.0.
+Website: https://institutnr.org/clausier-numerique-ecoresponsable — Entry: https://sustainableit-tools.isit-europe.org/en/tools/clausier-numerique-responsable.html — Type: Guide / Framework — Audience: Content creator / Intermediate — Access: Free — Keywords: Procurement, Roadmap, Public sector, ISIT
 
 ### Sustainable IT roadmap (ANCT)
 Step-by-step method from the French national agency for territorial cohesion, for local authorities above 3,500 inhabitants with their own digital department: stages, deliverables and pitfalls.

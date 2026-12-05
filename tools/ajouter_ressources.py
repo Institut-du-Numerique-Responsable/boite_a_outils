@@ -125,7 +125,7 @@ NOUVELLES = [
                        "Écrit en Rust, sous licence AGPL-3.0, il s'intègre à la chaîne de "
                        "développement pour traiter la sobriété logicielle comme un défaut de "
                        "qualité ordinaire.",
-        "url": "https://github.com/robintra/perf-sentinel",
+        "url": "https://github.com/Institut-du-Numerique-Responsable/perf-sentinel",
         "theme": "Évaluation et mesure",
         "domaine": "Back-End",
         "type": "Outil",
@@ -139,7 +139,7 @@ NOUVELLES = [
                        "plusieurs instances et les expose aux extensions d'IDE via un point "
                        "d'accès unique, avec conservation par défaut de 180 jours. Projet en "
                        "version antérieure à la 1.0, sans publication stable à ce jour.",
-        "url": "https://github.com/robintra/PerfSentinelHub",
+        "url": "https://github.com/Institut-du-Numerique-Responsable/PerfSentinelHub",
         "theme": "Évaluation et mesure",
         "domaine": "Back-End",
         "type": "Outil",
@@ -535,6 +535,120 @@ NOUVELLES = [
         "profil": "Tout public/débutant",
         "cout": "Gratuit",
         "tags": ["IA", "Éthique", "Bien-être", "Évaluation", "Recherche"],
+    },
+    # --- Outils publiés par l'INR sur GitHub (org Institut-du-Numerique-Responsable)
+    {
+        "nom": "Green Vibe",
+        "description": "Plugin de numérique responsable pour Mistral Vibe, au format Agent "
+                       "Plugins 1.0 : 312 règles couvrant Green IT, IT for Green, IT for "
+                       "Social, Social for IT et sobriété des tokens. L'agent applique ces "
+                       "règles pendant qu'il écrit le code, lance un audit déterministe et "
+                       "produit un rapport pédagogique. Porté par l'INR.",
+        "url": "https://github.com/Institut-du-Numerique-Responsable/green-vibe",
+        "theme": "IA",
+        "domaine": "Transverse",
+        "type": "Outil",
+        "profil": "Informaticien/Expert",
+        "cout": "Gratuit",
+        "tags": ["IA", "Éco-conception", "Accessibilité", "Open Source", "INR"],
+    },
+    {
+        "nom": "Perf Sentinel pour Claude Code",
+        "description": "Plugin Claude Code qui ajoute deux skills à Perf Sentinel. Le premier "
+                       "écrit des tests d'intégration de performance à partir du diff en cours "
+                       "et les branche dans la CI, pour repérer requêtes N+1, entrées-sorties "
+                       "redondantes ou lentes avant la production. Le second classe les "
+                       "constats remontés par PerfSentinelHub selon les entrées-sorties "
+                       "évitables et aide à les corriger. Licence Apache-2.0.",
+        "url": "https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude",
+        "theme": "Évaluation et mesure",
+        "domaine": "Back-End",
+        "type": "Outil",
+        "profil": "Informaticien/Expert",
+        "cout": "Gratuit",
+        "tags": ["IA", "Mesure", "Qualité logicielle", "Open Source"],
+    },
+    {
+        "nom": "Perf Sentinel Simulation Lab",
+        "description": "Laboratoire Kubernetes local (k3d) qui valide perf-sentinel sur une "
+                       "infrastructure simulée mais réaliste : pile d'observabilité "
+                       "OpenTelemetry, Tempo, Prometheus et Grafana, et dix-huit services "
+                       "conçus pour reproduire douze classes d'anti-patterns de "
+                       "performance dans de nombreuses piles (Java, .NET, Go, Node, Python, "
+                       "PHP, Ruby, Rust). Des scénarios k6 vérifient que chaque anti-pattern "
+                       "est bien détecté. Licence AGPL-3.0.",
+        "url": "https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-simulation-lab",
+        "theme": "Évaluation et mesure",
+        "domaine": "Back-End",
+        "type": "Outil",
+        "profil": "Informaticien/Expert",
+        "cout": "Gratuit",
+        "tags": ["Mesure", "Qualité logicielle", "Cloud", "Open Source"],
+    },
+    {
+        "nom": "Guide de maturité numérique responsable des parties prenantes",
+        "description": "Guide de l'INR pour évaluer et faire progresser la maturité numérique "
+                       "responsable de ses fournisseurs, prestataires et partenaires : dix "
+                       "familles de critères, 48 questions ouvertes et une grille pondérée. "
+                       "Livré en site web, PDF, grille d'évaluation et questionnaire Excel, et "
+                       "données ouvertes JSON et CSV, en français et en anglais. Licence "
+                       "CC BY-SA 4.0.",
+        "url": "https://institut-du-numerique-responsable.github.io/guide-maturite-parties-prenantes/",
+        "theme": "Démarche pour les organisations / entreprises",
+        "domaine": "Stratégie",
+        "type": "Guide / Référentiel",
+        "profil": "Créateur contenu/Intermédiaire",
+        "cout": "Gratuit",
+        "tags": ["Achats", "Auto-évaluation", "Démarche", "INR"],
+    },
+    {
+        "nom": "Clausier Numérique Responsable",
+        "description": "Bibliothèque de 102 clauses types, coordonnée par l'INR et la French "
+                       "Tech Corporate Community, pour intégrer le numérique responsable dans "
+                       "les achats de matériel, de cloud, de logiciel, de prestations et d'IA. "
+                       "Questionnaires RFI et RFP pour évaluer les soumissionnaires, exigences "
+                       "pour le CCAP, le CCTP ou le contrat, chacune en version Must have et "
+                       "Nice to have. Version 2.0 en PDF et classeur Excel, sous licence "
+                       "CC BY 4.0.",
+        "url": "https://institutnr.org/clausier-numerique-ecoresponsable",
+        "theme": "Démarche pour les organisations / entreprises",
+        "domaine": "Stratégie",
+        "type": "Guide / Référentiel",
+        "profil": "Créateur contenu/Intermédiaire",
+        "cout": "Gratuit",
+        "tags": ["Achats", "Démarche", "Secteur public", "INR"],
+    },
+    {
+        "nom": "Energy Languages (édition INR)",
+        "description": "Version maintenue par l'INR du banc d'essai Energy Languages de Green "
+                       "Software Lab, qui compare la consommation d'énergie des langages de "
+                       "programmation. Corrige le programme de mesure RAPL, ajoute un "
+                       "orchestrateur Python 3 et des tests, et publie toutes les séries "
+                       "historiques avec leurs limites documentées : énergie, durée et "
+                       "puissance se lisent ensemble. Ne constitue pas une nouvelle validation "
+                       "scientifique du classement. Licence MIT.",
+        "url": "https://institut-du-numerique-responsable.github.io/Energy-Languages/",
+        "theme": "Gestion de l'énergie et des ressources",
+        "domaine": "Back-End",
+        "type": "Outil",
+        "profil": "Informaticien/Expert",
+        "cout": "Gratuit",
+        "tags": ["Energie", "Programmation", "Mesure", "Open Source", "INR"],
+    },
+    {
+        "nom": "BW Camera",
+        "description": "Caméra virtuelle noir et blanc pour Linux, via V4L2 loopback : elle "
+                       "retire la couleur du flux de la webcam avant qu'il n'atteigne Teams, "
+                       "Chrome, Zoom ou OBS. L'encodeur compresse alors presque à zéro "
+                       "l'information de chrominance, ce qui réduit le débit réseau et la "
+                       "charge d'encodage de la visioconférence. Licence CC BY-SA 4.0.",
+        "url": "https://institut-du-numerique-responsable.github.io/bw_camera/",
+        "theme": "Gestion de l'énergie et des ressources",
+        "domaine": "",
+        "type": "Outil",
+        "profil": "Informaticien/Expert",
+        "cout": "Gratuit",
+        "tags": ["Visioconférence", "Energie", "Sobriété", "Open Source", "INR"],
     },
 ]
 

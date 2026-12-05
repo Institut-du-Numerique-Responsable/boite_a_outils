@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-12-04. 366 ressources.
+Généré le 2026-12-05. 373 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -285,6 +285,10 @@ Site : https://www.capgemini.com/wp-content/uploads/2021/05/Sustainable-IT_Repor
 Charte d'engagement de l'Institut du Numérique Responsable : quinze principes qu'une organisation signe pour structurer sa démarche numérique responsable, de la sobriété des équipements à l'inclusion numérique. Point de départ avant le label NR.
 Site : https://charter.isit-europe.org/?lang=fr_FR — Fiche : https://sustainableit-tools.isit-europe.org/outils/charte-numerique-responsable.html — Type : Guide / Référentiel — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Démarche, Engagement, INR
 
+### Clausier Numérique Responsable
+Bibliothèque de 102 clauses types, coordonnée par l'INR et la French Tech Corporate Community, pour intégrer le numérique responsable dans les achats de matériel, de cloud, de logiciel, de prestations et d'IA. Questionnaires RFI et RFP pour évaluer les soumissionnaires, exigences pour le CCAP, le CCTP ou le contrat, chacune en version Must have et Nice to have. Version 2.0 en PDF et classeur Excel, sous licence CC BY 4.0.
+Site : https://institutnr.org/clausier-numerique-ecoresponsable — Fiche : https://sustainableit-tools.isit-europe.org/outils/clausier-numerique-responsable.html — Type : Guide / Référentiel — Public : Créateur contenu/Intermédiaire — Accès : Gratuit — Mots-clés : Achats, Démarche, Secteur public, INR
+
 ### Démarche Numérique responsable (ANCT)
 Pas à pas méthodologique de l'ANCT pour construire la stratégie numérique responsable d'une collectivité de plus de 3 500 habitants disposant de sa propre direction du numérique : étapes, livrables et points de vigilance.
 Site : https://lesbases.anct.gouv.fr/ressources/demarche-numerique-responsable — Fiche : https://sustainableit-tools.isit-europe.org/outils/demarche-numerique-responsable-anct.html — Type : Guide / Référentiel — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Collectivités, Démarche, Secteur public, Stratégie
@@ -304,6 +308,10 @@ Site : https://ecoresponsable.numerique.gouv.fr/publications/guide-pratique-acha
 ### Guide - la stratégie numérique responsable de la collectivité en 10 étapes
 Guide par Interconnectés (France)
 Site : https://www.interconnectes.com/wp-content/uploads/2023/06/140623_GuidemethodologiqueNR-INRInterconnectes.pdf — Fiche : https://sustainableit-tools.isit-europe.org/outils/guide-la-strategie-numerique-responsable-de-la-collectivite-en-10-etapes.html — Type : Guide / Référentiel
+
+### Guide de maturité numérique responsable des parties prenantes
+Guide de l'INR pour évaluer et faire progresser la maturité numérique responsable de ses fournisseurs, prestataires et partenaires : dix familles de critères, 48 questions ouvertes et une grille pondérée. Livré en site web, PDF, grille d'évaluation et questionnaire Excel, et données ouvertes JSON et CSV, en français et en anglais. Licence CC BY-SA 4.0.
+Site : https://institut-du-numerique-responsable.github.io/guide-maturite-parties-prenantes/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/guide-de-maturite-numerique-responsable-des-parties-prenantes.html — Type : Guide / Référentiel — Public : Créateur contenu/Intermédiaire — Accès : Gratuit — Mots-clés : Achats, Auto-évaluation, Démarche, INR
 
 ### Introduction à la démarche Numérique responsable (ANCT)
 Point d'entrée de la boîte à outils Numérique responsable de l'ANCT : présentation des différentes versions du pas à pas méthodologique et aide au choix de celle qui correspond à la taille et à la maturité de la collectivité.
@@ -371,6 +379,10 @@ Site : https://www.treebal.green/ — Fiche : https://sustainableit-tools.isit-e
 Amazon CodeGuru est un outil pour développeurs qui fournit des recommandations intelligentes afin d'améliorer la qualité du code et d'identifier les lignes de code les plus onéreuses d'une application.
 Site : https://aws.amazon.com/codeguru/profiler/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/amazon-codeguru.html — Mots-clés : Cloud
 
+### BW Camera
+Caméra virtuelle noir et blanc pour Linux, via V4L2 loopback : elle retire la couleur du flux de la webcam avant qu'il n'atteigne Teams, Chrome, Zoom ou OBS. L'encodeur compresse alors presque à zéro l'information de chrominance, ce qui réduit le débit réseau et la charge d'encodage de la visioconférence. Licence CC BY-SA 4.0.
+Site : https://institut-du-numerique-responsable.github.io/bw_camera/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/bw-camera.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Visioconférence, Energie, Sobriété, Open Source, INR
+
 ### Carbon Aware SDK (Green Software Foundation)
 Kit de développement qui permet à une application de décaler ses traitements vers les moments ou les régions où l'électricité est la moins carbonée. Passe de la mesure à l'action, sans changer l'architecture applicative.
 Site : https://github.com/Green-Software-Foundation/carbon-aware-sdk — Fiche : https://sustainableit-tools.isit-europe.org/outils/carbon-aware-sdk-green-software-foundation.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Energie, Cloud, Open Source
@@ -399,6 +411,10 @@ Site : https://app.electricitymaps.com/map/live/fifteen_minutes — Fiche : http
 ### Energy languages
 Permet d'évaluer la consommation d'énergie en fonction des langages de programmation.
 Site : https://github.com/greensoftwarelab/Energy-Languages — Fiche : https://sustainableit-tools.isit-europe.org/outils/energy-languages.html — Type : Documentation — Public : Informaticien/Expert — Mots-clés : Energie, Programmation, Référentiel
+
+### Energy Languages (édition INR)
+Version maintenue par l'INR du banc d'essai Energy Languages de Green Software Lab, qui compare la consommation d'énergie des langages de programmation. Corrige le programme de mesure RAPL, ajoute un orchestrateur Python 3 et des tests, et publie toutes les séries historiques avec leurs limites documentées : énergie, durée et puissance se lisent ensemble. Ne constitue pas une nouvelle validation scientifique du classement. Licence MIT.
+Site : https://institut-du-numerique-responsable.github.io/Energy-Languages/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/energy-languages-edition-inr.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Energie, Programmation, Mesure, Open Source, INR
 
 ### Energy meter logger
 Enregistre les données d'énergie sur un Raspberry Pi et permet de tracer les graphiques de votre consommation d'énergie.
@@ -534,6 +550,10 @@ Site : https://github.com/Institut-du-Numerique-Responsable/green-claude — Fic
 Skill pour Codex qui applique les pratiques du numérique responsable au développement logiciel : audit de code, revue d'implémentation et choix d'architecture évalués selon RGESN, GR491, Opquast et RGAA. Couvre les requêtes base de données, la conception d'API, les choix d'infrastructure et l'usage de modèles d'IA, avec des constats fondés sur des preuves qui distinguent problèmes observés et recommandations.
 Site : https://github.com/Institut-du-Numerique-Responsable/green-codex — Fiche : https://sustainableit-tools.isit-europe.org/outils/green-codex.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Éco-conception, RGESN, Open Source
 
+### Green Vibe
+Plugin de numérique responsable pour Mistral Vibe, au format Agent Plugins 1.0 : 312 règles couvrant Green IT, IT for Green, IT for Social, Social for IT et sobriété des tokens. L'agent applique ces règles pendant qu'il écrit le code, lance un audit déterministe et produit un rapport pédagogique. Porté par l'INR.
+Site : https://github.com/Institut-du-Numerique-Responsable/green-vibe — Fiche : https://sustainableit-tools.isit-europe.org/outils/green-vibe.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Éco-conception, Accessibilité, Open Source, INR
+
 ### Green-ai
 Le Green AI Standard vise à développer une norme et à sensibiliser aux meilleures pratiques environnementales dans la recherche et le développement de l'IA
 Site : https://github.com/daviddao/green-ai — Fiche : https://sustainableit-tools.isit-europe.org/outils/green-ai.html — Type : Documentation — Public : Informaticien/Expert — Mots-clés : IA
@@ -556,7 +576,7 @@ Site : https://www.academie-nr.org/mooc-ia/fr/index.html — Fiche : https://sus
 
 ### Skill NR
 Règles d'écoconception (RGESN, GR491, Opquast, RGAA) portées vers 11 assistants IA de code — Claude Code, Continue, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Mistral Vibe, Kilo, Codex, Kimi, ChatGPT — et 13 langages. Traduit ces référentiels français en règles actionnables : suggestions en temps réel pendant l'écriture du code, et revue a posteriori par des agents spécialisés qui citent le critère de conformité concerné.
-Site : https://github.com/Institut-du-Numerique-Responsable/skill-nr — Fiche : https://sustainableit-tools.isit-europe.org/outils/skill-nr.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Éco-conception, RGESN, Open Source
+Site : https://github.com/Institut-du-Numerique-Responsable/green-skill — Fiche : https://sustainableit-tools.isit-europe.org/outils/skill-nr.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Éco-conception, RGESN, Open Source
 
 ### Tfjs-models
 Ce référentiel héberge un ensemble de modèles pré-entraînés qui ont été portés vers TensorFlow.js. Les modèles sont hébergés sur NPM et unpkg afin qu'ils puissent être utilisés dans n'importe quel projet prêt à l'emploi. Ils peuvent être utilisés directement ou dans un cadre d'apprentissage par transfert avec TensorFlow.js.
@@ -1490,13 +1510,21 @@ Site : https://www.openlca.org/ — Fiche : https://sustainableit-tools.isit-eur
 Permet d'améliorer la vitesse de chargement de vos pages sur tous les appareils.
 Site : https://pagespeed.web.dev/?utm_source=psi&utm_medium=redirect — Fiche : https://sustainableit-tools.isit-europe.org/outils/page-speed-insights.html — Type : Outil — Public : Créateur contenu/Intermédiaire — Accès : Gratuit — Mots-clés : Empreinte Carbone, Mesure, Performance, Web
 
+### Perf Sentinel pour Claude Code
+Plugin Claude Code qui ajoute deux skills à Perf Sentinel. Le premier écrit des tests d'intégration de performance à partir du diff en cours et les branche dans la CI, pour repérer requêtes N+1, entrées-sorties redondantes ou lentes avant la production. Le second classe les constats remontés par PerfSentinelHub selon les entrées-sorties évitables et aide à les corriger. Licence Apache-2.0.
+Site : https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude — Fiche : https://sustainableit-tools.isit-europe.org/outils/perf-sentinel-pour-claude-code.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Mesure, Qualité logicielle, Open Source
+
+### Perf Sentinel Simulation Lab
+Laboratoire Kubernetes local (k3d) qui valide perf-sentinel sur une infrastructure simulée mais réaliste : pile d'observabilité OpenTelemetry, Tempo, Prometheus et Grafana, et dix-huit services conçus pour reproduire douze classes d'anti-patterns de performance dans de nombreuses piles (Java, .NET, Go, Node, Python, PHP, Ruby, Rust). Des scénarios k6 vérifient que chaque anti-pattern est bien détecté. Licence AGPL-3.0.
+Site : https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-simulation-lab — Fiche : https://sustainableit-tools.isit-europe.org/outils/perf-sentinel-simulation-lab.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Mesure, Qualité logicielle, Cloud, Open Source
+
 ### perf-sentinel
 Analyseur open source qui détecte les anti-patterns de performance dans plusieurs langages et leur associe un score tenant compte du carbone. Écrit en Rust, sous licence AGPL-3.0, il s'intègre à la chaîne de développement pour traiter la sobriété logicielle comme un défaut de qualité ordinaire.
-Site : https://github.com/robintra/perf-sentinel — Fiche : https://sustainableit-tools.isit-europe.org/outils/perf-sentinel.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Mesure, Open Source, Qualité logicielle, Empreinte Carbone
+Site : https://github.com/Institut-du-Numerique-Responsable/perf-sentinel — Fiche : https://sustainableit-tools.isit-europe.org/outils/perf-sentinel.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Mesure, Open Source, Qualité logicielle, Empreinte Carbone
 
 ### PerfSentinelHub
 Service compagnon de perf-sentinel : il centralise les résultats de plusieurs instances et les expose aux extensions d'IDE via un point d'accès unique, avec conservation par défaut de 180 jours. Projet en version antérieure à la 1.0, sans publication stable à ce jour.
-Site : https://github.com/robintra/PerfSentinelHub — Fiche : https://sustainableit-tools.isit-europe.org/outils/perfsentinelhub.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Mesure, Open Source, Qualité logicielle
+Site : https://github.com/Institut-du-Numerique-Responsable/PerfSentinelHub — Fiche : https://sustainableit-tools.isit-europe.org/outils/perfsentinelhub.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Mesure, Open Source, Qualité logicielle
 
 ### Petra
 PETrA (Power Estimation Tool for Android) est un outil d'estimation d'énergie pour Android.
