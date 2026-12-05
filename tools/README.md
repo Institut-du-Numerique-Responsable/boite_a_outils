@@ -237,7 +237,7 @@ Maillage interne : l'accueil et les pieds de page pointent vers le sommaire des 
 chaque carte de résultat porte un lien « Fiche détaillée », chaque fiche renvoie vers son
 thème et vers cinq ressources voisines.
 
-**Sitemap** : 1 145 URL avec `lastmod`, régénéré à chaque exécution.
+**Sitemap** : 1 143 URL avec `lastmod`, régénéré à chaque exécution.
 
 #### Ce que le générateur produit aussi
 

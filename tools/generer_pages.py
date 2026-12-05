@@ -1149,8 +1149,11 @@ def main():
              (DOMAINE + "/langues/", "0.4"),
              (DOMAINE + "/a-propos.html", "0.5"),
              (DOMAINE + "/mentions-legales.html", "0.3")]
+    # La boucle des langues ajoute aussi les accueils : on garde la priorité de `fixes`.
+    deja = {url for url, _ in fixes}
+    entrees = fixes + sorted(e for e in set(urls_sitemap) if e[0] not in deja)
     lignes = []
-    for url, priorite in fixes + sorted(urls_sitemap):
+    for url, priorite in entrees:
         lignes.append(f"  <url>\n    <loc>{url}</loc>\n"
                       f"    <lastmod>{aujourd_hui}</lastmod>\n"
                       f"    <changefreq>monthly</changefreq>\n"
@@ -1160,7 +1163,7 @@ def main():
                + "\n".join(lignes) + "\n</urlset>\n")
     with open(os.path.join(WWW, "sitemap.xml"), "w", encoding="utf-8") as fichier:
         fichier.write(sitemap)
-    print(f"sitemap.xml : {len(fixes) + len(urls_sitemap)} URL")
+    print(f"sitemap.xml : {len(entrees)} URL")
 
 
 if __name__ == "__main__":
