@@ -9,7 +9,7 @@
 Site statique de la boîte à outils NR de l'[Institut du Numérique Responsable](https://institutnr.org).
 Publié sur <https://sustainableit-tools.isit-europe.org/>.
 
-**355 ressources en français, 341 en anglais et 341 en néerlandais** : outils, guides,
+**373 ressources en français, 359 en anglais et 359 en néerlandais** : outils, guides,
 référentiels, formations et textes de loi du numérique responsable, classés par thème, public
 visé, type et mode d'accès.
 
@@ -30,7 +30,7 @@ www/                 le site à publier : copier son contenu à la racine web
   assets/            style.css, app.js, matomo.js, logo
   outils/ themes/    pages générées, une par ressource et par thème
   en/                version anglaise (logo ISIT)
-  nl/                version néerlandaise (341 fiches traduites, en relecture)
+  nl/                version néerlandaise (359 fiches traduites, en relecture)
   data/tools-{es,de}.json  catalogues réservés aux futures traductions
 tools/               scripts de maintenance et rapports : non publiés
 ```
@@ -52,16 +52,16 @@ Détail des champs et des autres scripts : [`tools/README.md`](tools/README.md).
 
 ```bash
 cd www && python3 -m http.server 8765     # terminal 1
-npm install jsdom && node tools/test-site.mjs   # terminal 2
+npm install --no-save jsdom && node tools/test-site.mjs   # terminal 2
 ```
 
-45 assertions : recherche, facettes, tri, pagination, fiches juridiques, accessibilité.
+51 assertions : recherche, facettes, tri, pagination, fiches juridiques, accessibilité.
 
 ## Langues et traductions
 
 Le français, l'anglais et le néerlandais sont publiés. Le catalogue néerlandais compte
-341 fiches traduites et reste ouvert à la relecture éditoriale. L'espagnol et l'allemand sont
-préparés dans le menu et signalés « bientôt ». Une langue devient publique après validation
+359 fiches traduites et reste ouvert à la relecture éditoriale. L'espagnol et l'allemand sont
+préparés mais n'apparaissent pas encore dans le menu. Une langue devient publique après validation
 de ses fiches, de ses thèmes et de ses métadonnées SEO.
 
 ## Contribuer

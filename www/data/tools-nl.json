@@ -2449,7 +2449,7 @@
       "id": "perf-sentinel",
       "nom": "perf-sentinel",
       "description": "Opensource-analysator die anti-patronen voor prestaties in verschillende talen opspoort en ze scoort met aandacht voor koolstof. Geschreven in Rust onder AGPL-3.0, aansluitbaar op de ontwikkelpijplijn zodat softwaresoberheid als een gewoon kwaliteitsgebrek wordt behandeld.",
-      "url": "https://github.com/robintra/perf-sentinel",
+      "url": "https://github.com/Institut-du-Numerique-Responsable/perf-sentinel",
       "theme": "Meting & beoordeling",
       "domaine": "Back-end",
       "type": "Hulpmiddel",
@@ -2469,7 +2469,7 @@
       "id": "perfsentinelhub",
       "nom": "PerfSentinelHub",
       "description": "Begeleidende dienst bij perf-sentinel: centraliseert de bevindingen van verschillende instanties en stelt ze via één enkel eindpunt beschikbaar aan IDE-extensies, standaard 180 dagen bewaard. Nog vóór versie 1.0, zonder stabiele release tot op heden.",
-      "url": "https://github.com/robintra/PerfSentinelHub",
+      "url": "https://github.com/Institut-du-Numerique-Responsable/PerfSentinelHub",
       "theme": "Meting & beoordeling",
       "domaine": "Back-end",
       "type": "Hulpmiddel",
@@ -3976,6 +3976,27 @@
       "ajoute_le": "2024"
     },
     {
+      "id": "bw-camera",
+      "nom": "BW Camera",
+      "description": "Zwart-witte virtuele camera voor Linux, op basis van V4L2 loopback: ze haalt de kleur uit de webcamstroom voordat die Teams, Chrome, Zoom of OBS bereikt. De encoder comprimeert de chrominantie dan tot bijna niets, wat de netwerkbandbreedte en de encodeerlast van videogesprekken verlaagt. CC BY-SA 4.0-licentie.",
+      "url": "https://institut-du-numerique-responsable.github.io/bw_camera/",
+      "theme": "Energie- & grondstoffenbeheer",
+      "domaine": "",
+      "type": "Hulpmiddel",
+      "profil": "IT-professional / Expert",
+      "cout": "Gratis",
+      "tags": [
+        "Videoconferentie",
+        "Energie",
+        "Soberheid",
+        "Open source",
+        "ISIT"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
+      "ajoute_le": "2026"
+    },
+    {
       "id": "carbon-aware-sdk-green-software-foundation",
       "nom": "Carbon Aware SDK (Green Software Foundation)",
       "description": "Ontwikkelkit waarmee een toepassing haar workloads kan verschuiven naar de momenten of de regio's waar elektriciteit het minst koolstofintensief is. Van meten naar handelen, zonder de architectuur te wijzigen.",
@@ -4595,6 +4616,26 @@
       "ajoute_le": "2024"
     },
     {
+      "id": "clausier-numerique-responsable",
+      "nom": "Clausules voor duurzame IT-inkoop (Clausier NR)",
+      "description": "Bibliotheek van 102 modelclausules, gecoördineerd door ISIT en de French Tech Corporate Community, om duurzame IT op te nemen in de inkoop van hardware, cloud, software, diensten en AI. RFI- en RFP-vragenlijsten om inschrijvers te beoordelen, en eisen voor het bestek of het contract, telkens in een Must have- en een Nice to have-versie. Versie 2.0 als pdf en Excel-werkmap, in het Frans, onder CC BY 4.0.",
+      "url": "https://institutnr.org/clausier-numerique-ecoresponsable",
+      "theme": "Organisatorische routekaart",
+      "domaine": "Strategie",
+      "type": "Gids / Referentiekader",
+      "profil": "Contentmaker / Gemiddeld",
+      "cout": "Gratis",
+      "tags": [
+        "Inkoop",
+        "Routekaart",
+        "Publieke sector",
+        "ISIT"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
+      "ajoute_le": "2026"
+    },
+    {
       "id": "data-centre-measures-catalogue-green-it-switzerland",
       "nom": "Data centre measures catalogue (Green IT Switzerland)",
       "description": "Catalogus van aanbevelingen en goede praktijken voor datacenters, geordend volgens het bereikte effect en de bijbehorende kost.",
@@ -4675,6 +4716,26 @@
       ],
       "lien_ok": "ok",
       "verifie_le": "2026-08-15"
+    },
+    {
+      "id": "guide-de-maturite-numerique-responsable-des-parties-prenantes",
+      "nom": "Gids voor de duurzame-IT-maturiteit van stakeholders",
+      "description": "Gids van ISIT om de duurzame-IT-maturiteit van leveranciers, dienstverleners en partners te beoordelen en te verbeteren: tien families van criteria, 48 open vragen en een gewogen grid. Beschikbaar als website, pdf, Excel-beoordelingsgrid en vragenlijst, en open data in JSON en CSV, in het Frans en het Engels. CC BY-SA 4.0-licentie.",
+      "url": "https://institut-du-numerique-responsable.github.io/guide-maturite-parties-prenantes/",
+      "theme": "Organisatorische routekaart",
+      "domaine": "Strategie",
+      "type": "Gids / Referentiekader",
+      "profil": "Contentmaker / Gemiddeld",
+      "cout": "Gratis",
+      "tags": [
+        "Inkoop",
+        "Zelfevaluatie",
+        "Routekaart",
+        "ISIT"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
+      "ajoute_le": "2026"
     },
     {
       "id": "green-it-switzerland-measures-catalogue",
@@ -5888,7 +5949,7 @@
       "id": "skill-nr",
       "nom": "Skill NR",
       "description": "Ecodesignregels (RGESN, GR491, Opquast, RGAA) overgezet naar 11 AI-codeassistenten — Claude Code, Continue, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Mistral Vibe, Kilo, Codex, Kimi, ChatGPT — in 13 talen. Vertaalt deze Franse duurzaamheidskaders naar toepasbare regels: suggesties in real time tijdens het coderen, en achteraf review door gespecialiseerde agents die het exacte conformiteitscriterium citeren.",
-      "url": "https://github.com/Institut-du-Numerique-Responsable/skill-nr",
+      "url": "https://github.com/Institut-du-Numerique-Responsable/green-skill",
       "theme": "AI",
       "domaine": "Transversaal",
       "type": "Hulpmiddel",
@@ -5925,6 +5986,27 @@
       "ajoute_le": "2026"
     },
     {
+      "id": "energy-languages-edition-inr",
+      "nom": "Energy Languages (ISIT-editie)",
+      "description": "Door ISIT onderhouden editie van de Energy Languages-benchmark van Green Software Lab, die het energieverbruik van programmeertalen vergelijkt. Ze herstelt het RAPL-meetprogramma, voegt een Python 3-orchestrator en tests toe, en publiceert alle historische reeksen met gedocumenteerde beperkingen: lees energie, uitvoeringstijd en vermogen samen. Dit is geen nieuwe wetenschappelijke validatie van de rangschikking. MIT-licentie.",
+      "url": "https://institut-du-numerique-responsable.github.io/Energy-Languages/",
+      "theme": "Energie- & grondstoffenbeheer",
+      "domaine": "Back-end",
+      "type": "Hulpmiddel",
+      "profil": "IT-professional / Expert",
+      "cout": "Gratis",
+      "tags": [
+        "Energie",
+        "Programmeren",
+        "Meting",
+        "Open source",
+        "ISIT"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
+      "ajoute_le": "2026"
+    },
+    {
       "id": "nr-analysis-cli",
       "nom": "nr-analysis-cli",
       "description": "Node.js-CLI die webpagina's controleert op ecodesign en toegankelijkheid. Bootst de GreenIT-Analysis Chrome-extensie na via Puppeteer/Chromium om milieu-indicatoren te berekenen (CO₂-uitstoot, waterverbruik, EcoIndex-score) en de naleving van best practices te toetsen op het gebied van soberheid, toegankelijkheid, cyberbeveiliging en serverprestaties.",
@@ -5942,6 +6024,46 @@
       ],
       "lien_ok": "ok",
       "verifie_le": "2026-09-07",
+      "ajoute_le": "2026"
+    },
+    {
+      "id": "perf-sentinel-simulation-lab",
+      "nom": "Perf Sentinel Simulation Lab",
+      "description": "Lokaal Kubernetes-lab (k3d) dat perf-sentinel valideert op een gesimuleerde maar realistische infrastructuur: een observability-stack met OpenTelemetry, Tempo, Prometheus en Grafana, en achttien services die gebouwd zijn om twaalf klassen prestatie-antipatronen na te bootsen in tal van stacks (Java, .NET, Go, Node, Python, PHP, Ruby, Rust). k6-scenario's controleren of elk antipatroon wordt gedetecteerd. AGPL-3.0-licentie.",
+      "url": "https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-simulation-lab",
+      "theme": "Meting & beoordeling",
+      "domaine": "Back-end",
+      "type": "Hulpmiddel",
+      "profil": "IT-professional / Expert",
+      "cout": "Gratis",
+      "tags": [
+        "Meting",
+        "Softwarekwaliteit",
+        "Cloud",
+        "Open source"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
+      "ajoute_le": "2026"
+    },
+    {
+      "id": "perf-sentinel-pour-claude-code",
+      "nom": "Perf Sentinel voor Claude Code",
+      "description": "Claude Code-plug-in die twee skills aan Perf Sentinel toevoegt. De eerste schrijft prestatie-integratietests op basis van de huidige diff en koppelt ze aan de CI, om N+1-query's en overbodige of trage I/O vóór productie op te sporen. De tweede rangschikt de bevindingen uit PerfSentinelHub naar vermijdbare I/O en helpt ze op te lossen. Apache-2.0-licentie.",
+      "url": "https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude",
+      "theme": "Meting & beoordeling",
+      "domaine": "Back-end",
+      "type": "Hulpmiddel",
+      "profil": "IT-professional / Expert",
+      "cout": "Gratis",
+      "tags": [
+        "AI",
+        "Meting",
+        "Softwarekwaliteit",
+        "Open source"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
       "ajoute_le": "2026"
     },
     {
@@ -5981,6 +6103,27 @@
       ],
       "lien_ok": "ok",
       "verifie_le": "2026-09-07",
+      "ajoute_le": "2026"
+    },
+    {
+      "id": "green-vibe",
+      "nom": "Green Vibe",
+      "description": "Plug-in voor duurzame IT voor Mistral Vibe, in Agent Plugins 1.0-formaat: 312 regels voor Green IT, IT for Green, IT for Social, Social for IT en tokensoberheid. De agent past deze regels toe terwijl hij code schrijft, voert een deterministische audit uit en levert een leerzaam rapport. Van ISIT.",
+      "url": "https://github.com/Institut-du-Numerique-Responsable/green-vibe",
+      "theme": "AI",
+      "domaine": "Transversaal",
+      "type": "Hulpmiddel",
+      "profil": "IT-professional / Expert",
+      "cout": "Gratis",
+      "tags": [
+        "AI",
+        "Ecodesign",
+        "Toegankelijkheid",
+        "Open source",
+        "ISIT"
+      ],
+      "lien_ok": "ok",
+      "verifie_le": "2026-12-05",
       "ajoute_le": "2026"
     },
     {

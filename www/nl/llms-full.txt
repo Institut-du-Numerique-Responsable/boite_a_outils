@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — volledige catalogus
 
 Bron: https://sustainableit-tools.isit-europe.org/nl/ — Institute for Sustainable IT (ISIT).
-Gegenereerd op 2026-12-04. 352 hulpmiddelen.
+Gegenereerd op 2026-12-05. 359 hulpmiddelen.
 
 ## AI
 
@@ -61,6 +61,10 @@ Website: https://github.com/Institut-du-Numerique-Responsable/green-claude — F
 Skill voor Codex die praktijken van duurzame IT toepast op softwareontwikkeling: codeaudit, implementatiereview en architectuurkeuzes getoetst aan RGESN, GR491, Opquast en RGAA. Dekt databasequery's, API-ontwerp, infrastructuurkeuzes en het gebruik van AI-modellen, met op bewijs gebaseerde bevindingen die vastgestelde problemen onderscheiden van aanbevelingen.
 Website: https://github.com/Institut-du-Numerique-Responsable/green-codex — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/green-codex.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Ecodesign, RGESN, Open source
 
+### Green Vibe
+Plug-in voor duurzame IT voor Mistral Vibe, in Agent Plugins 1.0-formaat: 312 regels voor Green IT, IT for Green, IT for Social, Social for IT en tokensoberheid. De agent past deze regels toe terwijl hij code schrijft, voert een deterministische audit uit en levert een leerzaam rapport. Van ISIT.
+Website: https://github.com/Institut-du-Numerique-Responsable/green-vibe — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/green-vibe.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Ecodesign, Toegankelijkheid, Open source, ISIT
+
 ### ImpactBench (MIT Media Lab)
 Open benchmark van het MIT Media Lab die meet hoe generatieve AI-modellen het welzijn van mensen beïnvloeden: leren en zelfstandig denken, mentale gezondheid, creativiteit, besluitvorming, sociale banden en afhankelijkheid van AI. De verkenner vergelijkt modellen per scenario en per doelgroep (volwassenen, tieners), en elk model krijgt een "voedingslabel" van zijn gedrag. Interface in het Engels.
 Website: https://impactbench.media.mit.edu/explore — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/impactbench-mit-media-lab.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: AI, Ethiek, Welzijn, Beoordeling, Onderzoek
@@ -83,7 +87,7 @@ Website: https://www.academie-nr.org/mooc-ia/fr/index.html — Fiche: https://su
 
 ### Skill NR
 Ecodesignregels (RGESN, GR491, Opquast, RGAA) overgezet naar 11 AI-codeassistenten — Claude Code, Continue, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Mistral Vibe, Kilo, Codex, Kimi, ChatGPT — in 13 talen. Vertaalt deze Franse duurzaamheidskaders naar toepasbare regels: suggesties in real time tijdens het coderen, en achteraf review door gespecialiseerde agents die het exacte conformiteitscriterium citeren.
-Website: https://github.com/Institut-du-Numerique-Responsable/skill-nr — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/skill-nr.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Ecodesign, RGESN, Open source
+Website: https://github.com/Institut-du-Numerique-Responsable/green-skill — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/skill-nr.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Ecodesign, RGESN, Open source
 
 ### tfjs-models
 Dit depot bevat een reeks voorgetrainde modellen die naar TensorFlow.js zijn overgezet. De modellen staan op NPM en unpkg en zijn zo in elk project direct bruikbaar, rechtstreeks of in een opzet met transfer learning.
@@ -311,6 +315,10 @@ Website: https://www.sami.eco/blog/empreinte-carbone-email — Fiche: https://su
 
 ## Energie- & grondstoffenbeheer
 
+### BW Camera
+Zwart-witte virtuele camera voor Linux, op basis van V4L2 loopback: ze haalt de kleur uit de webcamstroom voordat die Teams, Chrome, Zoom of OBS bereikt. De encoder comprimeert de chrominantie dan tot bijna niets, wat de netwerkbandbreedte en de encodeerlast van videogesprekken verlaagt. CC BY-SA 4.0-licentie.
+Website: https://institut-du-numerique-responsable.github.io/bw_camera/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/bw-camera.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Videoconferentie, Energie, Soberheid, Open source, ISIT
+
 ### Carbon Aware SDK (Green Software Foundation)
 Ontwikkelkit waarmee een toepassing haar workloads kan verschuiven naar de momenten of de regio's waar elektriciteit het minst koolstofintensief is. Van meten naar handelen, zonder de architectuur te wijzigen.
 Website: https://github.com/Green-Software-Foundation/carbon-aware-sdk — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/carbon-aware-sdk-green-software-foundation.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Energie, Cloud, Open source
@@ -334,6 +342,10 @@ Website: https://greenit-switzerland.ch/de/evaluation-cc/?lang=fr — Fiche: htt
 ### Energy Languages
 Om het energieverbruik naargelang de programmeertaal te beoordelen.
 Website: https://github.com/greensoftwarelab/Energy-Languages — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/energy-languages.html — Type: Documentatie — Doelgroep: IT-professional / Expert — Trefwoorden: Referentiekader
+
+### Energy Languages (ISIT-editie)
+Door ISIT onderhouden editie van de Energy Languages-benchmark van Green Software Lab, die het energieverbruik van programmeertalen vergelijkt. Ze herstelt het RAPL-meetprogramma, voegt een Python 3-orchestrator en tests toe, en publiceert alle historische reeksen met gedocumenteerde beperkingen: lees energie, uitvoeringstijd en vermogen samen. Dit is geen nieuwe wetenschappelijke validatie van de rangschikking. MIT-licentie.
+Website: https://institut-du-numerique-responsable.github.io/Energy-Languages/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/energy-languages-edition-inr.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Energie, Programmeren, Meting, Open source, ISIT
 
 ### Energy meter logger
 Registreert energiegegevens op een Raspberry Pi en laat toe grafieken van uw energieverbruik te tekenen.
@@ -765,13 +777,21 @@ Website: https://www.numerik-ea.fr/ — Fiche: https://sustainableit-tools.isit-
 openLCA is opensource-LCA-software voor professionele ecologische, sociale en economische levenscyclusanalyses. Ze wordt onder meer gebruikt voor LCA, koolstof- en watervoetafdrukken, ecodesign, milieuproductverklaringen, levenscycluskosten en sociale levenscyclusanalyse.
 Website: https://www.openlca.org/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/openlca.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: LCA-software
 
+### Perf Sentinel Simulation Lab
+Lokaal Kubernetes-lab (k3d) dat perf-sentinel valideert op een gesimuleerde maar realistische infrastructuur: een observability-stack met OpenTelemetry, Tempo, Prometheus en Grafana, en achttien services die gebouwd zijn om twaalf klassen prestatie-antipatronen na te bootsen in tal van stacks (Java, .NET, Go, Node, Python, PHP, Ruby, Rust). k6-scenario's controleren of elk antipatroon wordt gedetecteerd. AGPL-3.0-licentie.
+Website: https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-simulation-lab — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/perf-sentinel-simulation-lab.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Meting, Softwarekwaliteit, Cloud, Open source
+
+### Perf Sentinel voor Claude Code
+Claude Code-plug-in die twee skills aan Perf Sentinel toevoegt. De eerste schrijft prestatie-integratietests op basis van de huidige diff en koppelt ze aan de CI, om N+1-query's en overbodige of trage I/O vóór productie op te sporen. De tweede rangschikt de bevindingen uit PerfSentinelHub naar vermijdbare I/O en helpt ze op te lossen. Apache-2.0-licentie.
+Website: https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/perf-sentinel-pour-claude-code.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Meting, Softwarekwaliteit, Open source
+
 ### perf-sentinel
 Opensource-analysator die anti-patronen voor prestaties in verschillende talen opspoort en ze scoort met aandacht voor koolstof. Geschreven in Rust onder AGPL-3.0, aansluitbaar op de ontwikkelpijplijn zodat softwaresoberheid als een gewoon kwaliteitsgebrek wordt behandeld.
-Website: https://github.com/robintra/perf-sentinel — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/perf-sentinel.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Meting, Open source, Softwarekwaliteit, CO2-voetafdruk
+Website: https://github.com/Institut-du-Numerique-Responsable/perf-sentinel — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/perf-sentinel.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Meting, Open source, Softwarekwaliteit, CO2-voetafdruk
 
 ### PerfSentinelHub
 Begeleidende dienst bij perf-sentinel: centraliseert de bevindingen van verschillende instanties en stelt ze via één enkel eindpunt beschikbaar aan IDE-extensies, standaard 180 dagen bewaard. Nog vóór versie 1.0, zonder stabiele release tot op heden.
-Website: https://github.com/robintra/PerfSentinelHub — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/perfsentinelhub.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Meting, Open source, Softwarekwaliteit
+Website: https://github.com/Institut-du-Numerique-Responsable/PerfSentinelHub — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/perfsentinelhub.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Meting, Open source, Softwarekwaliteit
 
 ### Pingdom
 Pingdom analyseert de beschikbaarheid en de prestaties van websites: opvolging van beschikbaarheid, prestaties en interacties.
@@ -859,6 +879,10 @@ Website: https://www.interconnectes.com/wp-content/uploads/2023/06/140623_Guidem
 Gids van het Franse milieuagentschap over digitale soberheid op de werkvloer.
 Website: https://librairie.ademe.fr/consommer-autrement/8402-comment-etre-ecoresponsable-au-bureau--9791029725074.html — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/being-eco-responsible-at-the-office-ademe.html — Type: Gids / Referentiekader
 
+### Clausules voor duurzame IT-inkoop (Clausier NR)
+Bibliotheek van 102 modelclausules, gecoördineerd door ISIT en de French Tech Corporate Community, om duurzame IT op te nemen in de inkoop van hardware, cloud, software, diensten en AI. RFI- en RFP-vragenlijsten om inschrijvers te beoordelen, en eisen voor het bestek of het contract, telkens in een Must have- en een Nice to have-versie. Versie 2.0 als pdf en Excel-werkmap, in het Frans, onder CC BY 4.0.
+Website: https://institutnr.org/clausier-numerique-ecoresponsable — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/clausier-numerique-responsable.html — Type: Gids / Referentiekader — Doelgroep: Contentmaker / Gemiddeld — Toegang: Gratis — Trefwoorden: Inkoop, Routekaart, Publieke sector, ISIT
+
 ### Data centre measures catalogue (Green IT Switzerland)
 Catalogus van aanbevelingen en goede praktijken voor datacenters, geordend volgens het bereikte effect en de bijbehorende kost.
 Website: https://greenit-switzerland.ch/de/cc-mesures/?lang=fr — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/data-centre-measures-catalogue-green-it-switzerland.html — Type: Gids / Referentiekader — Doelgroep: IT-professional / Expert — Toegang: Gratis
@@ -878,6 +902,10 @@ Website: https://lesbases.anct.gouv.fr/bases/solidarite-numerique — Fiche: htt
 ### GANR
 Gids voor verantwoorde digitale aankopen.
 Website: https://ecoresponsable.numerique.gouv.fr/publications/guide-pratique-achats-numeriques-responsables/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/ganr.html — Type: Documentatie — Doelgroep: Algemeen publiek / Beginner — Trefwoorden: ISIT, Aankoop, Referentiekader
+
+### Gids voor de duurzame-IT-maturiteit van stakeholders
+Gids van ISIT om de duurzame-IT-maturiteit van leveranciers, dienstverleners en partners te beoordelen en te verbeteren: tien families van criteria, 48 open vragen en een gewogen grid. Beschikbaar als website, pdf, Excel-beoordelingsgrid en vragenlijst, en open data in JSON en CSV, in het Frans en het Engels. CC BY-SA 4.0-licentie.
+Website: https://institut-du-numerique-responsable.github.io/guide-maturite-parties-prenantes/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/guide-de-maturite-numerique-responsable-des-parties-prenantes.html — Type: Gids / Referentiekader — Doelgroep: Contentmaker / Gemiddeld — Toegang: Gratis — Trefwoorden: Inkoop, Zelfevaluatie, Routekaart, ISIT
 
 ### Green IT Switzerland measures catalogue
 Catalogus van aanbevelingen en goede praktijken voor green IT, met voor elke maatregel een score voor het milieuvoordeel en voor de uitvoeringskost.

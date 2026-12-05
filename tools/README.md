@@ -79,7 +79,8 @@ restent sur l'ancien contenu :
 python3 tools/generer_pages.py
 ```
 
-Produit `www/themes/*.html` (15 pages FR), `www/en/topics/*.html` (13 pages EN), les
+Produit `www/themes/*.html` (15 pages FR), `www/en/topics/*.html` et
+`www/nl/topics/*.html` (14 pages chacune), les
 sommaires, les données structurées JSON-LD et `www/sitemap.xml`.
 
 Les catalogues `tools-nl.json`, `tools-es.json` et `tools-de.json` sont préparés mais
@@ -154,10 +155,10 @@ ce qui est une information utile sur l'outil référencé.
 
 ```bash
 cd www && python3 -m http.server 8765     # terminal 1
-npm install jsdom && node tools/test-site.mjs   # terminal 2
+npm install --no-save jsdom && node tools/test-site.mjs   # terminal 2
 ```
 
-45 assertions : chargement FR et EN, recherche sans accent, recherche multi-mots,
+51 assertions : chargement FR et EN, recherche sans accent, recherche multi-mots,
 facettes, jetons de filtre, mots-clés, pagination, tri, fiches juridiques, liens
 sortants, pages de thème, accessibilité de base.
 
@@ -193,20 +194,21 @@ Le catalogue vit dans un JSON : sans JavaScript, un robot ne verrait rien, et au
 ressource n'aurait d'adresse citable. Cinq dispositifs compensent, tous produits par
 `generer_pages.py` :
 
-1. **Une page par ressource** — `www/outils/<id>.html` (348 en français),
-   `www/en/tools/<id>.html` (205 en anglais). C'est l'unité qu'un moteur indexe et qu'un
-   modèle de langage cite. Titre, description, tableau de métadonnées, fil d'Ariane,
-   ressources voisines du même thème, et lien sortant vers le site officiel.
-2. **Pages de thème** — 15 en français, 13 en anglais, plus leurs sommaires. Entrées de
+1. **Une page par ressource** : `www/outils/<id>.html` (373 en français),
+   `www/en/tools/<id>.html` et `www/nl/tools/<id>.html` (359 chacun). C'est l'unité
+   qu'un moteur indexe et qu'un modèle de langage cite. Titre, description, tableau de
+   métadonnées, fil d'Ariane, ressources voisines du même thème, et lien sortant vers le
+   site officiel.
+2. **Pages de thème** : 15 en français, 14 en anglais et 14 en néerlandais, plus leurs sommaires. Entrées de
    longue traîne, et maillage vers les fiches.
-3. **Données structurées JSON-LD** — `WebSite` + `SearchAction` sur les accueils,
+3. **Données structurées JSON-LD** : `WebSite` + `SearchAction` sur les accueils,
    `CollectionPage` + `ItemList` sur les thèmes, `SoftwareApplication` ou `CreativeWork`
    + `BreadcrumbList` sur chaque fiche.
-4. **`llms.txt` et `llms-full.txt`** — convention llmstxt.org. Le premier présente le site,
+4. **`llms.txt` et `llms-full.txt`** : convention llmstxt.org. Le premier présente le site,
    ses thèmes et ses jeux de données ; le second contient le catalogue entier en texte
-   (~170 Ko), pour qu'un modèle puisse le lire sans parcourir 348 pages ni exécuter de
+   (~190 Ko), pour qu'un modèle puisse le lire sans parcourir 373 pages ni exécuter de
    JavaScript. Les conditions de citation y figurent explicitement.
-5. **`robots.txt` ouvert aux robots conversationnels** — GPTBot, ClaudeBot, PerplexityBot,
+5. **`robots.txt` ouvert aux robots conversationnels** : GPTBot, ClaudeBot, PerplexityBot,
    Google-Extended, Applebot-Extended, CCBot et consorts sont **autorisés volontairement** :
    l'objectif est que la boîte à outils soit citée avec sa source plutôt que paraphrasée
    sans attribution. Si l'INR change de position, inverser les règles dans
@@ -217,12 +219,12 @@ Maillage interne : l'accueil et les pieds de page pointent vers le sommaire des 
 chaque carte de résultat porte un lien « Fiche détaillée », chaque fiche renvoie vers son
 thème et vers cinq ressources voisines.
 
-**Sitemap** : 731 URL avec `lastmod`, régénéré à chaque exécution.
+**Sitemap** : 1 145 URL avec `lastmod`, régénéré à chaque exécution.
 
 #### Ce que le générateur produit aussi
 
-- **`hreflang`** entre les 335 ressources présentes dans les deux langues, plus `x-default`
-  vers le français. Sans ces balises, les moteurs traitent les deux versions comme des pages
+- **`hreflang`** entre les 359 ressources traduites en anglais et en néerlandais, plus `x-default`
+  vers la page de choix de langue. Sans ces balises, les moteurs traitent les deux versions comme des pages
   concurrentes au lieu de traductions.
 - **`llms.txt` et `llms-full.txt` en anglais** dans `www/en/`, en plus des versions françaises.
 - **Directives d'extrait** (`max-snippet:-1`, `max-image-preview:large`) sur toutes les pages :

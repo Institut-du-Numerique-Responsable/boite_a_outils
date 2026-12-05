@@ -215,7 +215,7 @@ def entete(lang, conf, titre, description, canonique, profondeur):
         lien_nav(url, libelle)
         for url, libelle in conf["nav"]
     )
-    logo = "logo-inr.svg" if lang == "fr" else "logo-isit.png"
+    logo = "inr-logo-horizontal-couleur.svg" if lang == "fr" else "logo-isit.png"
     logo_alt = ""
     nom_institut = ("Institut du Numérique Responsable" if lang == "fr"
                     else "Institute for Sustainable IT")
@@ -547,7 +547,7 @@ def jsonld_accueil(nombre, lang, url):
                         "checked by the ISIT."),
         "publisher": {"@type": "Organization", "name": nom_institut,
                       "url": "https://institutnr.org",
-                        "logo": DOMAINE + "/assets/" + ("logo-inr.svg" if lang == "fr" else "logo-isit.png")},
+                        "logo": DOMAINE + "/assets/" + ("inr-logo-horizontal-couleur.svg" if lang == "fr" else "logo-isit.png")},
         "potentialAction": {
             "@type": "SearchAction",
             "target": {"@type": "EntryPoint", "urlTemplate": url + "?q={search_term_string}"},
