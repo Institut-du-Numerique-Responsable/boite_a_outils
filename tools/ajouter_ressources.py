@@ -650,6 +650,22 @@ NOUVELLES = [
         "cout": "Gratuit",
         "tags": ["Visioconférence", "Energie", "Sobriété", "Open Source", "INR"],
     },
+    {
+        "nom": "Calendrier Tempo",
+        "description": "Calendrier en temps réel des jours Tempo EDF (rouge, blanc, bleu) : "
+                       "couleur du jour, de demain et prévisions à 15 jours. Aide les "
+                       "particuliers et professionnels à décaler leur consommation "
+                       "électrique les jours rouges et à réduire leur empreinte carbone "
+                       "et leur facture. Ne concerne que le territoire couvert par EDF "
+                       "en France métropolitaine continentale (hors Corse).",
+        "url": "https://www.calendrier-tempo.fr/",
+        "theme": "Gestion de l'énergie et des ressources",
+        "domaine": "",
+        "type": "Outil",
+        "profil": "Tout public/débutant",
+        "cout": "Gratuit",
+        "tags": ["Energie", "Sobriété", "Tempo", "EDF", "Consommation électrique"],
+    },
 ]
 
 
