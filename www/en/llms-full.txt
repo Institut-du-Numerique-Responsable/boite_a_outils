@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — full catalogue
 
 Source: https://sustainableit-tools.isit-europe.org/en/ — Institute for Sustainable IT (ISIT).
-Generated on 2026-12-05. 359 resources.
+Generated on 2026-12-15. 360 resources.
 
 ## AI
 
@@ -578,6 +578,10 @@ Website: https://shortpixel.com/ — Entry: https://sustainableit-tools.isit-eur
 ### Swiss transfer
 SwissTransfer is a secure and simple way to share files, up to 50GB, securely in the world and without registration.
 Website: https://www.swisstransfer.com/fr — Entry: https://sustainableit-tools.isit-europe.org/en/tools/swiss-transfer.html — Type: Documentation — Audience: General public / Beginner — Access: Free — Keywords: Office tool
+
+### Tempo Calendar
+Real-time calendar of EDF Tempo days (red, white, blue): today's and tomorrow's colour plus a 15-day forecast. Helps households and businesses shift their electricity use away from red days, cutting both their carbon footprint and their bill. Only applies to the EDF service area in mainland France (excluding Corsica).
+Website: https://www.calendrier-tempo.fr/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/calendrier-tempo.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: Energy, Sobriety, Tempo, EDF, Electricity consumption
 
 ### The metals in your smartphone
 Smartphones can contain around 80% of the stable elements in the periodic table. This graphic details the critical metals carried in a pocket.

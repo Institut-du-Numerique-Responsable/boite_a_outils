@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-12-05. 373 ressources.
+Généré le 2026-12-15. 374 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -382,6 +382,10 @@ Site : https://aws.amazon.com/codeguru/profiler/ — Fiche : https://sustainable
 ### BW Camera
 Caméra virtuelle noir et blanc pour Linux, via V4L2 loopback : elle retire la couleur du flux de la webcam avant qu'il n'atteigne Teams, Chrome, Zoom ou OBS. L'encodeur compresse alors presque à zéro l'information de chrominance, ce qui réduit le débit réseau et la charge d'encodage de la visioconférence. Licence CC BY-SA 4.0.
 Site : https://institut-du-numerique-responsable.github.io/bw_camera/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/bw-camera.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Visioconférence, Energie, Sobriété, Open Source, INR
+
+### Calendrier Tempo
+Calendrier en temps réel des jours Tempo EDF (rouge, blanc, bleu) : couleur du jour, de demain et prévisions à 15 jours. Aide les particuliers et professionnels à décaler leur consommation électrique les jours rouges et à réduire leur empreinte carbone et leur facture. Ne concerne que le territoire couvert par EDF en France métropolitaine continentale (hors Corse).
+Site : https://www.calendrier-tempo.fr/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/calendrier-tempo.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Energie, Sobriété, Tempo, EDF, Consommation électrique
 
 ### Carbon Aware SDK (Green Software Foundation)
 Kit de développement qui permet à une application de décaler ses traitements vers les moments ou les régions où l'électricité est la moins carbonée. Passe de la mesure à l'action, sans changer l'architecture applicative.
