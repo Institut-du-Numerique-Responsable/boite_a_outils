@@ -41,6 +41,11 @@ LANGUES = {
         "autre_langue": ("../en/", "English", "en"),
         "intro": "{n} ressources du numérique responsable classées dans le thème « {theme} », "
                  "sélectionnées et vérifiées par l'Institut du Numérique Responsable.",
+        "meta_accueil": "La Boîte à outils NR : {n} outils, guides et référentiels du numérique "
+                        "responsable, sélectionnés par l'Institut du Numérique Responsable. "
+                        "Tous les liens sont vérifiés.",
+        "og_accueil": "{n} outils du numérique responsable, filtrables par thème, public et type. "
+                      "Liens vérifiés.",
         "retour": "Filtrer tout le catalogue sur ce thème",
         "tous": "Tous les thèmes",
         "verifie": "Lien vérifié le",
@@ -73,6 +78,10 @@ LANGUES = {
         "autre_langue": ("../../", "Français", "fr"),
         "intro": "{n} sustainable IT resources filed under « {theme} », selected and checked by "
                  "the Institute for Sustainable IT (ISIT).",
+        "meta_accueil": "The Sustainable IT Toolbox: {n} sustainable IT tools, guides and frameworks "
+                        "curated by the Institute for Sustainable IT (ISIT). Every link is checked.",
+        "og_accueil": "{n} sustainable IT tools, filterable by topic, audience and type. "
+                      "Links checked.",
         "retour": "Filter the whole catalogue on this topic",
         "tous": "All topics",
         "verifie": "Link checked on",
@@ -112,6 +121,11 @@ LANGUES["nl"].update({
     "autre_langue": ("../../", "Français", "fr"),
     "intro": "{n} hulpmiddelen voor duurzame IT binnen het thema « {theme} », geselecteerd en "
              "gecontroleerd door het Institute for Sustainable IT (ISIT).",
+    "meta_accueil": "De Sustainable IT Toolbox: {n} duurzame IT-hulpmiddelen, gidsen en "
+                    "referentiekaders, samengesteld door het Institute for Sustainable IT (ISIT). "
+                    "Alle links zijn gecontroleerd.",
+    "og_accueil": "{n} duurzame IT-hulpmiddelen, filterbaar op thema, doelgroep en type. "
+                  "Links gecontroleerd.",
     "retour": "De volledige catalogus op dit thema filteren",
     "tous": "Alle thema's",
     "verifie": "Link gecontroleerd op",
@@ -239,6 +253,16 @@ def entete(lang, conf, titre, description, canonique, profondeur):
 <meta property="og:description" content="{e(description)}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{e(canonique)}">
+<meta property="og:site_name" content="{e(conf['titre_site'])}">
+<meta property="og:locale" content="{ {'fr': 'fr_FR', 'nl': 'nl_NL'}.get(lang, 'en_US') }">
+<meta property="og:image" content="{DOMAINE}/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{e(conf['titre_site'])}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{e(titre)}">
+<meta name="twitter:description" content="{e(description)}">
+<meta name="twitter:image" content="{DOMAINE}/assets/og-image.png">
 </head>
 <body>
 
@@ -584,21 +608,21 @@ ALTERNATES = {}
 PAGE_ALTERNATES = {}
 
 THEME_EQUIVALENTS = {
-    "Accessibilité & inclusivité": "Accessibility & inclusion",
-    "Conception web": "Web design",
-    "DEEEE et Equipements": "WEEE & hardware",
-    "Démarche pour les organisations / entreprises": "Organisational roadmap",
-    "Gestion de l'énergie et des ressources": "Energy & resource management",
-    "IA": "AI",
-    "Innovation et recherche": "Innovation & research",
-    "Juridique et réglementation": None,
-    "Marketing et Communication": "Marketing & communication",
-    "Respect de la vie privée, transparence et éthique": "Privacy, transparency & ethics",
-    "Références et guides": "References & guides",
-    "Sensibilisation et formation": "Awareness & training",
-    "Sobriété de ses données": "Data sobriety",
-    "Éco-conception (Web)": "Web eco-design",
-    "Évaluation et mesure": "Measurement & assessment",
+    "Accessibilité & inclusivité": {"en": "Accessibility & inclusion", "nl": "Toegankelijkheid & inclusie"},
+    "Conception web": {"en": "Web design", "nl": "Webdesign"},
+    "DEEEE et Equipements": {"en": "WEEE & hardware", "nl": "WEEE & hardware"},
+    "Démarche pour les organisations / entreprises": {"en": "Organisational roadmap", "nl": "Organisatorische routekaart"},
+    "Gestion de l'énergie et des ressources": {"en": "Energy & resource management", "nl": "Energie- & grondstoffenbeheer"},
+    "IA": {"en": "AI", "nl": "AI"},
+    "Innovation et recherche": {"en": "Innovation & research", "nl": "Innovatie & onderzoek"},
+    "Juridique et réglementation": {},
+    "Marketing et Communication": {"en": "Marketing & communication", "nl": "Marketing & communicatie"},
+    "Respect de la vie privée, transparence et éthique": {"en": "Privacy, transparency & ethics", "nl": "Privacy, transparantie & ethiek"},
+    "Références et guides": {"en": "References & guides", "nl": "Referenties & gidsen"},
+    "Sensibilisation et formation": {"en": "Awareness & training", "nl": "Bewustmaking & opleiding"},
+    "Sobriété de ses données": {"en": "Data sobriety", "nl": "Datasoberheid"},
+    "Éco-conception (Web)": {"en": "Web eco-design", "nl": "Web-ecodesign"},
+    "Évaluation et mesure": {"en": "Measurement & assessment", "nl": "Meting & beoordeling"},
 }
 
 
@@ -628,18 +652,22 @@ def construire_alternates():
             continue
         for lang, adresse in equivalents.items():
             ALTERNATES[adresse] = equivalents
-    for fr_theme, en_theme in THEME_EQUIVALENTS.items():
-        if not en_theme:
+    for fr_theme, traductions in THEME_EQUIVALENTS.items():
+        equivalents = {"fr": f"{DOMAINE}/themes/{slug(fr_theme)}.html"}
+        for lang, theme in traductions.items():
+            conf = LANGUES[lang]
+            equivalents[lang] = (f"{DOMAINE}/{conf['dossier']}/"
+                                f"{conf['dossier_theme']}/{slug(theme)}.html")
+        if len(equivalents) < 2:
             continue
-        fr_url = f"{DOMAINE}/themes/{slug(fr_theme)}.html"
-        en_url = f"{DOMAINE}/en/topics/{slug(en_theme)}.html"
-        equivalents = {"fr": fr_url, "en": en_url}
-        PAGE_ALTERNATES[fr_url] = equivalents
-        PAGE_ALTERNATES[en_url] = equivalents
-    PAGE_ALTERNATES[f"{DOMAINE}/themes/"] = {
-        "fr": f"{DOMAINE}/themes/", "en": f"{DOMAINE}/en/topics/"
-    }
-    PAGE_ALTERNATES[f"{DOMAINE}/en/topics/"] = PAGE_ALTERNATES[f"{DOMAINE}/themes/"]
+        for adresse in equivalents.values():
+            PAGE_ALTERNATES[adresse] = equivalents
+    sommaire = {"fr": f"{DOMAINE}/themes/"}
+    for lang, conf in LANGUES.items():
+        if conf.get("published") and lang != "fr":
+            sommaire[lang] = f"{DOMAINE}/{conf['dossier']}/{conf['dossier_theme']}/"
+    for adresse in sommaire.values():
+        PAGE_ALTERNATES[adresse] = sommaire
     print(f"{len(ALTERNATES) // 2} ressources présentes dans les deux langues")
 
 
@@ -1050,6 +1078,21 @@ def main():
         urls_sitemap.append((url_accueil, "1.0"))
         injecter(os.path.join(base, "index.html"), "donnees-structurees",
                  jsonld_accueil(len(outils), lang, url_accueil))
+
+        # ---- méta description de l'accueil : nombre de ressources réel ---------
+        chemin_accueil = os.path.join(base, "index.html")
+        with open(chemin_accueil, encoding="utf-8") as fichier:
+            page = fichier.read()
+        page = re.sub(r'<meta name="description" content="[^"]*">',
+                      '<meta name="description" content="{}">'.format(
+                          e(conf["meta_accueil"].format(n=len(outils)))),
+                      page, count=1)
+        page = re.sub(r'<meta property="og:description" content="[^"]*">',
+                      '<meta property="og:description" content="{}">'.format(
+                          e(conf["og_accueil"].format(n=len(outils)))),
+                      page, count=1)
+        with open(chemin_accueil, "w", encoding="utf-8") as sortie:
+            sortie.write(page)
 
         # ---- une page par thème ---------------------------------------------
         themes = {}
