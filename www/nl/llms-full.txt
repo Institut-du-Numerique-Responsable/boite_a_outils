@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — volledige catalogus
 
 Bron: https://sustainableit-tools.isit-europe.org/nl/ — Institute for Sustainable IT (ISIT).
-Gegenereerd op 2026-12-16. 362 hulpmiddelen.
+Gegenereerd op 2026-12-16. 364 hulpmiddelen.
 
 ## AI
 
@@ -186,6 +186,10 @@ Website: https://www.ipcc.ch/report/ar6/wg3/ — Fiche: https://sustainableit-to
 ### Knowledge repository for esustainable it
 Kennisreferentiekader voor duurzame IT.
 Website: https://hal.archives-ouvertes.fr/hal-02954188 — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/knowledge-repository-for-esustainable-it.html — Type: Studie — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Referentiekader
+
+### Le Numéricotest (OICN)
+Speelse vragenlijst van het Franse Observatorium voor informatieoverload (OICN), online of als pdf. Negen werksituaties met elk vier antwoordmogelijkheden leiden tot een van vier profielen over uw omgang met digitale tools op het werk. De test stelt geen diagnose: hij helpt collega's en leidinggevenden het gesprek over informatieoverload te openen. Alleen in het Frans.
+Website: https://www.infobesite.org/outils/numericotest — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/numericotest.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Informatieoverload, Bewustmaking, Gebruik, Welzijn op het werk
 
 ### Learn accessibility
 Om de uitdagingen en de knelpunten van toegankelijkheid te leren begrijpen.
@@ -918,6 +922,10 @@ Website: https://institut-du-numerique-responsable.github.io/guide-maturite-part
 ### Green IT Switzerland measures catalogue
 Catalogus van aanbevelingen en goede praktijken voor green IT, met voor elke maatregel een score voor het milieuvoordeel en voor de uitvoeringskost.
 Website: https://greenit-switzerland.ch/de/catalogue-de-mesures/?lang=fr — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/green-it-switzerland-measures-catalogue.html — Type: Documentatie — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Goede praktijken, Meting
+
+### Informatieoverload meten in organisaties (OICN / Mailoop)
+Meetdienst van het Franse Observatorium voor informatieoverload (OICN), dat het bedrijf Mailoop beheert. De dienst berekent de referentie-indicatoren voor uw organisatie (e-mailvolume, vergadertijd, opnieuw inloggen 's avonds en in het weekend, reactiesnelheid, multitasking) en vergelijkt ze met een nationale referentie van meer dan 31.000 personen. Alleen metadata van berichten, hosting in Frankrijk. Betaalde dienst, op afspraak. Alleen in het Frans.
+Website: https://www.infobesite.org/mesurer — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/oicn-mesure-infobesite.html — Type: Hulpmiddel — Doelgroep: Contentmaker / Gemiddeld — Toegang: Betaald — Trefwoorden: Informatieoverload, Meting, E-mail, Welzijn op het werk
 
 ### Introduction to the sustainable IT roadmap (ANCT)
 Ingang tot de toolbox duurzame IT van het ANCT: stelt de beschikbare versies van de methode voor en helpt de versie kiezen die past bij de omvang en de maturiteit van het bestuur.

@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — full catalogue
 
 Source: https://sustainableit-tools.isit-europe.org/en/ — Institute for Sustainable IT (ISIT).
-Generated on 2026-12-16. 362 resources.
+Generated on 2026-12-16. 364 resources.
 
 ## AI
 
@@ -336,6 +336,10 @@ Website: https://www.ipcc.ch/report/ar6/wg3/ — Entry: https://sustainableit-to
 ### Knowledge repository for esustainable it
 Knowledge repository for sustainable IT
 Website: https://hal.archives-ouvertes.fr/hal-02954188 — Entry: https://sustainableit-tools.isit-europe.org/en/tools/knowledge-repository-for-esustainable-it.html — Type: Study — Audience: General public / Beginner — Access: Free — Keywords: Repository
+
+### Le Numéricotest (OICN)
+Playful questionnaire from the French Observatory of information overload (OICN), online or as a PDF. Nine work situations with four possible answers each lead to one of four profiles describing your relationship with digital tools at work. The test makes no diagnosis: it helps colleagues and managers start talking about information overload. French only.
+Website: https://www.infobesite.org/outils/numericotest — Entry: https://sustainableit-tools.isit-europe.org/en/tools/numericotest.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: Information overload, Awareness, Usage, Workplace wellbeing
 
 ### Learn accessibility
 To learn to understand the challenges and problems of accessibility
@@ -1074,6 +1078,10 @@ Website: https://lesbases.anct.gouv.fr/ressources/introduction-a-la-demarche-num
 ### Les Bons Clics
 French platform of ready-to-use materials for digital inclusion trainers: lesson plans, exercises and assessment grids to support people with limited digital skills.
 Website: https://www.lesbonsclics.fr/fr/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/les-bons-clics.html — Type: Documentation — Audience: General public / Beginner — Access: Free — Keywords: Digital Mediation
+
+### Measuring information overload in organisations (OICN / Mailoop)
+Measurement service from the French Observatory of information overload (OICN), run by the company Mailoop. It computes the reference indicators for your organisation (email volume, meeting time, evening and weekend reconnections, responsiveness, multitasking) and compares them with a national benchmark of over 31,000 people. It collects message metadata only and hosts data in France. Paid service, by appointment. French only.
+Website: https://www.infobesite.org/mesurer — Entry: https://sustainableit-tools.isit-europe.org/en/tools/oicn-mesure-infobesite.html — Type: Tool — Audience: Content creator / Intermediate — Access: Paid — Keywords: Information overload, Measurement, Email, Workplace wellbeing
 
 ### Offering sustainable IT support (ANCT)
 ANCT guide for pooling structures — joint authorities and territorial operators — that want to support several local authorities in their sustainable IT approach.

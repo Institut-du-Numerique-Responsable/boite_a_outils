@@ -6222,6 +6222,46 @@
    "lien_ok": "ok",
    "verifie_le": "2026-08-15",
    "ajoute_le": "2024"
+  },
+  {
+   "id": "numericotest",
+   "nom": "Le Numéricotest (OICN)",
+   "description": "Playful questionnaire from the French Observatory of information overload (OICN), online or as a PDF. Nine work situations with four possible answers each lead to one of four profiles describing your relationship with digital tools at work. The test makes no diagnosis: it helps colleagues and managers start talking about information overload. French only.",
+   "url": "https://www.infobesite.org/outils/numericotest",
+   "theme": "Awareness & training",
+   "domaine": "",
+   "type": "Tool",
+   "profil": "General public / Beginner",
+   "cout": "Free",
+   "tags": [
+    "Information overload",
+    "Awareness",
+    "Usage",
+    "Workplace wellbeing"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "oicn-mesure-infobesite",
+   "nom": "Measuring information overload in organisations (OICN / Mailoop)",
+   "description": "Measurement service from the French Observatory of information overload (OICN), run by the company Mailoop. It computes the reference indicators for your organisation (email volume, meeting time, evening and weekend reconnections, responsiveness, multitasking) and compares them with a national benchmark of over 31,000 people. It collects message metadata only and hosts data in France. Paid service, by appointment. French only.",
+   "url": "https://www.infobesite.org/mesurer",
+   "theme": "Organisational roadmap",
+   "domaine": "Strategy",
+   "type": "Tool",
+   "profil": "Content creator / Intermediate",
+   "cout": "Paid",
+   "tags": [
+    "Information overload",
+    "Measurement",
+    "Email",
+    "Workplace wellbeing"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
   }
  ]
 }
