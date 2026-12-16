@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — volledige catalogus
 
 Bron: https://sustainableit-tools.isit-europe.org/nl/ — Institute for Sustainable IT (ISIT).
-Gegenereerd op 2026-12-16. 364 hulpmiddelen.
+Gegenereerd op 2026-12-16. 365 hulpmiddelen.
 
 ## AI
 
@@ -1168,6 +1168,10 @@ Website: https://vispero.com/lp/color-contrast-checker/ — Fiche: https://susta
 ### Color Safe
 Maakt het mogelijk een huisstijl op te bouwen volgens de aanbevelingen van de WCAG.
 Website: http://colorsafe.co/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/color-safe.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Toegankelijkheid
+
+### ColorPairLab
+Gratis online contrastchecker, zonder account. Hij vergelijkt twee dekkende sRGB-kleuren, berekent de contrastverhouding en toont de WCAG 2.2 AA- en AAA-drempels voor gewone en grote tekst. Hij stelt ook aanpassingen voor die een van beide kleuren behouden. Berekening in de browser, openbare methode. Interface in het Engels. Een goed resultaat vervangt geen volledige toegankelijkheidsaudit.
+Website: https://colorpairlab.online/tools/contrast-checker/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/colorpairlab.html — Type: Hulpmiddel — Doelgroep: Contentmaker / Gemiddeld — Toegang: Gratis — Trefwoorden: Toegankelijkheid, Contrast, Kleur, WCAG
 
 ### Contrast Advisor (FACIL'iti)
 Een contrastchecker die verder gaat dan een goed- of afkeuring: hij stelt de dichtstbijzijnde conforme kleuren voor bij je oorspronkelijke keuze, zodat je al tijdens het ontwerp corrigeert in plaats van na de audit. Dekt de RGAA-criteria 3.2, 3.3 en 10.6 (tekst, componenten, links). Vrij te gebruiken, zonder account.

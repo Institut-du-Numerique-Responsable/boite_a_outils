@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-12-16. 378 ressources.
+Généré le 2026-12-16. 379 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -56,6 +56,10 @@ Site : https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessi
 ### Color safe
 Permet de créer une charte graphique en suivant les recommandations du WCAG.
 Site : http://colorsafe.co/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/color-safe.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Accessibilité, WCAG
+
+### ColorPairLab
+Vérificateur de contraste en ligne, gratuit et sans compte. Il compare deux couleurs opaques sRGB, calcule le rapport de contraste et indique les seuils WCAG 2.2 AA et AAA pour le texte courant et les grands textes. Il propose aussi des ajustements qui conservent l'une des deux couleurs. Calcul dans le navigateur, méthode publique. Interface en anglais. Un bon résultat ne remplace pas un audit RGAA.
+Site : https://colorpairlab.online/tools/contrast-checker/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/colorpairlab.html — Type : Outil — Public : Créateur contenu/Intermédiaire — Accès : Gratuit — Mots-clés : Accessibilité, Contraste, Couleur, WCAG
 
 ### Colour contrast analyser (cca)
 Outil de vérification du contraste des couleurs
