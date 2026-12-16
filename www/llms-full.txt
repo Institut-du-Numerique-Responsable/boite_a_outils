@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-12-16. 376 ressources.
+Généré le 2026-12-16. 378 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -324,6 +324,10 @@ Site : https://lesbases.anct.gouv.fr/ressources/kit-nr-passer-de-l-echelle-de-l-
 ### Les bons clics
 La plateforme gratuite pour accompagner et agir sur la fracture numérique
 Site : https://www.lesbonsclics.fr/fr/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/les-bons-clics.html — Type : Documentation — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Médiation Numérique
+
+### Mesure de l'infobésité en organisation (OICN / Mailoop)
+Démarche de mesure proposée par l'Observatoire de l'infobésité (OICN), animé par la société Mailoop. Elle calcule pour votre organisation les indicateurs du référentiel (volume d'e-mails, temps en réunion, reconnexions le soir et le week-end, réactivité, multitâche) et les compare au référentiel national de plus de 31 000 personnes. Collecte limitée aux métadonnées des échanges, hébergement en France. Service payant, sur rendez-vous.
+Site : https://www.infobesite.org/mesurer — Fiche : https://sustainableit-tools.isit-europe.org/outils/oicn-mesure-infobesite.html — Type : Outil — Public : Créateur contenu/Intermédiaire — Accès : Payant — Mots-clés : Infobésité, Mesure, Messagerie, Qualité de vie au travail
 
 ### Mesures green it switzerland
 Catalogue de recommandation et de bonnes pratiques en matière de greenit, les pratiques sont donc pas mal centré sur l'apport environnemental c'est déjà ça mais surtout ce qui est très interressant dans ce travail c'est que sont mis en évidence les gains que l'on peut espérer au regard de la complexité et du coups de leur déploiement  ... bref un très tres bon référentiel par lesquel nous devrions tous commencer
@@ -888,6 +892,10 @@ Site : https://www.my-mooc.com/fr/mooc/Ing%C3%A9nierie-%C3%A9cologique/ — Fich
 ### L'homme a mangé la Terre
 De la révolution industrielle à aujourd’hui, un décryptage minutieux de la course au développement qui a marqué le point de départ de l’ère de l'anthropocène (ou l'ère de l'être humain) et de la déterioration continue de la planète.
 Site : https://www.facebook.com/VisitAnalalava405/videos/lhomme-a-mang%C3%A9-la-terre/4553542684671140/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/l-homme-a-mange-la-terre.html — Type : Vidéo — Public : Tout public/débutant — Accès : Gratuit
+
+### Le Numéricotest (OICN)
+Questionnaire ludique de l'Observatoire de l'infobésité (OICN), en ligne ou en PDF. Neuf situations de travail, quatre réponses possibles pour chacune, puis un profil parmi quatre sur votre rapport au numérique au travail. Le test ne pose aucun diagnostic : il sert à ouvrir le dialogue entre collègues et avec l'encadrement sur la surcharge informationnelle.
+Site : https://www.infobesite.org/outils/numericotest — Fiche : https://sustainableit-tools.isit-europe.org/outils/numericotest.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Infobésité, Sensibilisation, Usages, Qualité de vie au travail
 
 ### Learn accessibility
 Pour apprendre a bien comprendre les enjeux et les problématiques d'accessibilité.

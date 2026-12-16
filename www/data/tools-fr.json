@@ -6935,6 +6935,46 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "numericotest",
+   "nom": "Le Numéricotest (OICN)",
+   "description": "Questionnaire ludique de l'Observatoire de l'infobésité (OICN), en ligne ou en PDF. Neuf situations de travail, quatre réponses possibles pour chacune, puis un profil parmi quatre sur votre rapport au numérique au travail. Le test ne pose aucun diagnostic : il sert à ouvrir le dialogue entre collègues et avec l'encadrement sur la surcharge informationnelle.",
+   "url": "https://www.infobesite.org/outils/numericotest",
+   "theme": "Sensibilisation et formation",
+   "domaine": "sans objet",
+   "type": "Outil",
+   "profil": "Tout public/débutant",
+   "cout": "Gratuit",
+   "tags": [
+    "Infobésité",
+    "Sensibilisation",
+    "Usages",
+    "Qualité de vie au travail"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "oicn-mesure-infobesite",
+   "nom": "Mesure de l'infobésité en organisation (OICN / Mailoop)",
+   "description": "Démarche de mesure proposée par l'Observatoire de l'infobésité (OICN), animé par la société Mailoop. Elle calcule pour votre organisation les indicateurs du référentiel (volume d'e-mails, temps en réunion, reconnexions le soir et le week-end, réactivité, multitâche) et les compare au référentiel national de plus de 31 000 personnes. Collecte limitée aux métadonnées des échanges, hébergement en France. Service payant, sur rendez-vous.",
+   "url": "https://www.infobesite.org/mesurer",
+   "theme": "Démarche pour les organisations / entreprises",
+   "domaine": "Stratégie",
+   "type": "Outil",
+   "profil": "Créateur contenu/Intermédiaire",
+   "cout": "Payant",
+   "tags": [
+    "Infobésité",
+    "Mesure",
+    "Messagerie",
+    "Qualité de vie au travail"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
   }
  ]
 }

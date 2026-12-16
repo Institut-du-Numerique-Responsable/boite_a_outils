@@ -6207,6 +6207,46 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "numericotest",
+   "nom": "Le Numéricotest (OICN)",
+   "description": "Speelse vragenlijst van het Franse Observatorium voor informatieoverload (OICN), online of als pdf. Negen werksituaties met elk vier antwoordmogelijkheden leiden tot een van vier profielen over uw omgang met digitale tools op het werk. De test stelt geen diagnose: hij helpt collega's en leidinggevenden het gesprek over informatieoverload te openen. Alleen in het Frans.",
+   "url": "https://www.infobesite.org/outils/numericotest",
+   "theme": "Bewustmaking & opleiding",
+   "domaine": "",
+   "type": "Hulpmiddel",
+   "profil": "Algemeen publiek / Beginner",
+   "cout": "Gratis",
+   "tags": [
+    "Informatieoverload",
+    "Bewustmaking",
+    "Gebruik",
+    "Welzijn op het werk"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "oicn-mesure-infobesite",
+   "nom": "Informatieoverload meten in organisaties (OICN / Mailoop)",
+   "description": "Meetdienst van het Franse Observatorium voor informatieoverload (OICN), dat het bedrijf Mailoop beheert. De dienst berekent de referentie-indicatoren voor uw organisatie (e-mailvolume, vergadertijd, opnieuw inloggen 's avonds en in het weekend, reactiesnelheid, multitasking) en vergelijkt ze met een nationale referentie van meer dan 31.000 personen. Alleen metadata van berichten, hosting in Frankrijk. Betaalde dienst, op afspraak. Alleen in het Frans.",
+   "url": "https://www.infobesite.org/mesurer",
+   "theme": "Organisatorische routekaart",
+   "domaine": "Strategie",
+   "type": "Hulpmiddel",
+   "profil": "Contentmaker / Gemiddeld",
+   "cout": "Betaald",
+   "tags": [
+    "Informatieoverload",
+    "Meting",
+    "E-mail",
+    "Welzijn op het werk"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
   }
  ]
 }
