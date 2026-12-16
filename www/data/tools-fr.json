@@ -2199,7 +2199,7 @@
   {
    "id": "eval-impact-ia",
    "nom": "eval_impact_ia (INR)",
-   "description": "Base de ressources de l'INR pour construire un calculateur d'impact environnemental de l'IA : méthode (ACV) et briques de code réutilisables, pour quatre indicateurs — carbone (gCO₂e), énergie (kWh), eau (L) et ressources abiotiques (gSb eq). Références documentaires et logicielles sélectionnées, proposition de méthodologie, balayage complet dans SOURCES.md. Remplace la référence à Impact'IA (SNCF).",
+   "description": "Base de ressources de l'INR pour construire un calculateur d'impact environnemental de l'IA : méthode (ACV) et briques de code réutilisables, pour quatre indicateurs — carbone (gCO₂e), énergie (kWh), eau (L) et ressources abiotiques (gSb eq). Références documentaires et logicielles sélectionnées, proposition de méthodologie, balayage complet dans SOURCES.md.",
    "url": "https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia",
    "theme": "IA",
    "domaine": "Back-End",
@@ -2293,6 +2293,27 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "impact-ia-sncf",
+   "nom": "Impact'IA (SNCF)",
+   "description": "Calculateur d'empreinte environnementale des grands modèles de langage, accompagné d'un document de méthodologie détaillé. Couvre 30 modèles d'IA générative de Google, Anthropic, OpenAI et Mistral, et restitue émissions de gaz à effet de serre, consommation d'eau et d'électricité par token, avec une vue cycle de vie et des bonnes pratiques de réduction. Fruit d'un an de travail conjoint SNCF, Resilio et Wavestone.",
+   "url": "https://github.com/SNCFdevelopers/ImpactIA",
+   "theme": "IA",
+   "domaine": "Back-End",
+   "type": "Outil",
+   "profil": "Informaticien/Expert",
+   "cout": "Gratuit",
+   "tags": [
+    "IA",
+    "Mesure",
+    "Empreinte Carbone",
+    "ACV",
+    "Open Source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
   },
   {
    "id": "impactbench-mit-media-lab",
@@ -3435,6 +3456,26 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "libroubli",
+   "nom": "Libroubli",
+   "description": "Outil libre qui prépare, depuis votre propre messagerie, les demandes d'effacement de vos données personnelles auprès de près de 500 courtiers en données. Il choisit le texte applicable (RGPD article 17 ou CCPA), rédige chaque lettre, regroupe les sites d'un même groupe, suit les délais légaux et prépare les relances. Registre des courtiers ouvert, exécution locale, licence EUPL 1.2.",
+   "url": "https://github.com/gridboy/libroubli",
+   "theme": "Respect de la vie privée, transparence et éthique",
+   "domaine": "",
+   "type": "Outil",
+   "profil": "Tout public/débutant",
+   "cout": "Gratuit",
+   "tags": [
+    "RGPD",
+    "Data privacy",
+    "Données personnelles",
+    "Open Source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
   },
   {
    "id": "matrice-de-captology",

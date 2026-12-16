@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — full catalogue
 
 Source: https://sustainableit-tools.isit-europe.org/en/ — Institute for Sustainable IT (ISIT).
-Generated on 2026-12-15. 360 resources.
+Generated on 2026-12-16. 362 resources.
 
 ## AI
 
@@ -46,7 +46,7 @@ Ethical guidelines for trustworthy AI
 Website: https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai — Entry: https://sustainableit-tools.isit-europe.org/en/tools/ethics-guidelines-for-trustworthy-ai.html — Type: Documentation — Audience: General public / Beginner — Keywords: AI, Ai, Artificial Intelligence, Ethics
 
 ### eval_impact_ia (INR)
-INR resource base for building an AI environmental impact calculator: LCA method plus reusable code bricks, for four indicators — carbon (gCO₂e), energy (kWh), water (L) and abiotic resources (gSb eq). Curated documentary and software references, a methodology proposal, and the full sweep in SOURCES.md. Replaces the Impact'IA (SNCF) reference.
+INR resource base for building an AI environmental impact calculator: LCA method plus reusable code bricks, for four indicators — carbon (gCO₂e), energy (kWh), water (L) and abiotic resources (gSb eq). Curated documentary and software references, a methodology proposal, and the full sweep in SOURCES.md.
 Website: https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia — Entry: https://sustainableit-tools.isit-europe.org/en/tools/eval-impact-ia.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: AI, Measurement, Carbon footprint, Life-cycle assessment, Open source
 
 ### Green Claude
@@ -64,6 +64,10 @@ Website: https://github.com/Institut-du-Numerique-Responsable/green-vibe — Ent
 ### Green-ai
 The Green AI Standard aims to develop a standard and raise awareness of best environmental practices in AI research and development
 Website: https://github.com/daviddao/green-ai — Entry: https://sustainableit-tools.isit-europe.org/en/tools/green-ai.html — Type: Documentation — Audience: IT professional / Expert — Keywords: AI, Artificial Intelligence
+
+### Impact'IA (SNCF)
+Environmental footprint calculator for large language models, with a detailed methodology document. Covers thirty generative AI models from Google, Anthropic, OpenAI and Mistral, reporting greenhouse gas emissions, water and electricity use per token, with a life-cycle view and reduction practices. Built jointly by SNCF, Resilio and Wavestone.
+Website: https://github.com/SNCFdevelopers/ImpactIA — Entry: https://sustainableit-tools.isit-europe.org/en/tools/impact-ia-sncf.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: AI, Measurement, Carbon footprint, Life-cycle assessment, Open source
 
 ### ImpactBench (MIT Media Lab)
 Open benchmark from the MIT Media Lab that measures how generative AI models affect people's well-being: learning and independent thinking, mental health, creativity, decision-making, social connection and dependence on AI. The explorer compares models by scenario and by audience (adults, teens), and each model gets an "AI nutrition label" of its behaviours.
@@ -1168,6 +1172,10 @@ Website: https://github.com/LINCnil/Guide-RGPD-du-developpeur — Entry: https:/
 ### Https everywhere
 HTTPS Everywhere is a Firefox, Chrome and Opera extension that encrypts communications with many websites making browsing more secure.
 Website: https://www.eff.org/https-everywhere — Entry: https://sustainableit-tools.isit-europe.org/en/tools/https-everywhere.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: Browser, Data privacy
+
+### Libroubli
+Free tool that prepares, from your own mailbox, erasure requests for your personal data to nearly 500 data brokers. It picks the applicable law (GDPR Article 17 or CCPA), drafts each letter, groups sites owned by the same company, tracks legal deadlines and prepares follow-ups. Open broker registry, runs locally, EUPL 1.2 licence.
+Website: https://github.com/gridboy/libroubli — Entry: https://sustainableit-tools.isit-europe.org/en/tools/libroubli.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: GDPR, Data privacy, Personal data, Open Source
 
 ### Personal data
 Understanding the concepts of "personal data", "purpose" and "processing" is essential for the development of an application that respects the law and user data. Be careful, in particular, not to confuse "anonymization" and "pseudonymization" which have very precise definitions in the GDPR.

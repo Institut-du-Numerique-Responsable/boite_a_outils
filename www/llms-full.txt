@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-12-15. 374 ressources.
+Généré le 2026-12-16. 376 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -543,7 +543,7 @@ Rapport sur les impacts environnementaux du numérique en Europe (= études de c
 Site : https://www.greens-efa.eu/fr/article/document/digital-technologies-in-europe-9542 — Fiche : https://sustainableit-tools.isit-europe.org/outils/etude-de-cas-sur-l-ia-en-europe.html — Type : Etude
 
 ### eval_impact_ia (INR)
-Base de ressources de l'INR pour construire un calculateur d'impact environnemental de l'IA : méthode (ACV) et briques de code réutilisables, pour quatre indicateurs — carbone (gCO₂e), énergie (kWh), eau (L) et ressources abiotiques (gSb eq). Références documentaires et logicielles sélectionnées, proposition de méthodologie, balayage complet dans SOURCES.md. Remplace la référence à Impact'IA (SNCF).
+Base de ressources de l'INR pour construire un calculateur d'impact environnemental de l'IA : méthode (ACV) et briques de code réutilisables, pour quatre indicateurs — carbone (gCO₂e), énergie (kWh), eau (L) et ressources abiotiques (gSb eq). Références documentaires et logicielles sélectionnées, proposition de méthodologie, balayage complet dans SOURCES.md.
 Site : https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia — Fiche : https://sustainableit-tools.isit-europe.org/outils/eval-impact-ia.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Mesure, Empreinte Carbone, ACV, Open Source
 
 ### Green Claude
@@ -561,6 +561,10 @@ Site : https://github.com/Institut-du-Numerique-Responsable/green-vibe — Fiche
 ### Green-ai
 Le Green AI Standard vise à développer une norme et à sensibiliser aux meilleures pratiques environnementales dans la recherche et le développement de l'IA
 Site : https://github.com/daviddao/green-ai — Fiche : https://sustainableit-tools.isit-europe.org/outils/green-ai.html — Type : Documentation — Public : Informaticien/Expert — Mots-clés : IA
+
+### Impact'IA (SNCF)
+Calculateur d'empreinte environnementale des grands modèles de langage, accompagné d'un document de méthodologie détaillé. Couvre 30 modèles d'IA générative de Google, Anthropic, OpenAI et Mistral, et restitue émissions de gaz à effet de serre, consommation d'eau et d'électricité par token, avec une vue cycle de vie et des bonnes pratiques de réduction. Fruit d'un an de travail conjoint SNCF, Resilio et Wavestone.
+Site : https://github.com/SNCFdevelopers/ImpactIA — Fiche : https://sustainableit-tools.isit-europe.org/outils/impact-ia-sncf.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Mesure, Empreinte Carbone, ACV, Open Source
 
 ### ImpactBench (MIT Media Lab)
 Banc d'essai ouvert du MIT Media Lab qui mesure l'effet des modèles d'IA générative sur le bien-être des personnes : apprentissage et autonomie de pensée, santé mentale, créativité, prise de décision, liens sociaux et dépendance à l'IA. L'explorateur compare les modèles par scénario et par public (adultes, adolescents), et chaque modèle reçoit une « étiquette nutritionnelle » de ses comportements. Interface en anglais.
@@ -740,6 +744,10 @@ Site : https://github.com/LINCnil/Guide-RGPD-du-developpeur — Fiche : https://
 ### Https everywhere
 HTTPS Everywhere est une extension Firefox, Chrome et Opera qui crypte les communications avec de nombreux sites Web ce qui rend la navigation plus sécurisée.
 Site : https://www.eff.org/https-everywhere — Fiche : https://sustainableit-tools.isit-europe.org/outils/https-everywhere.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Data Privacy, Navigateur
+
+### Libroubli
+Outil libre qui prépare, depuis votre propre messagerie, les demandes d'effacement de vos données personnelles auprès de près de 500 courtiers en données. Il choisit le texte applicable (RGPD article 17 ou CCPA), rédige chaque lettre, regroupe les sites d'un même groupe, suit les délais légaux et prépare les relances. Registre des courtiers ouvert, exécution locale, licence EUPL 1.2.
+Site : https://github.com/gridboy/libroubli — Fiche : https://sustainableit-tools.isit-europe.org/outils/libroubli.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : RGPD, Data privacy, Données personnelles, Open Source
 
 ### Matrice de captology
 Analyse de la captation et persuasion du service
