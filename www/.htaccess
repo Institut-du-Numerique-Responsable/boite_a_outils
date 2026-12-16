@@ -24,12 +24,12 @@ RewriteCond %{ENV:HTTPS} !on
 RewriteCond %{HTTP:X-Forwarded-Proto} !=https
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-# HSTS : à décommenter seulement une fois le HTTPS vérifié sur tout le site,
-# sous-domaines compris. L'engagement est tenu par le navigateur pendant un an
-# et ne peut pas être annulé à distance.
-# <IfModule mod_headers.c>
-#   Header always set Strict-Transport-Security "max-age=31536000"
-# </IfModule>
+# HSTS, activé le 2026-12-16 après vérification du HTTPS sur tout le site.
+# Le navigateur tient l'engagement pendant un an et on ne peut pas l'annuler à
+# distance. Pas d'includeSubDomains : l'en-tête ne couvre que ce nom d'hôte.
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
 
 # ------------------------------------------- anciennes URL → nouvelles
 # Les catégories de l'ancienne base deviennent des pages de thème. On vise la
