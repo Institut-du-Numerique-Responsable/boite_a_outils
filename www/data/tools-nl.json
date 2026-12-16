@@ -6247,6 +6247,26 @@
    "lien_ok": "ok",
    "verifie_le": "2026-12-16",
    "ajoute_le": "2026"
+  },
+  {
+   "id": "colorpairlab",
+   "nom": "ColorPairLab",
+   "description": "Gratis online contrastchecker, zonder account. Hij vergelijkt twee dekkende sRGB-kleuren, berekent de contrastverhouding en toont de WCAG 2.2 AA- en AAA-drempels voor gewone en grote tekst. Hij stelt ook aanpassingen voor die een van beide kleuren behouden. Berekening in de browser, openbare methode. Interface in het Engels. Een goed resultaat vervangt geen volledige toegankelijkheidsaudit.",
+   "url": "https://colorpairlab.online/tools/contrast-checker/",
+   "theme": "Toegankelijkheid & inclusie",
+   "domaine": "Front-end",
+   "type": "Hulpmiddel",
+   "profil": "Contentmaker / Gemiddeld",
+   "cout": "Gratis",
+   "tags": [
+    "Toegankelijkheid",
+    "Contrast",
+    "Kleur",
+    "WCAG"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
   }
  ]
 }

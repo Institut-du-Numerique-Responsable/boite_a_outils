@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — full catalogue
 
 Source: https://sustainableit-tools.isit-europe.org/en/ — Institute for Sustainable IT (ISIT).
-Generated on 2026-12-16. 364 resources.
+Generated on 2026-12-16. 365 resources.
 
 ## AI
 
@@ -162,6 +162,10 @@ Website: https://vispero.com/lp/color-contrast-checker/ — Entry: https://susta
 ### Color safe
 Allows you to create a graphic charter by following the recommendations of WCAG.
 Website: http://colorsafe.co/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/color-safe.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: Accessibility
+
+### ColorPairLab
+Free online contrast checker, no account needed. It compares two opaque sRGB colours, computes the contrast ratio and shows the WCAG 2.2 AA and AAA thresholds for normal and large text. It also suggests adjustments that keep one of the two colours. Runs in the browser, with a public methodology. A passing result does not replace a full accessibility audit.
+Website: https://colorpairlab.online/tools/contrast-checker/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/colorpairlab.html — Type: Tool — Audience: Content creator / Intermediate — Access: Free — Keywords: Accessibility, Contrast, Colour, WCAG
 
 ### Contrast Advisor (FACIL'iti)
 A contrast checker that goes beyond a pass or fail verdict: it suggests the closest compliant colours to the ones you picked, so corrections happen at design time rather than after the audit. Covers RGAA criteria 3.2, 3.3 and 10.6 (text, components, links). Free to use, no account required.

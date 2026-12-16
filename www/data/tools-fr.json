@@ -6975,6 +6975,26 @@
    "lien_ok": "ok",
    "verifie_le": "2026-12-16",
    "ajoute_le": "2026"
+  },
+  {
+   "id": "colorpairlab",
+   "nom": "ColorPairLab",
+   "description": "Vérificateur de contraste en ligne, gratuit et sans compte. Il compare deux couleurs opaques sRGB, calcule le rapport de contraste et indique les seuils WCAG 2.2 AA et AAA pour le texte courant et les grands textes. Il propose aussi des ajustements qui conservent l'une des deux couleurs. Calcul dans le navigateur, méthode publique. Interface en anglais. Un bon résultat ne remplace pas un audit RGAA.",
+   "url": "https://colorpairlab.online/tools/contrast-checker/",
+   "theme": "Accessibilité & inclusivité",
+   "domaine": "Front-end",
+   "type": "Outil",
+   "profil": "Créateur contenu/Intermédiaire",
+   "cout": "Gratuit",
+   "tags": [
+    "Accessibilité",
+    "Contraste",
+    "Couleur",
+    "WCAG"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
   }
  ]
 }

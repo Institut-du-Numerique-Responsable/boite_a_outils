@@ -481,6 +481,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/en/tools/colorpairlab.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/contrast-advisor-facil-iti.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -2761,6 +2767,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/colorpairlab.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/contrast-advisor-facil-iti.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -5036,6 +5048,12 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/color-safe.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sustainableit-tools.isit-europe.org/outils/colorpairlab.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

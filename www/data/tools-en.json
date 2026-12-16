@@ -6262,6 +6262,26 @@
    "lien_ok": "ok",
    "verifie_le": "2026-12-16",
    "ajoute_le": "2026"
+  },
+  {
+   "id": "colorpairlab",
+   "nom": "ColorPairLab",
+   "description": "Free online contrast checker, no account needed. It compares two opaque sRGB colours, computes the contrast ratio and shows the WCAG 2.2 AA and AAA thresholds for normal and large text. It also suggests adjustments that keep one of the two colours. Runs in the browser, with a public methodology. A passing result does not replace a full accessibility audit.",
+   "url": "https://colorpairlab.online/tools/contrast-checker/",
+   "theme": "Accessibility & inclusion",
+   "domaine": "Front-end",
+   "type": "Tool",
+   "profil": "Content creator / Intermediate",
+   "cout": "Free",
+   "tags": [
+    "Accessibility",
+    "Contrast",
+    "Colour",
+    "WCAG"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
   }
  ]
 }
