@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — volledige catalogus
 
 Bron: https://sustainableit-tools.isit-europe.org/nl/ — Institute for Sustainable IT (ISIT).
-Gegenereerd op 2026-12-16. 361 hulpmiddelen.
+Gegenereerd op 2026-12-16. 362 hulpmiddelen.
 
 ## AI
 
@@ -1016,6 +1016,10 @@ Website: https://github.com/LINCnil/Guide-RGPD-du-developpeur — Fiche: https:/
 ### HTTPS Everywhere
 HTTPS Everywhere is een extensie voor Firefox, Chrome en Opera die de communicatie met veel websites versleutelt en het surfen zo veiliger maakt.
 Website: https://www.eff.org/https-everywhere — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/https-everywhere.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Browser, Gegevensbescherming
+
+### Libroubli
+Vrij hulpmiddel dat vanuit uw eigen mailbox verzoeken tot wissing van uw persoonsgegevens voorbereidt bij bijna 500 databrokers. Het kiest de toepasselijke wet (AVG artikel 17 of CCPA), stelt elke brief op, bundelt sites van hetzelfde bedrijf, volgt de wettelijke termijnen en bereidt herinneringen voor. Open brokerregister, draait lokaal, EUPL 1.2-licentie.
+Website: https://github.com/gridboy/libroubli — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/libroubli.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: AVG, Gegevensbescherming, Persoonsgegevens, Open Source
 
 ### Personal data
 De begrippen « persoonsgegevens », « doeleinde » en « verwerking » begrijpen is essentieel om een toepassing te ontwikkelen die de wet en de gegevens van gebruikers respecteert. Let er in het bijzonder op « anonimisering » en « pseudonimisering » niet te verwarren: de AVG geeft er zeer precieze definities aan.

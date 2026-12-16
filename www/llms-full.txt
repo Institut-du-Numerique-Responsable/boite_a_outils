@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-12-16. 375 ressources.
+Généré le 2026-12-16. 376 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -744,6 +744,10 @@ Site : https://github.com/LINCnil/Guide-RGPD-du-developpeur — Fiche : https://
 ### Https everywhere
 HTTPS Everywhere est une extension Firefox, Chrome et Opera qui crypte les communications avec de nombreux sites Web ce qui rend la navigation plus sécurisée.
 Site : https://www.eff.org/https-everywhere — Fiche : https://sustainableit-tools.isit-europe.org/outils/https-everywhere.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Data Privacy, Navigateur
+
+### Libroubli
+Outil libre qui prépare, depuis votre propre messagerie, les demandes d'effacement de vos données personnelles auprès de près de 500 courtiers en données. Il choisit le texte applicable (RGPD article 17 ou CCPA), rédige chaque lettre, regroupe les sites d'un même groupe, suit les délais légaux et prépare les relances. Registre des courtiers ouvert, exécution locale, licence EUPL 1.2.
+Site : https://github.com/gridboy/libroubli — Fiche : https://sustainableit-tools.isit-europe.org/outils/libroubli.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : RGPD, Data privacy, Données personnelles, Open Source
 
 ### Matrice de captology
 Analyse de la captation et persuasion du service

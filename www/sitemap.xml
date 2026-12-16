@@ -1327,6 +1327,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/en/tools/libroubli.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/lighthouse.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -3584,6 +3590,12 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/les-bons-clics.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/libroubli.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5912,6 +5924,12 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/libres-blancs-sur-la-communication-responsable.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sustainableit-tools.isit-europe.org/outils/libroubli.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>

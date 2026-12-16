@@ -4300,6 +4300,26 @@
    "verifie_le": "2026-08-15"
   },
   {
+   "id": "libroubli",
+   "nom": "Libroubli",
+   "description": "Vrij hulpmiddel dat vanuit uw eigen mailbox verzoeken tot wissing van uw persoonsgegevens voorbereidt bij bijna 500 databrokers. Het kiest de toepasselijke wet (AVG artikel 17 of CCPA), stelt elke brief op, bundelt sites van hetzelfde bedrijf, volgt de wettelijke termijnen en bereidt herinneringen voor. Open brokerregister, draait lokaal, EUPL 1.2-licentie.",
+   "url": "https://github.com/gridboy/libroubli",
+   "theme": "Privacy, transparantie & ethiek",
+   "domaine": "",
+   "type": "Hulpmiddel",
+   "profil": "Algemeen publiek / Beginner",
+   "cout": "Gratis",
+   "tags": [
+    "AVG",
+    "Gegevensbescherming",
+    "Persoonsgegevens",
+    "Open Source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "personal-data",
    "nom": "Personal data",
    "description": "De begrippen « persoonsgegevens », « doeleinde » en « verwerking » begrijpen is essentieel om een toepassing te ontwikkelen die de wet en de gegevens van gebruikers respecteert. Let er in het bijzonder op « anonimisering » en « pseudonimisering » niet te verwarren: de AVG geeft er zeer precieze definities aan.",

@@ -4940,6 +4940,26 @@
    "verifie_le": "2026-08-15"
   },
   {
+   "id": "libroubli",
+   "nom": "Libroubli",
+   "description": "Free tool that prepares, from your own mailbox, erasure requests for your personal data to nearly 500 data brokers. It picks the applicable law (GDPR Article 17 or CCPA), drafts each letter, groups sites owned by the same company, tracks legal deadlines and prepares follow-ups. Open broker registry, runs locally, EUPL 1.2 licence.",
+   "url": "https://github.com/gridboy/libroubli",
+   "theme": "Privacy, transparency & ethics",
+   "domaine": "",
+   "type": "Tool",
+   "profil": "General public / Beginner",
+   "cout": "Free",
+   "tags": [
+    "GDPR",
+    "Data privacy",
+    "Personal data",
+    "Open Source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "personal-data",
    "nom": "Personal data",
    "description": "Understanding the concepts of \"personal data\", \"purpose\" and \"processing\" is essential for the development of an application that respects the law and user data. Be careful, in particular, not to confuse \"anonymization\" and \"pseudonymization\" which have very precise definitions in the GDPR.",
