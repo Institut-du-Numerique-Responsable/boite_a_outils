@@ -310,3 +310,59 @@ pas toucher aux fiches déjà traduites.
 Ces écarts viennent peut-être d'un enrichissement volontaire à partir du
 catalogue français. Si c'est le cas, la règle mérite d'être écrite, pour que les
 lots suivants s'y conforment.
+
+# Allemand (DE)
+
+## Traduction complète du catalogue, 2026-12-17 (371 fiches)
+
+Le catalogue allemand reprend les 371 fiches du catalogue néerlandais : mêmes
+identifiants, mêmes noms de produits corrigés, mêmes tags nettoyés. Les
+descriptions viennent de l'anglais et du néerlandais ; en cas de désaccord, le
+néerlandais relu fait foi. Un relecteur germanophone doit valider les points
+ci-dessous avant toute communication sur la version allemande.
+
+### Libellés de thèmes appliqués
+
+Ils servent de filtres et de slugs d'URL (`/de/topics/…`) : les changer après
+publication casse les liens.
+
+| Néerlandais | Allemand appliqué |
+| ----------- | ----------------- |
+| AI | KI |
+| Toegankelijkheid & inclusie | Barrierefreiheit & Inklusion |
+| Web-ecodesign | Web-Ökodesign |
+| WEEE & hardware | Elektroschrott & Hardware |
+| Datasoberheid | Datensparsamkeit |
+| Meting & beoordeling | Messung & Bewertung |
+| Bewustmaking & opleiding | Sensibilisierung & Schulung |
+| Organisatorische routekaart | Organisatorischer Fahrplan |
+| Energie- & grondstoffenbeheer | Energie- & Ressourcenmanagement |
+| Innovatie & onderzoek | Innovation & Forschung |
+| Marketing & communicatie | Marketing & Kommunikation |
+| Privacy, transparantie & ethiek | Datenschutz, Transparenz & Ethik |
+| Referenties & gidsen | Referenzen & Leitfäden |
+| Webdesign | Webdesign |
+
+### Points à relire
+
+- **Domaine `Klimaaturgentie`** traduit par `Klimanotstand`. Le sens exact du
+  domaine source (« Urgence Climatique ») reste flou.
+- **Tags fusionnés** : `AVG` et `RGPD` donnent `DSGVO`, `Open Source` et
+  `Open source` donnent `Open Source`, `Open data` et `OpenData` donnent
+  `Open Data`, `Persoonlijke gegevens` et `Persoonsgegevens` donnent
+  `Personenbezogene Daten`.
+- **Tags interprétés** : `Vermogen` devient `Leistung` (puissance, pas
+  patrimoine), `Mix` devient `Energiemix`, `MVO` devient `CSR`, `Soberheid`
+  devient `Sparsamkeit`, `Omzetter` devient `Wandler`.
+- **« sobriety »** est rendu par `Suffizienz` dans `editorial-sobriety-framework`
+  et `gpc-onr`.
+- **Sources anglaise et néerlandaise divergentes** : `anatomy-of-a-cew` (la
+  description anglaise semble ne pas correspondre à la ressource),
+  `green-ai`, `principles-of-green-software`, `sustainable-development-goals`.
+  La description anglaise est aussi incohérente sur `ethereum-energy-consumption`,
+  `lowtus`, `software-management-plans` et `futur-eco`. Ces fiches suivent le
+  néerlandais ; la source anglaise est à corriger.
+- **Profil `Content-Ersteller / Fortgeschrittene`** : masculin générique, à
+  confirmer selon la politique d'écriture inclusive de l'ISIT.
+- **Mentions légales et À propos** restent en français ; les pages allemandes y
+  renvoient avec `lang="fr"`.

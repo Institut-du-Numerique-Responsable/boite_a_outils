@@ -47,7 +47,7 @@ _LOCALES = {
     },
     "de": {
         "code": "de",
-        "published": False,
+        "published": True,
         "language_name": "Deutsch",
         "native_name": "Deutsch",
         "main_navigation": "Hauptnavigation",

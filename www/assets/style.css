@@ -62,6 +62,9 @@ a {
   outline: 3px solid var(--ambre);
   outline-offset: 2px;
   border-radius: 2px;
+  /* L'ambre seul ne contraste qu'à 1,74:1 sur fond clair (WCAG 1.4.11 demande 3:1) :
+     un liseré encre comble l'écart entre l'élément et l'anneau. */
+  box-shadow: 0 0 0 2px var(--encre);
 }
 
 .lien-evitement {

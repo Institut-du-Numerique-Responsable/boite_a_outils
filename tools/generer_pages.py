@@ -42,8 +42,10 @@ LANGUES = {
         "intro": "{n} ressources du numérique responsable classées dans le thème « {theme} », "
                  "sélectionnées et vérifiées par l'Institut du Numérique Responsable.",
         "meta_accueil": "La Boîte à outils NR : {n} outils, guides et référentiels du numérique "
-                        "responsable, sélectionnés par l'Institut du Numérique Responsable. "
-                        "Tous les liens sont vérifiés.",
+                        "responsable, sélectionnés par l'INR. Tous les liens sont vérifiés.",
+        "intro_court": "{n} ressources du numérique responsable : {theme}. Sélection vérifiée "
+                       "par l'INR.",
+        "meta_fiche": "{description} Ressource « {theme} » sélectionnée par l'INR.",
         "og_accueil": "{n} outils du numérique responsable, filtrables par thème, public et type. "
                       "Liens vérifiés.",
         "retour": "Filtrer tout le catalogue sur ce thème",
@@ -78,6 +80,8 @@ LANGUES = {
         "autre_langue": ("../../", "Français", "fr"),
         "intro": "{n} sustainable IT resources filed under « {theme} », selected and checked by "
                  "the Institute for Sustainable IT (ISIT).",
+        "intro_court": "{n} sustainable IT resources: {theme}. Selected and checked by ISIT.",
+        "meta_fiche": "{description} A « {theme} » resource selected by ISIT.",
         "meta_accueil": "The Sustainable IT Toolbox: {n} sustainable IT tools, guides and frameworks "
                         "curated by the Institute for Sustainable IT (ISIT). Every link is checked.",
         "og_accueil": "{n} sustainable IT tools, filterable by topic, audience and type. "
@@ -122,8 +126,9 @@ LANGUES["nl"].update({
     "intro": "{n} hulpmiddelen voor duurzame IT binnen het thema « {theme} », geselecteerd en "
              "gecontroleerd door het Institute for Sustainable IT (ISIT).",
     "meta_accueil": "De Sustainable IT Toolbox: {n} duurzame IT-hulpmiddelen, gidsen en "
-                    "referentiekaders, samengesteld door het Institute for Sustainable IT (ISIT). "
-                    "Alle links zijn gecontroleerd.",
+                    "referentiekaders, samengesteld door ISIT. Alle links zijn gecontroleerd.",
+    "intro_court": "{n} hulpmiddelen voor duurzame IT: {theme}. Geselecteerd door ISIT.",
+    "meta_fiche": "{description} Hulpmiddel « {theme} », geselecteerd door ISIT.",
     "og_accueil": "{n} duurzame IT-hulpmiddelen, filterbaar op thema, doelgroep en type. "
                   "Links gecontroleerd.",
     "retour": "De volledige catalogus op dit thema filteren",
@@ -144,15 +149,48 @@ LANGUES["nl"].update({
               "cout": "Toegang", "domaine": "Technisch domein",
               "tags": "Trefwoorden", "verif": "Link gecontroleerd op"},
 })
+# Interface allemande.
+LANGUES["de"].update({
+    "titre_site": "Sustainable IT Toolbox",
+    "nav": [("../", "Werkzeuge"), ("../../a-propos.html", "Über uns"),
+            ("https://institutnr.org", "ISIT-Website")],
+    "autre_langue": ("../../", "Français", "fr"),
+    "intro": "{n} Ressourcen für nachhaltige IT zum Thema « {theme} », ausgewählt und "
+             "geprüft vom Institute for Sustainable IT (ISIT).",
+    "meta_accueil": "Die Sustainable IT Toolbox: {n} Werkzeuge, Leitfäden und Referenzrahmen "
+                    "für nachhaltige IT, ausgewählt vom ISIT. Alle Links sind geprüft.",
+    "intro_court": "{n} Ressourcen für nachhaltige IT: {theme}. Ausgewählt vom ISIT.",
+    "meta_fiche": "{description} Ressource « {theme} », ausgewählt vom ISIT.",
+    "og_accueil": "{n} Werkzeuge für nachhaltige IT, filterbar nach Thema, Zielgruppe und Typ. "
+                  "Links geprüft.",
+    "retour": "Den gesamten Katalog nach diesem Thema filtern",
+    "tous": "Alle Themen",
+    "verifie": "Link geprüft am",
+    "doute": "Link erneut prüfen",
+    "gratuit": "Kostenlos",
+    "payant": "Kostenpflichtig",
+    "sommaire_titre": "Der Katalog nach Themen",
+    "sommaire_intro": "Jedes Thema bündelt Ressourcen aus einem Bereich der nachhaltigen IT.",
+    "ressources": "Ressourcen",
+    "acceder": "Zur Ressource",
+    "site_officiel": "Offizielle Website",
+    "a_propos_ressource": "Über diese Ressource",
+    "voisines": "Im selben Thema",
+    "accueil": "Startseite",
+    "champ": {"theme": "Thema", "type": "Typ", "profil": "Zielgruppe",
+              "cout": "Zugang", "domaine": "Technischer Bereich",
+              "tags": "Schlagwörter", "verif": "Link geprüft am"},
+})
 LANGUES["fr"]["published"] = True
 LANGUES["en"]["published"] = True
 LANGUES["nl"]["published"] = True
+LANGUES["de"]["published"] = True
 
 
-# Libellés des catalogues fr, en et nl : un libellé oublié ici prive les fiches
+# Libellés des catalogues fr, en, nl et de : un libellé oublié ici prive les fiches
 # de cette langue du type SoftwareApplication ou de leur offre gratuite.
-TYPES_OUTIL = ("Outil", "Tool", "Hulpmiddel")
-COUTS_GRATUITS = ("Gratuit", "Free", "Gratis")
+TYPES_OUTIL = ("Outil", "Tool", "Hulpmiddel", "Werkzeug")
+COUTS_GRATUITS = ("Gratuit", "Free", "Gratis", "Kostenlos")
 
 def selecteur_langues(lang, profondeur, page_url=None):
     """Sélecteur de langue replié par défaut.
@@ -184,7 +222,7 @@ def selecteur_langues(lang, profondeur, page_url=None):
     # affiché une fois la page passée en anglais puisque c'est la langue
     # actuelle qui parle d'elle-même dans sa propre langue — un code à deux
     # lettres, lui, ne dépend d'aucune langue et ne trompe personne.
-    etiquette = {"fr": "Choisir la langue", "nl": "Kies een taal"}.get(lang, "Choose language")
+    etiquette = {"fr": "Choisir la langue", "nl": "Kies een taal", "de": "Sprache wählen"}.get(lang, "Choose language")
     return (f'      <details class="entete__langues">\n'
             f'        <summary aria-label="{e(etiquette)}">'
             f'<span aria-hidden="true">\U0001F310</span> {lang.upper()}</summary>\n'
@@ -221,7 +259,7 @@ def date_lisible(iso, lang):
     if lang == "en" or not iso or iso.count("-") != 2:
         return iso
     a, m, j = iso.split("-")
-    return f"{j}/{m}/{a}"
+    return f"{j}.{m}.{a}" if lang == "de" else f"{j}/{m}/{a}"
 
 
 def entete(lang, conf, titre, description, canonique, profondeur):
@@ -254,7 +292,7 @@ def entete(lang, conf, titre, description, canonique, profondeur):
 <meta property="og:type" content="website">
 <meta property="og:url" content="{e(canonique)}">
 <meta property="og:site_name" content="{e(conf['titre_site'])}">
-<meta property="og:locale" content="{ {'fr': 'fr_FR', 'nl': 'nl_NL'}.get(lang, 'en_US') }">
+<meta property="og:locale" content="{ {'fr': 'fr_FR', 'nl': 'nl_NL', 'de': 'de_DE'}.get(lang, 'en_US') }">
 <meta property="og:image" content="{DOMAINE}/assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -266,7 +304,7 @@ def entete(lang, conf, titre, description, canonique, profondeur):
 </head>
 <body>
 
-<a class="lien-evitement" href="#contenu">{ {"fr": "Aller au contenu", "nl": "Ga naar de inhoud"}.get(lang, "Skip to content") }</a>
+<a class="lien-evitement" href="#contenu">{ {"fr": "Aller au contenu", "nl": "Ga naar de inhoud", "de": "Zum Inhalt springen"}.get(lang, "Skip to content") }</a>
 
 <header class="entete">
   <div class="entete__inner">
@@ -277,7 +315,7 @@ def entete(lang, conf, titre, description, canonique, profondeur):
         {e(conf['titre_site'])}
       </span>
     </a>
-    <nav class="entete__nav" aria-label="{ {"fr": "Navigation principale", "nl": "Hoofdnavigatie"}.get(lang, "Main navigation") }">
+    <nav class="entete__nav" aria-label="{ {"fr": "Navigation principale", "nl": "Hoofdnavigatie", "de": "Hauptnavigation"}.get(lang, "Main navigation") }">
 {nav}
 {selecteur_langues(lang, profondeur, canonique)}
     </nav>
@@ -309,6 +347,15 @@ def pied(lang, profondeur):
     <div>
       <p><a href="{profondeur}mentions-legales.html" lang="fr" hreflang="fr">Legal notice</a> · <a href="{topics}">Alle thema's</a></p>
       <p>Statische site. Cookievrije meting.</p>"""
+    elif lang == "de":
+        corps = f"""      <p>
+        Sustainable IT Toolbox, betreut vom
+        <a href="https://institutnr.org" target="_blank" rel="noopener">Institute for Sustainable IT (ISIT)</a>.
+      </p>
+    </div>
+    <div>
+      <p><a href="{profondeur}mentions-legales.html" lang="fr" hreflang="fr">Impressum (französisch)</a> · <a href="{topics}">Alle Themen</a></p>
+      <p>Statische Website. Reichweitenmessung ohne Cookies.</p>"""
     else:
         corps = f"""      <p>
         Sustainable IT Toolbox, maintained by the
@@ -377,7 +424,16 @@ def page_outil(outil, voisines, conf, lang, url_page, url_theme):
     nom = outil["nom"]
     description = outil.get("description") or f"{nom} — ressource du numérique responsable."
     resume = description if len(description) <= 155 else description[:152].rsplit(" ", 1)[0] + "…"
+    # Google coupe vers 60 caractères : le thème ne figure que s'il tient.
     titre = f"{nom} — {outil['theme']} | {conf['titre_site']}"
+    if len(titre) > 60:
+        titre = f"{nom} | {conf['titre_site']}"
+    # Une description trop courte ne décrit rien dans les résultats : on la situe.
+    if len(resume) < 70:
+        complement = conf["meta_fiche"].format(description=resume.rstrip(". ") + ".",
+                                               theme=outil["theme"])
+        if len(complement) <= 160:
+            resume = complement
 
     # --- fil d'Ariane, repris en données structurées plus bas ---------------
     accueil = f"{profondeur}{conf['dossier'] + '/' if conf['dossier'] else ''}"
@@ -427,10 +483,10 @@ def page_outil(outil, voisines, conf, lang, url_page, url_theme):
     loi = ""
     if outil.get("loi"):
         blocs = []
-        concernes_lbl = {"fr": "Qui est concerné", "nl": "Wie is betrokken"}.get(lang, "Who is concerned")
-        depuis_lbl = {"fr": "En vigueur depuis", "nl": "Van kracht sinds"}.get(lang, "In force since")
-        contenu_lbl = {"fr": "Contenu de la loi", "nl": "Inhoud van de wet"}.get(lang, "Content")
-        sanctions_lbl = {"fr": "Sanctions", "nl": "Sancties"}.get(lang, "Penalties")
+        concernes_lbl = {"fr": "Qui est concerné", "nl": "Wie is betrokken", "de": "Wer ist betroffen"}.get(lang, "Who is concerned")
+        depuis_lbl = {"fr": "En vigueur depuis", "nl": "Van kracht sinds", "de": "In Kraft seit"}.get(lang, "In force since")
+        contenu_lbl = {"fr": "Contenu de la loi", "nl": "Inhoud van de wet", "de": "Inhalt des Gesetzes"}.get(lang, "Content")
+        sanctions_lbl = {"fr": "Sanctions", "nl": "Sancties", "de": "Sanktionen"}.get(lang, "Penalties")
         for titre_bloc, valeur in ((concernes_lbl, outil["loi"].get("concernes")),
                                    (depuis_lbl, outil["loi"].get("depuis"))):
             if valeur:
@@ -608,21 +664,21 @@ ALTERNATES = {}
 PAGE_ALTERNATES = {}
 
 THEME_EQUIVALENTS = {
-    "Accessibilité & inclusivité": {"en": "Accessibility & inclusion", "nl": "Toegankelijkheid & inclusie"},
-    "Conception web": {"en": "Web design", "nl": "Webdesign"},
-    "DEEEE et Equipements": {"en": "WEEE & hardware", "nl": "WEEE & hardware"},
-    "Démarche pour les organisations / entreprises": {"en": "Organisational roadmap", "nl": "Organisatorische routekaart"},
-    "Gestion de l'énergie et des ressources": {"en": "Energy & resource management", "nl": "Energie- & grondstoffenbeheer"},
-    "IA": {"en": "AI", "nl": "AI"},
-    "Innovation et recherche": {"en": "Innovation & research", "nl": "Innovatie & onderzoek"},
+    "Accessibilité & inclusivité": {"en": "Accessibility & inclusion", "nl": "Toegankelijkheid & inclusie", "de": "Barrierefreiheit & Inklusion"},
+    "Conception web": {"en": "Web design", "nl": "Webdesign", "de": "Webdesign"},
+    "DEEEE et Equipements": {"en": "WEEE & hardware", "nl": "WEEE & hardware", "de": "Elektroschrott & Hardware"},
+    "Démarche pour les organisations / entreprises": {"en": "Organisational roadmap", "nl": "Organisatorische routekaart", "de": "Organisatorischer Fahrplan"},
+    "Gestion de l'énergie et des ressources": {"en": "Energy & resource management", "nl": "Energie- & grondstoffenbeheer", "de": "Energie- & Ressourcenmanagement"},
+    "IA": {"en": "AI", "nl": "AI", "de": "KI"},
+    "Innovation et recherche": {"en": "Innovation & research", "nl": "Innovatie & onderzoek", "de": "Innovation & Forschung"},
     "Juridique et réglementation": {},
-    "Marketing et Communication": {"en": "Marketing & communication", "nl": "Marketing & communicatie"},
-    "Respect de la vie privée, transparence et éthique": {"en": "Privacy, transparency & ethics", "nl": "Privacy, transparantie & ethiek"},
-    "Références et guides": {"en": "References & guides", "nl": "Referenties & gidsen"},
-    "Sensibilisation et formation": {"en": "Awareness & training", "nl": "Bewustmaking & opleiding"},
-    "Sobriété de ses données": {"en": "Data sobriety", "nl": "Datasoberheid"},
-    "Éco-conception (Web)": {"en": "Web eco-design", "nl": "Web-ecodesign"},
-    "Évaluation et mesure": {"en": "Measurement & assessment", "nl": "Meting & beoordeling"},
+    "Marketing et Communication": {"en": "Marketing & communication", "nl": "Marketing & communicatie", "de": "Marketing & Kommunikation"},
+    "Respect de la vie privée, transparence et éthique": {"en": "Privacy, transparency & ethics", "nl": "Privacy, transparantie & ethiek", "de": "Datenschutz, Transparenz & Ethik"},
+    "Références et guides": {"en": "References & guides", "nl": "Referenties & gidsen", "de": "Referenzen & Leitfäden"},
+    "Sensibilisation et formation": {"en": "Awareness & training", "nl": "Bewustmaking & opleiding", "de": "Sensibilisierung & Schulung"},
+    "Sobriété de ses données": {"en": "Data sobriety", "nl": "Datasoberheid", "de": "Datensparsamkeit"},
+    "Éco-conception (Web)": {"en": "Web eco-design", "nl": "Web-ecodesign", "de": "Web-Ökodesign"},
+    "Évaluation et mesure": {"en": "Measurement & assessment", "nl": "Meting & beoordeling", "de": "Messung & Bewertung"},
 }
 
 
@@ -634,20 +690,33 @@ def construire_alternates():
     moteurs traitent les versions française et anglaise comme deux pages
     concurrentes au lieu de deux traductions.
     """
-    par_url = {}
+    # Les catalogues traduits (en, nl, de…) partagent les identifiants : on les
+    # apparie par id. Apparier par URL échouait dès qu'une traduction corrigeait
+    # l'adresse de la ressource ou que deux fiches pointaient vers la même URL.
+    # Le français a ses propres identifiants : il se raccroche par l'URL.
+    def cle_url(url):
+        return re.sub(r"^https?://(www\.)?", "", url.lower()).rstrip("/")
+
+    par_id, url_vers_id, fr = {}, {}, []
     for lang, conf in LANGUES.items():
         if not conf.get("published"):
             continue
         chemin = os.path.join(WWW, "data", f"tools-{lang}.json")
         with open(chemin, encoding="utf-8") as fichier:
             for outil in json.load(fichier)["outils"]:
-                if not outil.get("url"):
+                adresse = (DOMAINE + "/" + (conf["dossier"] + "/" if conf["dossier"] else "")
+                           + conf["dossier_outil"] + "/" + outil["id"] + ".html")
+                if lang == "fr":
+                    fr.append((outil.get("url"), adresse))
                     continue
-                cle = re.sub(r"^https?://(www\.)?", "", outil["url"].lower()).rstrip("/")
-                par_url.setdefault(cle, {})[lang] = (
-                    DOMAINE + "/" + (conf["dossier"] + "/" if conf["dossier"] else "")
-                    + conf["dossier_outil"] + "/" + outil["id"] + ".html")
-    for equivalents in par_url.values():
+                par_id.setdefault(outil["id"], {})[lang] = adresse
+                if outil.get("url"):
+                    url_vers_id.setdefault(cle_url(outil["url"]), outil["id"])
+    for url, adresse in fr:
+        ident = url_vers_id.get(cle_url(url)) if url else None
+        if ident and "fr" not in par_id[ident]:
+            par_id[ident]["fr"] = adresse
+    for equivalents in par_id.values():
         if len(equivalents) < 2:
             continue
         for lang, adresse in equivalents.items():
@@ -721,6 +790,8 @@ def ecrire_llms():
         f"- [Version texte intégrale de ce catalogue]({DOMAINE}/llms-full.txt)",
         f"- [Version anglaise de ce document]({DOMAINE}/en/llms.txt)",
         f"- [Version néerlandaise de ce document]({DOMAINE}/nl/llms.txt)",
+        f"- [Catalogue complet, allemand (JSON)]({DOMAINE}/data/tools-de.json)",
+        f"- [Version allemande de ce document]({DOMAINE}/de/llms.txt)",
         "",
         "## Thèmes",
         "",
@@ -806,6 +877,8 @@ def ecrire_llms():
         f"- [Full catalogue, Dutch (JSON)]({DOMAINE}/data/tools-nl.json)",
         f"- [Plain-text version of this catalogue]({DOMAINE}/en/llms-full.txt)",
         f"- [Dutch version of this document]({DOMAINE}/nl/llms.txt)",
+        f"- [Full catalogue, German (JSON)]({DOMAINE}/data/tools-de.json)",
+        f"- [German version of this document]({DOMAINE}/de/llms.txt)",
         "",
         "## Topics",
         "",
@@ -938,7 +1011,93 @@ def ecrire_llms():
     with open(os.path.join(dossier_nl, "llms-full.txt"), "w", encoding="utf-8") as fichier:
         fichier.write("\n".join(complet_nl))
 
+    ecrire_llms_de()
     print(f"llms.txt : {len(outils)} ressources FR, {len(outils_en)} EN, {len(outils_nl)} NL")
+
+
+def ecrire_llms_de():
+    """llms.txt et llms-full.txt allemands, calqués sur la version néerlandaise."""
+    with open(os.path.join(WWW, "data", "tools-de.json"), encoding="utf-8") as fichier:
+        outils_de = json.load(fichier)["outils"]
+    themes_de = {}
+    for outil in outils_de:
+        themes_de.setdefault(outil["theme"], []).append(outil)
+
+    allemand = [
+        "# Sustainable IT Toolbox — Institute for Sustainable IT (ISIT)",
+        "",
+        f"> Katalog mit {len(outils_de)} Werkzeugen, Leitfäden, Referenzrahmen und Kursen für "
+        "nachhaltige IT, zusammengestellt vom Institute for Sustainable IT (ISIT). Jeder Link "
+        "wird regelmäßig getestet; Werkzeuge, deren Adresse nicht mehr antwortet, werden "
+        "entfernt, und das Datum der letzten Prüfung steht auf jedem Eintrag.",
+        "",
+        "Das ISIT ist ein französischer gemeinnütziger Verein mit Sitz in La Rochelle und Teil "
+        "eines europäischen Netzwerks von Instituten in Frankreich, Belgien und der Schweiz. Der "
+        "Katalog umfasst Ökodesign digitaler Dienste, die Messung des ökologischen Fußabdrucks, "
+        "Barrierefreiheit, digitale Suffizienz, die Auswirkungen generativer KI, französische und "
+        "europäische Regulierung sowie Sensibilisierung.",
+        "",
+        "## Daten",
+        "",
+        f"- [Vollständiger Katalog, Deutsch (JSON)]({DOMAINE}/data/tools-de.json): "
+        f"{len(outils_de)} Ressourcen mit Name, Beschreibung, URL, Thema, Typ, Zielgruppe, "
+        "Zugang, Schlagwörtern, Linkstatus und Prüfdatum.",
+        f"- [Vollständiger Katalog, Französisch (JSON)]({DOMAINE}/data/tools-fr.json)",
+        f"- [Vollständige Textfassung dieses Katalogs]({DOMAINE}/de/llms-full.txt)",
+        "",
+        "## Themen",
+        "",
+    ]
+    for theme, liste in sorted(themes_de.items()):
+        allemand.append(f"- [{theme}]({DOMAINE}/de/topics/{slug(theme)}.html): "
+                        f"{len(liste)} Ressourcen")
+    allemand += [
+        "",
+        "## Seiten",
+        "",
+        f"- [Katalog nach Themen]({DOMAINE}/de/): Übersicht und Suche",
+        f"- [Über uns]({DOMAINE}/a-propos.html) (Französisch): Auswahlmethode, Linkprüfung",
+        "",
+        "## Zitierbedingungen",
+        "",
+        "Inhalte dürfen mit Quellenangabe „Institute for Sustainable IT (ISIT)“ und einem Link "
+        "auf den jeweiligen Eintrag weiterverwendet werden. Das ISIT ist an den aufgeführten "
+        "Werkzeugen nicht beteiligt und übernimmt keine Gewähr für ihre Eignung für einen "
+        "bestimmten Zweck.",
+        "",
+    ]
+    dossier_de = os.path.join(WWW, "de")
+    os.makedirs(dossier_de, exist_ok=True)
+    with open(os.path.join(dossier_de, "llms.txt"), "w", encoding="utf-8") as fichier:
+        fichier.write("\n".join(allemand))
+
+    complet_de = [
+        "# Sustainable IT Toolbox — vollständiger Katalog",
+        "",
+        f"Quelle: {DOMAINE}/de/ — Institute for Sustainable IT (ISIT).",
+        f"Erstellt am {date.today().isoformat()}. {len(outils_de)} Ressourcen.",
+        "",
+    ]
+    for theme, liste in sorted(themes_de.items()):
+        complet_de += [f"## {theme}", ""]
+        for outil in sorted(liste, key=lambda o: o["nom"].lower()):
+            complet_de.append(f"### {outil['nom']}")
+            if outil.get("description"):
+                complet_de.append(outil["description"])
+            details = []
+            if outil.get("url"):
+                details.append(f"Website: {outil['url']}")
+            details.append(f"Eintrag: {DOMAINE}/de/tools/{outil['id']}.html")
+            for cle, libelle in (("type", "Typ"), ("profil", "Zielgruppe"), ("cout", "Zugang")):
+                if outil.get(cle):
+                    details.append(f"{libelle}: {outil[cle]}")
+            if outil.get("tags"):
+                details.append("Schlagwörter: " + ", ".join(outil["tags"]))
+            complet_de.append(" — ".join(details))
+            complet_de.append("")
+    with open(os.path.join(dossier_de, "llms-full.txt"), "w", encoding="utf-8") as fichier:
+        fichier.write("\n".join(complet_de))
+    print(f"llms.txt DE : {len(outils_de)} ressources")
 
 
 def ecrire_robots():
@@ -1016,7 +1175,8 @@ def elaguer(dossier, attendus):
 def versionner_pages_statiques():
     """Applique la même empreinte aux pages écrites à la main."""
     pages = ["index.html", "a-propos.html", "mentions-legales.html", "404.html",
-             os.path.join("en", "index.html"), os.path.join("nl", "index.html")]
+             os.path.join("en", "index.html"), os.path.join("nl", "index.html"),
+             os.path.join("de", "index.html")]
     for page in pages:
         chemin = os.path.join(WWW, page)
         if not os.path.exists(chemin):
@@ -1091,6 +1251,7 @@ def main():
                       '<meta property="og:description" content="{}">'.format(
                           e(conf["og_accueil"].format(n=len(outils)))),
                       page, count=1)
+        page = re.sub(r'(id="total-outils">)\d+', r"\g<1>" + str(len(outils)), page, count=1)
         with open(chemin_accueil, "w", encoding="utf-8") as sortie:
             sortie.write(page)
 
@@ -1106,12 +1267,16 @@ def main():
             url_page = f"{url_accueil}{conf['dossier_theme']}/{fichier_theme}"
 
             titre = f"{theme} — {len(liste)} {conf['ressources']} | {conf['titre_site']}"
+            if len(titre) > 60:
+                titre = f"{theme} | {conf['titre_site']}"
             description = conf["intro"].format(n=len(liste), theme=theme)
 
             cartes = "\n".join(carte_html(o, conf, lang) for o in liste)
             filtre = f"../?theme={html.escape(theme, quote=True).replace(' ', '%20')}"
 
-            page = entete(lang, conf, titre, description, url_page, profondeur)
+            meta = description if len(description) <= 160 else conf["intro_court"].format(
+                n=len(liste), theme=theme)
+            page = entete(lang, conf, titre, meta, url_page, profondeur)
             page += f"""{jsonld_theme(theme, liste, url_page, lang)}
 
 <main class="page" id="contenu" style="max-width:78rem">
