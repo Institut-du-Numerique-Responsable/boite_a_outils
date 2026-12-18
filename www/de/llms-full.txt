@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — vollständiger Katalog
 
 Quelle: https://sustainableit-tools.isit-europe.org/de/ — Institute for Sustainable IT (ISIT).
-Erstellt am 2026-12-17. 371 Ressourcen.
+Erstellt am 2026-12-18. 365 Ressourcen.
 
 ## Barrierefreiheit & Inklusion
 
@@ -150,11 +150,11 @@ Test und API zur Bewertung der Barrierefreiheit einer externen oder internen Web
 Website: https://www.webaccessibility.com/tools/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/webaccessibility.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Schlagwörter: Barrierefreiheit
 
 ### WP Accessibility
-Barrierefreiheits-Plug-in für WordPress.
+WP Accessibility: WordPress-Plug-in, das häufige Barrieren in Themes behebt, etwa Sprunglinks, fehlende Alternativtexte und Sprachattribute.
 Website: https://fr.wordpress.org/plugins/wp-accessibility/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/wp-accessibility.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Barrierefreiheit, WordPress
 
 ### WP Accessibility Helper
-Barrierefreiheits-Plug-in für WordPress.
+WP Accessibility Helper: WordPress-Plug-in, das eine Barrierefreiheits-Werkzeugleiste (Schriftgröße, Kontrast, gut lesbare Schriften) hinzufügt und häufige Barrieren behebt.
 Website: https://fr.wordpress.org/plugins/wp-accessibility-helper/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/wah.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Barrierefreiheit, WordPress
 
 ## Datenschutz, Transparenz & Ethik
@@ -409,9 +409,9 @@ Website: https://opensustain.tech — Eintrag: https://sustainableit-tools.isit-
 Luftaufnahmen der Salar de Atacama und der Lithium-Verdunstungsbecken von SQM und Albemarle, die den physischen Fußabdruck der Batterie-Lieferkette zeigen.
 Website: https://www.tomhegen.com/collections/the-lithium-series-i — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/photographs-the-lithium-industry.html — Typ: Infografik
 
-### Scaphandre (Hubblo)
+### Scaphandre
 Open-Source-Agent für Energiemetrologie, geschrieben in Rust. Misst die Leistungsaufnahme eines Rechners und ordnet sie Prozess für Prozess zu, auf Bare Metal ebenso wie in virtuellen Maschinen. Stellt die Messwerte für Prometheus bereit.
-Website: https://github.com/hubblo-org/scaphandre — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/scaphandre-hubblo.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Messung, Energie, Open Source
+Website: https://github.com/hubblo-org/scaphandre — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/scaphandre.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Messung, Energie, Open Source
 
 ### Send
 Werkzeuge zur Berechnung von Energieeinsparungen.
@@ -453,9 +453,9 @@ Website: https://accessibilite.numerique.gouv.fr — Eintrag: https://sustainabl
 Open-Source-Python-Bibliothek für die Sicherheit von maschinellem Lernen. ART stellt Werkzeuge bereit, mit denen Entwickler und Forschende Modelle und Anwendungen gegen Angriffe schützen und bewerten können. Unterstützt alle gängigen ML-Frameworks (TensorFlow, Keras, PyTorch, MXNet, scikit-learn, XGBoost, LightGBM, CatBoost, GPy usw.), alle Datentypen (Bilder, Tabellen, Audio, Video usw.) und ML-Aufgaben (Klassifikation, Objekterkennung, Spracherkennung, Generierung, Zertifizierung usw.).
 Website: https://github.com/Trusted-AI/adversarial-robustness-toolbox — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/adversarial-robustness-toolbox.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: KI, Maschinelles Lernen
 
-### Aequitas Framework
+### Aequitas
 Open-Source-Toolkit für Bias-Audits und faires maschinelles Lernen, für Data Scientists, ML-Forschende und politische Entscheidungsträger.
-Website: https://github.com/dssg/aequitas — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/aequitas-framework.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos
+Website: https://github.com/dssg/aequitas — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/aequitas.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos
 
 ### AI Fairness 360 (AIF360)
 Open-Source-Bibliothek mit Verfahren zur Erkennung und Verringerung von Verzerrungen (Bias) in Modellen des maschinellen Lernens über den gesamten Lebenszyklus von KI-Anwendungen. Das Paket AI Fairness 360 ist für Python und R verfügbar.
@@ -528,10 +528,6 @@ Website: https://christophm.github.io/interpretable-ml-book/ — Eintrag: https:
 ### ML CO2 Impact
 Berechnung der CO2-Auswirkungen, speziell für den Anwendungsfall des maschinellen Lernens.
 Website: https://mlco2.github.io/impact/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ml-co2-impact.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: KI, Maschinelles Lernen
-
-### ML CO2 Impact
-Dieser Rechner liefert zwei Zahlen: die ausgestoßenen Brutto-CO2-Emissionen und die näherungsweise kompensierten Emissionen. Die zweite Zahl hängt vom Stromnetz des Cloud-Anbieters ab; die Schätzungen werden aktualisiert, sobald etwas ungenau oder veraltet erscheint.
-Website: https://mlco2.github.io/impact/#compute — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/mlco2.html — Schlagwörter: CO2-Fußabdruck, KI, Maschinelles Lernen
 
 ### Responsible AI course (Académie NR)
 Einstündiger Kurs zu den ethischen, ökologischen und Governance-Fragen der künstlichen Intelligenz, von der Weiterbildungsakademie des ISIT.
@@ -789,10 +785,6 @@ Website: https://patterns.greensoftware.foundation/catalog/cloud/delete-unused-s
 Kostenloser Rechner, der Ihnen hilft, die Auswirkungen Ihrer Website auf den Planeten zu bewerten.
 Website: https://greenframe.io/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/greenframe.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenpflichtig — Schlagwörter: Fußabdruck, Web
 
-### GreenFrame
-GreenFrame berechnet den Fußabdruck Ihrer Website, indem es den Ursprung der CO2-Quellen analysiert: CPU, Netzwerk und Anzeige.
-Website: https://greenframe.io — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/greenframe-2.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenpflichtig — Schlagwörter: Fußabdruck, Messung, Web
-
 ### GreenFrame CLI
 Schätzt den CO2-Fußabdruck eines Nutzerszenarios in einer Webanwendung, über die Kommandozeile, sodass es in der Continuous Integration laufen kann. Entwickelt von Marmelab.
 Website: https://github.com/marmelab/greenframe-cli — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/greenframe-cli.html — Typ: Werkzeug
@@ -994,10 +986,6 @@ Website: https://institutnr.org/clausier-numerique-ecoresponsable — Eintrag: h
 ### Data centre measures catalogue (Green IT Switzerland)
 Katalog mit Empfehlungen und bewährten Praktiken für Rechenzentren, geordnet nach erzielter Wirkung und zugehörigen Kosten.
 Website: https://greenit-switzerland.ch/de/cc-mesures/?lang=fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/data-centre-measures-catalogue-green-it-switzerland.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos
-
-### Data centre recommendations (Green IT Switzerland)
-Katalog mit Empfehlungen und bewährten Praktiken für Rechenzentren.
-Website: https://greenit-switzerland.ch/de/cc-mesures/?lang=fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/data-centre-recommendations-green-it-switzerland.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Bewährte Praktiken, Rechenzentrum, Messung
 
 ### Deploying digital sobriety (The Shift Project)
 Bericht mit operativen Rahmenwerken für digitale Suffizienz: in öffentlicher Strategie und Politik, in Unternehmen und in der privaten Nutzung.
@@ -1333,17 +1321,9 @@ Website: https://www.thinkerview.com/ — Eintrag: https://sustainableit-tools.i
 
 ## Web-Ökodesign
 
-### Aequitas
-Open-Source-Framework für Bias-Audits, mit dem Entwickler, Analysten und politische Entscheidungsträger Machine-Learning-Modelle auf Diskriminierung und Voreingenommenheit prüfen und fundierte, faire Entscheidungen über die Entwicklung und den Einsatz prädiktiver Risikobewertungsinstrumente treffen können.
-Website: https://datasciencepublicpolicy.org/our-work/tools-guides/aequitas/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/aequitas.html — Schlagwörter: Ethik
-
 ### Avolin
 Energiemanagement für IT-Bestände.
 Website: https://ignitetech.ai:443/software-library/verdiem/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/avolin.html — Schlagwörter: Werkzeug
-
-### axe DevTools
-Chrome-Erweiterung zum Testen der Barrierefreiheit im Web.
-Website: https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd?ucbcb=1 — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/axis.html — Schlagwörter: Barrierefreiheit
 
 ### Carbon emissions tracker
 Berechnet den CO2-Ausstoß auf Grundlage von Akkuverbrauch, Autofahrten und weiteren Faktoren. Die Informationen werden dem Nutzer angezeigt und fördern so das Umweltbewusstsein.
@@ -1444,10 +1424,6 @@ Website: https://www.arcep.fr/mes-demarches-et-services/entreprises/fiches-prati
 ### SCAMPI
 Leichte Bibliothek mit SCSS-, HTML- und JavaScript-Komponenten, die der Pidila-Checkliste entspricht: RGAA-Barrierefreiheit, Webcharta des französischen Staates, Ökodesign, bewährte Praktiken von Opquast und das Interoperabilitätsrahmenwerk RGI.
 Website: https://pidila.gitlab.io/scampi/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/scampi.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos
-
-### Scaphandre
-Open-Source-Agent für Energiemetrologie, geschrieben in Rust. Misst die Leistungsaufnahme einer Maschine und weist sie Prozess für Prozess zu, sowohl auf Bare Metal als auch in virtuellen Maschinen. Stellt die Messwerte für Prometheus bereit.
-Website: https://bpetit.nce.re/fr/2021/01/scaphandre-v0.1.1-mesurer-la-consommation-d%C3%A9nergie-des-coulisses-du-num%C3%A9rique/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/scaphandre.html — Schlagwörter: Energie
 
 ### Sustainable Web Design
 Modell für den CO2-Fußabdruck einer Webseite, das zu einer Referenz der Branche geworden ist, zusammen mit den Prinzipien für nachhaltiges Design. Dies ist die Methodik hinter den meisten am Markt erhältlichen Rechnern für den Web-Fußabdruck.

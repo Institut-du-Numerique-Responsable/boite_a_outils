@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — volledige catalogus
 
 Bron: https://sustainableit-tools.isit-europe.org/nl/ — Institute for Sustainable IT (ISIT).
-Gegenereerd op 2026-12-17. 371 hulpmiddelen.
+Gegenereerd op 2026-12-18. 365 hulpmiddelen.
 
 ## AI
 
@@ -9,9 +9,9 @@ Gegenereerd op 2026-12-17. 371 hulpmiddelen.
 Open source Python-bibliotheek voor de beveiliging van machine learning. ART biedt hulpmiddelen waarmee ontwikkelaars en onderzoekers modellen en toepassingen kunnen beschermen en evalueren tegen aanvallen.
 Website: https://github.com/Trusted-AI/adversarial-robustness-toolbox — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/adversarial-robustness-toolbox.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Machine learning
 
-### Aequitas Framework
+### Aequitas
 Open source toolkit voor bias-audits en eerlijke machine learning, voor data scientists, ML-onderzoekers en beleidsmakers.
-Website: https://github.com/dssg/aequitas — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/aequitas-framework.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis
+Website: https://github.com/dssg/aequitas — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/aequitas.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis
 
 ### AI Fairness 360 (AIF360)
 Open source-bibliotheek met technieken om vooroordelen in machine-learningmodellen gedurende de volledige levenscyclus van AI-toepassingen op te sporen en te beperken.
@@ -84,10 +84,6 @@ Website: https://christophm.github.io/interpretable-ml-book/ — Fiche: https://
 ### ML CO2 Impact
 Berekening van de koolstofimpact, specifiek voor machine learning.
 Website: https://mlco2.github.io/impact/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/ml-co2-impact.html — Type: Hulpmiddel — Doelgroep: Contentmaker / Gemiddeld — Toegang: Gratis — Trefwoorden: AI, Machine learning
-
-### ML CO2 Impact
-Deze rekenmodule geeft twee cijfers: de bruto uitgestoten koolstof en de bij benadering gecompenseerde koolstof. Dat tweede cijfer hangt af van het elektriciteitsnet van de cloudleverancier; de schattingen worden bijgewerkt zodra iets onnauwkeurig of verouderd blijkt.
-Website: https://mlco2.github.io/impact/#compute — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/mlco2.html — Trefwoorden: CO2-voetafdruk, AI, Machine learning
 
 ### Responsible AI course (Académie NR)
 Cursus van één uur over de ethische, ecologische en bestuurlijke inzet van artificiële intelligentie, van de opleidingsacademie van ISIT.
@@ -419,9 +415,9 @@ Website: https://opensustain.tech — Fiche: https://sustainableit-tools.isit-eu
 Luchtfoto's van de Salar de Atacama en van de lithiumverdampingsbekkens van SQM en Albemarle, die de fysieke voetafdruk van de batterijketen tonen.
 Website: https://www.tomhegen.com/collections/the-lithium-series-i — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/photographs-the-lithium-industry.html — Type: Infografiek
 
-### Scaphandre (Hubblo)
+### Scaphandre
 Opensource-agent voor energiemetrologie, geschreven in Rust. Meet het opgenomen vermogen van een machine en wijst dat proces per proces toe, zowel op bare metal als in virtuele machines. Stelt de metingen beschikbaar aan Prometheus.
-Website: https://github.com/hubblo-org/scaphandre — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/scaphandre-hubblo.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Meting, Energie, Open source
+Website: https://github.com/hubblo-org/scaphandre — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/scaphandre.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Meting, Energie, Open source
 
 ### Send
 Hulpmiddelen om energiebesparingen te berekenen.
@@ -697,10 +693,6 @@ Website: https://patterns.greensoftware.foundation/catalog/cloud/delete-unused-s
 Gratis rekenmodule om de impact van uw website op de planeet te beoordelen.
 Website: https://greenframe.io/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/greenframe.html — Type: Hulpmiddel — Doelgroep: Contentmaker / Gemiddeld — Toegang: Betaald — Trefwoorden: Voetafdruk, Web
 
-### GreenFrame
-GreenFrame berekent de voetafdruk van uw website door de oorsprong van de koolstofbron te analyseren: CPU, netwerk en weergave.
-Website: https://greenframe.io — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/greenframe-2.html — Type: Hulpmiddel — Doelgroep: Contentmaker / Gemiddeld — Toegang: Betaald — Trefwoorden: Voetafdruk, Meting, Web
-
 ### GreenFrame CLI
 Schat de koolstofvoetafdruk van een gebruikersscenario op een webtoepassing, vanaf de opdrachtregel zodat het in continue integratie kan draaien. Gebouwd door Marmelab.
 Website: https://github.com/marmelab/greenframe-cli — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/greenframe-cli.html — Type: Hulpmiddel
@@ -902,10 +894,6 @@ Website: https://institutnr.org/clausier-numerique-ecoresponsable — Fiche: htt
 ### Data centre measures catalogue (Green IT Switzerland)
 Catalogus van aanbevelingen en goede praktijken voor datacenters, geordend volgens het bereikte effect en de bijbehorende kost.
 Website: https://greenit-switzerland.ch/de/cc-mesures/?lang=fr — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/data-centre-measures-catalogue-green-it-switzerland.html — Type: Gids / Referentiekader — Doelgroep: IT-professional / Expert — Toegang: Gratis
-
-### Data centre recommendations (Green IT Switzerland)
-Catalogus van aanbevelingen en goede praktijken voor datacenters.
-Website: https://greenit-switzerland.ch/de/cc-mesures/?lang=fr — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/data-centre-recommendations-green-it-switzerland.html — Type: Gids / Referentiekader — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Goede praktijken, Datacenter, Meting
 
 ### Deploying digital sobriety (The Shift Project)
 Rapport met operationele kaders voor digitale soberheid: in het overheidsbeleid, binnen ondernemingen en in het privégebruik.
@@ -1278,11 +1266,11 @@ Test en API om de toegankelijkheid van een externe of interne website te beoorde
 Website: https://www.webaccessibility.com/tools/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/webaccessibility.html — Type: Hulpmiddel — Doelgroep: Contentmaker / Gemiddeld — Trefwoorden: Toegankelijkheid
 
 ### WP Accessibility
-Plug-in voor toegankelijkheid voor WordPress.
+WP Accessibility: WordPress-plug-in die veelvoorkomende toegankelijkheidsproblemen in thema's oplost, zoals skiplinks, ontbrekende alt-teksten en taalattributen.
 Website: https://fr.wordpress.org/plugins/wp-accessibility/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/wp-accessibility.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Trefwoorden: Toegankelijkheid, WordPress
 
 ### WP Accessibility Helper
-Plug-in voor toegankelijkheid voor WordPress.
+WP Accessibility Helper: WordPress-plug-in die een toegankelijkheidsbalk toevoegt (lettergrootte, contrast, leesbare lettertypen) en veelvoorkomende toegankelijkheidsproblemen oplost.
 Website: https://fr.wordpress.org/plugins/wp-accessibility-helper/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/wah.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Trefwoorden: Toegankelijkheid, WordPress
 
 ## WEEE & hardware
@@ -1333,17 +1321,9 @@ Website: https://www.rtings.com/tv/reviews/by-size/size-to-distance-relationship
 
 ## Web-ecodesign
 
-### Aequitas
-Opensource-framework voor bias-audits, waarmee ontwikkelaars, analisten en beleidsmakers machine-learningmodellen op discriminatie en vooroordelen kunnen doorlichten en onderbouwde, eerlijke beslissingen kunnen nemen over de ontwikkeling en de inzet van voorspellende risicobeoordelingsinstrumenten.
-Website: https://datasciencepublicpolicy.org/our-work/tools-guides/aequitas/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/aequitas.html — Trefwoorden: Ethiek
-
 ### Avolin
 Energiebeheer van IT-parken.
 Website: https://ignitetech.ai:443/software-library/verdiem/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/avolin.html — Trefwoorden: Hulpmiddel
-
-### axe DevTools
-Chrome-extensie voor het testen van webtoegankelijkheid.
-Website: https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd?ucbcb=1 — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/axis.html — Trefwoorden: Toegankelijkheid
 
 ### Carbon emissions tracker
 Berekent de koolstofuitstoot op basis van batterijverbruik, autoverplaatsingen en andere factoren. De informatie wordt aan de gebruiker getoond en bevordert zo het milieubewustzijn.
@@ -1444,10 +1424,6 @@ Website: https://www.arcep.fr/mes-demarches-et-services/entreprises/fiches-prati
 ### SCAMPI
 Lichte bibliotheek met SCSS-, HTML- en JavaScript-componenten die voldoet aan de Pidila-checklist: RGAA-toegankelijkheid, het webhandvest van de Franse staat, ecodesign, de goede praktijken van Opquast en het interoperabiliteitskader RGI.
 Website: https://pidila.gitlab.io/scampi/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/scampi.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis
-
-### Scaphandre
-Opensource-agent voor energiemetrologie, geschreven in Rust. Meet het opgenomen vermogen van een machine en wijst dat proces per proces toe, zowel op bare metal als in virtuele machines. Stelt de metingen beschikbaar aan Prometheus.
-Website: https://bpetit.nce.re/fr/2021/01/scaphandre-v0.1.1-mesurer-la-consommation-d%C3%A9nergie-des-coulisses-du-num%C3%A9rique/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/scaphandre.html — Trefwoorden: Energie
 
 ### Sustainable Web Design
 Model voor de koolstofvoetafdruk van een webpagina dat een referentie in de sector is geworden, samen met de principes voor duurzaam ontwerp. Dit is de methodologie achter de meeste rekenmodules voor webvoetafdruk op de markt.

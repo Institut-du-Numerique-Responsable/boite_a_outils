@@ -20,20 +20,6 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "aequitas-framework",
-   "nom": "Aequitas Framework",
-   "description": "Open source toolkit voor bias-audits en eerlijke machine learning, voor data scientists, ML-onderzoekers en beleidsmakers.",
-   "url": "https://github.com/dssg/aequitas",
-   "theme": "AI",
-   "domaine": "Back-end",
-   "type": "Hulpmiddel",
-   "profil": "IT-professional / Expert",
-   "cout": "Gratis",
-   "tags": [],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "ai-fairness-360-aif360",
    "nom": "AI Fairness 360 (AIF360)",
    "description": "Open source-bibliotheek met technieken om vooroordelen in machine-learningmodellen gedurende de volledige levenscyclus van AI-toepassingen op te sporen en te beperken.",
@@ -355,24 +341,6 @@
    "profil": "Contentmaker / Gemiddeld",
    "cout": "Gratis",
    "tags": [
-    "AI",
-    "Machine learning"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "mlco2",
-   "nom": "ML CO2 Impact",
-   "description": "Deze rekenmodule geeft twee cijfers: de bruto uitgestoten koolstof en de bij benadering gecompenseerde koolstof. Dat tweede cijfer hangt af van het elektriciteitsnet van de cloudleverancier; de schattingen worden bijgewerkt zodra iets onnauwkeurig of verouderd blijkt.",
-   "url": "https://mlco2.github.io/impact/#compute",
-   "theme": "AI",
-   "domaine": "Back-end",
-   "type": "",
-   "profil": "",
-   "cout": "",
-   "tags": [
-    "CO2-voetafdruk",
     "AI",
     "Machine learning"
    ],
@@ -1776,25 +1744,6 @@
    "ajoute_le": "2024"
   },
   {
-   "id": "scaphandre-hubblo",
-   "nom": "Scaphandre (Hubblo)",
-   "description": "Opensource-agent voor energiemetrologie, geschreven in Rust. Meet het opgenomen vermogen van een machine en wijst dat proces per proces toe, zowel op bare metal als in virtuele machines. Stelt de metingen beschikbaar aan Prometheus.",
-   "url": "https://github.com/hubblo-org/scaphandre",
-   "theme": "Energie- & grondstoffenbeheer",
-   "domaine": "Back-end",
-   "type": "Hulpmiddel",
-   "profil": "IT-professional / Expert",
-   "cout": "Gratis",
-   "tags": [
-    "Meting",
-    "Energie",
-    "Open source"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15",
-   "ajoute_le": "2026"
-  },
-  {
    "id": "send",
    "nom": "Send",
    "description": "Hulpmiddelen om energiebesparingen te berekenen.",
@@ -2948,24 +2897,6 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "greenframe-2",
-   "nom": "GreenFrame",
-   "description": "GreenFrame berekent de voetafdruk van uw website door de oorsprong van de koolstofbron te analyseren: CPU, netwerk en weergave.",
-   "url": "https://greenframe.io",
-   "theme": "Meting & beoordeling",
-   "domaine": "Hosting",
-   "type": "Hulpmiddel",
-   "profil": "Contentmaker / Gemiddeld",
-   "cout": "Betaald",
-   "tags": [
-    "Voetafdruk",
-    "Meting",
-    "Web"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "greenframe-cli",
    "nom": "GreenFrame CLI",
    "description": "Schat de koolstofvoetafdruk van een gebruikersscenario op een webtoepassing, vanaf de opdrachtregel zodat het in continue integratie kan draaien. Gebouwd door Marmelab.",
@@ -3819,24 +3750,6 @@
    "lien_ok": "ok",
    "verifie_le": "2026-08-15",
    "ajoute_le": "2024"
-  },
-  {
-   "id": "data-centre-recommendations-green-it-switzerland",
-   "nom": "Data centre recommendations (Green IT Switzerland)",
-   "description": "Catalogus van aanbevelingen en goede praktijken voor datacenters.",
-   "url": "https://greenit-switzerland.ch/de/cc-mesures/?lang=fr",
-   "theme": "Organisatorische routekaart",
-   "domaine": "Back-end",
-   "type": "Gids / Referentiekader",
-   "profil": "IT-professional / Expert",
-   "cout": "Gratis",
-   "tags": [
-    "Goede praktijken",
-    "Datacenter",
-    "Meting"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
   },
   {
    "id": "deploying-digital-sobriety-the-shift-project",
@@ -5417,7 +5330,7 @@
   {
    "id": "wp-accessibility",
    "nom": "WP Accessibility",
-   "description": "Plug-in voor toegankelijkheid voor WordPress.",
+   "description": "WP Accessibility: WordPress-plug-in die veelvoorkomende toegankelijkheidsproblemen in thema's oplost, zoals skiplinks, ontbrekende alt-teksten en taalattributen.",
    "url": "https://fr.wordpress.org/plugins/wp-accessibility/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5434,7 +5347,7 @@
   {
    "id": "wah",
    "nom": "WP Accessibility Helper",
-   "description": "Plug-in voor toegankelijkheid voor WordPress.",
+   "description": "WP Accessibility Helper: WordPress-plug-in die een toegankelijkheidsbalk toevoegt (lettergrootte, contrast, leesbare lettertypen) en veelvoorkomende toegankelijkheidsproblemen oplost.",
    "url": "https://fr.wordpress.org/plugins/wp-accessibility-helper/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5621,16 +5534,14 @@
   {
    "id": "aequitas",
    "nom": "Aequitas",
-   "description": "Opensource-framework voor bias-audits, waarmee ontwikkelaars, analisten en beleidsmakers machine-learningmodellen op discriminatie en vooroordelen kunnen doorlichten en onderbouwde, eerlijke beslissingen kunnen nemen over de ontwikkeling en de inzet van voorspellende risicobeoordelingsinstrumenten.",
-   "url": "https://datasciencepublicpolicy.org/our-work/tools-guides/aequitas/",
-   "theme": "Web-ecodesign",
+   "description": "Open source toolkit voor bias-audits en eerlijke machine learning, voor data scientists, ML-onderzoekers en beleidsmakers.",
+   "url": "https://github.com/dssg/aequitas",
+   "theme": "AI",
    "domaine": "Back-end",
-   "type": "",
-   "profil": "",
-   "cout": "",
-   "tags": [
-    "Ethiek"
-   ],
+   "type": "Hulpmiddel",
+   "profil": "IT-professional / Expert",
+   "cout": "Gratis",
+   "tags": [],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
   },
@@ -5646,22 +5557,6 @@
    "cout": "",
    "tags": [
     "Hulpmiddel"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "axis",
-   "nom": "axe DevTools",
-   "description": "Chrome-extensie voor het testen van webtoegankelijkheid.",
-   "url": "https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd?ucbcb=1",
-   "theme": "Web-ecodesign",
-   "domaine": "Front-end",
-   "type": "",
-   "profil": "",
-   "cout": "",
-   "tags": [
-    "Toegankelijkheid"
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
@@ -6096,14 +5991,16 @@
    "id": "scaphandre",
    "nom": "Scaphandre",
    "description": "Opensource-agent voor energiemetrologie, geschreven in Rust. Meet het opgenomen vermogen van een machine en wijst dat proces per proces toe, zowel op bare metal als in virtuele machines. Stelt de metingen beschikbaar aan Prometheus.",
-   "url": "https://bpetit.nce.re/fr/2021/01/scaphandre-v0.1.1-mesurer-la-consommation-d%C3%A9nergie-des-coulisses-du-num%C3%A9rique/",
-   "theme": "Web-ecodesign",
+   "url": "https://github.com/hubblo-org/scaphandre",
+   "theme": "Energie- & grondstoffenbeheer",
    "domaine": "Back-end",
-   "type": "",
-   "profil": "",
-   "cout": "",
+   "type": "Hulpmiddel",
+   "profil": "IT-professional / Expert",
+   "cout": "Gratis",
    "tags": [
-    "Energie"
+    "Meting",
+    "Energie",
+    "Open source"
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"

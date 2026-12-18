@@ -20,20 +20,6 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "aequitas-framework",
-   "nom": "Aequitas Framework",
-   "description": "Open-Source-Toolkit für Bias-Audits und faires maschinelles Lernen, für Data Scientists, ML-Forschende und politische Entscheidungsträger.",
-   "url": "https://github.com/dssg/aequitas",
-   "theme": "KI",
-   "domaine": "Back-end",
-   "type": "Werkzeug",
-   "profil": "IT-Fachleute / Experten",
-   "cout": "Kostenlos",
-   "tags": [],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "ai-fairness-360-aif360",
    "nom": "AI Fairness 360 (AIF360)",
    "description": "Open-Source-Bibliothek mit Verfahren zur Erkennung und Verringerung von Verzerrungen (Bias) in Modellen des maschinellen Lernens über den gesamten Lebenszyklus von KI-Anwendungen. Das Paket AI Fairness 360 ist für Python und R verfügbar.",
@@ -355,24 +341,6 @@
    "profil": "Content-Ersteller / Fortgeschrittene",
    "cout": "Kostenlos",
    "tags": [
-    "KI",
-    "Maschinelles Lernen"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "mlco2",
-   "nom": "ML CO2 Impact",
-   "description": "Dieser Rechner liefert zwei Zahlen: die ausgestoßenen Brutto-CO2-Emissionen und die näherungsweise kompensierten Emissionen. Die zweite Zahl hängt vom Stromnetz des Cloud-Anbieters ab; die Schätzungen werden aktualisiert, sobald etwas ungenau oder veraltet erscheint.",
-   "url": "https://mlco2.github.io/impact/#compute",
-   "theme": "KI",
-   "domaine": "Back-end",
-   "type": "",
-   "profil": "",
-   "cout": "",
-   "tags": [
-    "CO2-Fußabdruck",
     "KI",
     "Maschinelles Lernen"
    ],
@@ -1776,25 +1744,6 @@
    "ajoute_le": "2024"
   },
   {
-   "id": "scaphandre-hubblo",
-   "nom": "Scaphandre (Hubblo)",
-   "description": "Open-Source-Agent für Energiemetrologie, geschrieben in Rust. Misst die Leistungsaufnahme eines Rechners und ordnet sie Prozess für Prozess zu, auf Bare Metal ebenso wie in virtuellen Maschinen. Stellt die Messwerte für Prometheus bereit.",
-   "url": "https://github.com/hubblo-org/scaphandre",
-   "theme": "Energie- & Ressourcenmanagement",
-   "domaine": "Back-end",
-   "type": "Werkzeug",
-   "profil": "IT-Fachleute / Experten",
-   "cout": "Kostenlos",
-   "tags": [
-    "Messung",
-    "Energie",
-    "Open Source"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15",
-   "ajoute_le": "2026"
-  },
-  {
    "id": "send",
    "nom": "Send",
    "description": "Werkzeuge zur Berechnung von Energieeinsparungen.",
@@ -2948,24 +2897,6 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "greenframe-2",
-   "nom": "GreenFrame",
-   "description": "GreenFrame berechnet den Fußabdruck Ihrer Website, indem es den Ursprung der CO2-Quellen analysiert: CPU, Netzwerk und Anzeige.",
-   "url": "https://greenframe.io",
-   "theme": "Messung & Bewertung",
-   "domaine": "Hosting",
-   "type": "Werkzeug",
-   "profil": "Content-Ersteller / Fortgeschrittene",
-   "cout": "Kostenpflichtig",
-   "tags": [
-    "Fußabdruck",
-    "Messung",
-    "Web"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "greenframe-cli",
    "nom": "GreenFrame CLI",
    "description": "Schätzt den CO2-Fußabdruck eines Nutzerszenarios in einer Webanwendung, über die Kommandozeile, sodass es in der Continuous Integration laufen kann. Entwickelt von Marmelab.",
@@ -3819,24 +3750,6 @@
    "lien_ok": "ok",
    "verifie_le": "2026-08-15",
    "ajoute_le": "2024"
-  },
-  {
-   "id": "data-centre-recommendations-green-it-switzerland",
-   "nom": "Data centre recommendations (Green IT Switzerland)",
-   "description": "Katalog mit Empfehlungen und bewährten Praktiken für Rechenzentren.",
-   "url": "https://greenit-switzerland.ch/de/cc-mesures/?lang=fr",
-   "theme": "Organisatorischer Fahrplan",
-   "domaine": "Back-end",
-   "type": "Leitfaden / Referenzrahmen",
-   "profil": "IT-Fachleute / Experten",
-   "cout": "Kostenlos",
-   "tags": [
-    "Bewährte Praktiken",
-    "Rechenzentrum",
-    "Messung"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
   },
   {
    "id": "deploying-digital-sobriety-the-shift-project",
@@ -5415,7 +5328,7 @@
   {
    "id": "wp-accessibility",
    "nom": "WP Accessibility",
-   "description": "Barrierefreiheits-Plug-in für WordPress.",
+   "description": "WP Accessibility: WordPress-Plug-in, das häufige Barrieren in Themes behebt, etwa Sprunglinks, fehlende Alternativtexte und Sprachattribute.",
    "url": "https://fr.wordpress.org/plugins/wp-accessibility/",
    "theme": "Barrierefreiheit & Inklusion",
    "domaine": "Front-end",
@@ -5432,7 +5345,7 @@
   {
    "id": "wah",
    "nom": "WP Accessibility Helper",
-   "description": "Barrierefreiheits-Plug-in für WordPress.",
+   "description": "WP Accessibility Helper: WordPress-Plug-in, das eine Barrierefreiheits-Werkzeugleiste (Schriftgröße, Kontrast, gut lesbare Schriften) hinzufügt und häufige Barrieren behebt.",
    "url": "https://fr.wordpress.org/plugins/wp-accessibility-helper/",
    "theme": "Barrierefreiheit & Inklusion",
    "domaine": "Front-end",
@@ -5619,16 +5532,14 @@
   {
    "id": "aequitas",
    "nom": "Aequitas",
-   "description": "Open-Source-Framework für Bias-Audits, mit dem Entwickler, Analysten und politische Entscheidungsträger Machine-Learning-Modelle auf Diskriminierung und Voreingenommenheit prüfen und fundierte, faire Entscheidungen über die Entwicklung und den Einsatz prädiktiver Risikobewertungsinstrumente treffen können.",
-   "url": "https://datasciencepublicpolicy.org/our-work/tools-guides/aequitas/",
-   "theme": "Web-Ökodesign",
+   "description": "Open-Source-Toolkit für Bias-Audits und faires maschinelles Lernen, für Data Scientists, ML-Forschende und politische Entscheidungsträger.",
+   "url": "https://github.com/dssg/aequitas",
+   "theme": "KI",
    "domaine": "Back-end",
-   "type": "",
-   "profil": "",
-   "cout": "",
-   "tags": [
-    "Ethik"
-   ],
+   "type": "Werkzeug",
+   "profil": "IT-Fachleute / Experten",
+   "cout": "Kostenlos",
+   "tags": [],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
   },
@@ -5644,22 +5555,6 @@
    "cout": "",
    "tags": [
     "Werkzeug"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "axis",
-   "nom": "axe DevTools",
-   "description": "Chrome-Erweiterung zum Testen der Barrierefreiheit im Web.",
-   "url": "https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd?ucbcb=1",
-   "theme": "Web-Ökodesign",
-   "domaine": "Front-end",
-   "type": "",
-   "profil": "",
-   "cout": "",
-   "tags": [
-    "Barrierefreiheit"
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
@@ -6093,15 +5988,17 @@
   {
    "id": "scaphandre",
    "nom": "Scaphandre",
-   "description": "Open-Source-Agent für Energiemetrologie, geschrieben in Rust. Misst die Leistungsaufnahme einer Maschine und weist sie Prozess für Prozess zu, sowohl auf Bare Metal als auch in virtuellen Maschinen. Stellt die Messwerte für Prometheus bereit.",
-   "url": "https://bpetit.nce.re/fr/2021/01/scaphandre-v0.1.1-mesurer-la-consommation-d%C3%A9nergie-des-coulisses-du-num%C3%A9rique/",
-   "theme": "Web-Ökodesign",
+   "description": "Open-Source-Agent für Energiemetrologie, geschrieben in Rust. Misst die Leistungsaufnahme eines Rechners und ordnet sie Prozess für Prozess zu, auf Bare Metal ebenso wie in virtuellen Maschinen. Stellt die Messwerte für Prometheus bereit.",
+   "url": "https://github.com/hubblo-org/scaphandre",
+   "theme": "Energie- & Ressourcenmanagement",
    "domaine": "Back-end",
-   "type": "",
-   "profil": "",
-   "cout": "",
+   "type": "Werkzeug",
+   "profil": "IT-Fachleute / Experten",
+   "cout": "Kostenlos",
    "tags": [
-    "Energie"
+    "Messung",
+    "Energie",
+    "Open Source"
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
