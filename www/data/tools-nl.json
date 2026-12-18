@@ -71,7 +71,7 @@
   {
    "id": "carbontracker",
    "nom": "CarbonTracker",
-   "description": "Python-bibliotheek om energieverbruik en CO2-uitstoot van machine-learningexperimenten te schatten.",
+   "description": "Carbontracker is een open-sourcetool (MIT-licentie) die het energieverbruik en de CO2-voetafdruk van het trainen van deep-learningmodellen volgt en voorspelt. De tool meet het stroomverbruik van Intel-processors en NVIDIA-GPU's en draait via de opdrachtregel of ingebouwd in Python-code. Ze wordt beschreven door Anthony et al. (2020).",
    "url": "https://github.com/saintslab/carbontracker",
    "theme": "AI",
    "domaine": "Back-end",
@@ -88,7 +88,7 @@
   {
    "id": "case-studies-on-ai-in-europe",
    "nom": "Case studies on AI in Europe",
-   "description": "Rapport over de milieu-impact van digitale technologie in Europa, met casestudy's over AI, IoT en clouddiensten.",
+   "description": "Studie \"Digital Technologies in Europe\", op 7 december 2021 gepubliceerd door de Greens/EFA-fractie in het Europees Parlement. Ze beoordeelt met levenscyclusanalyse de milieuvoetafdruk van digitale technologieën en de ICT-sector en pleit voor milieunormen voor de volledige levenscyclus en voor betere gegevens. De studie richt zich op Europese beleidsmakers en het brede publiek.",
    "url": "https://www.greens-efa.eu/fr/article/document/digital-technologies-in-europe-9542",
    "theme": "AI",
    "domaine": "",
@@ -160,7 +160,7 @@
   {
    "id": "ethics-guidelines-for-trustworthy-ai",
    "nom": "Ethics guidelines for trustworthy AI",
-   "description": "Europese richtsnoeren voor betrouwbare AI, met aandacht voor menselijke controle, veiligheid, privacy, transparantie en maatschappelijke verantwoordelijkheid.",
+   "description": "De Ethics Guidelines for Trustworthy AI zijn een rapport dat op 8 april 2019 is gepubliceerd door de High-Level Expert Group on AI van de Europese Commissie. Betrouwbare AI is wettig, ethisch en robuust. Zeven vereisten worden uitgewerkt, waaronder menselijk toezicht, transparantie en ecologisch welzijn. De tekst richt zich op ontwikkelaars en gebruikers van AI.",
    "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai",
    "theme": "AI",
    "domaine": "",
@@ -198,7 +198,7 @@
   {
    "id": "green-ai",
    "nom": "Green AI",
-   "description": "Bronnen over efficiëntere machine-learningmodellen met een kleinere milieu-impact.",
+   "description": "Green AI is een openbare GitHub-repository onder MIT-licentie die een standaard wil ontwikkelen en bewustzijn wil creëren over milieuvriendelijke praktijken in AI. De tekst wijst erop dat het trainen van modellen veel energie kost, met verwijzing naar Strubell et al. (2019). Aanbevolen worden het rapporteren van trainingskosten, het delen van rekenkracht, het compenseren van emissies en badges.",
    "url": "https://github.com/daviddao/green-ai",
    "theme": "AI",
    "domaine": "Back-end",
@@ -317,7 +317,7 @@
   {
    "id": "interpretable-machine-learning",
    "nom": "Interpretable Machine Learning",
-   "description": "Interactief boek over interpreteerbare machine learning en methoden om te begrijpen hoe modellen voorspellingen doen.",
+   "description": "Interpretable Machine Learning is een online gids van Christoph Molnar over het uitleggen van machine-learningmodellen. Hij behandelt eenvoudige interpreteerbare modellen zoals beslissingsbomen, modelonafhankelijke methoden (LIME, Shapley-waarden) en technieken voor diepe neurale netwerken. Onder CC BY-NC-SA 4.0 gelicentieerd, voor praktijkmensen, datawetenschappers, studenten en onderzoekers.",
    "url": "https://christophm.github.io/interpretable-ml-book/",
    "theme": "AI",
    "domaine": "Back-end",
@@ -333,7 +333,7 @@
   {
    "id": "ml-co2-impact",
    "nom": "ML CO2 Impact",
-   "description": "Berekening van de koolstofimpact, specifiek voor machine learning.",
+   "description": "ML CO2 Impact is een online rekenmodule die de CO2-uitstoot van machine-learningberekeningen schat. Gebruikers voeren het type hardware, de gebruiksduur, de cloudaanbieder, de regio, de koolstofefficiëntie en het gecompenseerde aandeel in. De tool geeft de uitstoot in kg CO2eq en een LaTeX-sjabloon voor publicaties. Makers zijn Schmidt, Luccioni, Lacoste en Dandres.",
    "url": "https://mlco2.github.io/impact/",
    "theme": "AI",
    "domaine": "Back-end",
@@ -350,7 +350,7 @@
   {
    "id": "responsible-ai-course-academie-nr",
    "nom": "Responsible AI course (Académie NR)",
-   "description": "Cursus van één uur over de ethische, ecologische en bestuurlijke inzet van artificiële intelligentie, van de opleidingsacademie van ISIT.",
+   "description": "Gratis MOOC \"Verantwoorde AI\" van Académie NR, een initiatief van het Institut du Numérique Responsable (INR), over de ethische, ecologische en bestuurlijke vraagstukken van kunstmatige intelligentie. Zes modules (M0 tot M5): inleiding, drie themahoofdstukken, conclusie en een quiz die tot een certificaat leidt. Duur ongeveer een uur, open voor iedereen, in het Frans, Engels en Nederlands.",
    "url": "https://www.academie-nr.org/mooc-ia/fr/index.html",
    "theme": "AI",
    "domaine": "",
@@ -424,7 +424,7 @@
   {
    "id": "accessibility",
    "nom": "Accessibility",
-   "description": "Online cursus om digitale toegankelijkheid te begrijpen en websites en diensten toegankelijker te maken.",
+   "description": "Gratis inleidende MOOC over digitale toegankelijkheid, uitgegeven door Inria op FUN MOOC. De cursus duurt vijf weken met ongeveer 13 uur werk en behandelt beperkingssituaties, toegankelijkheidsnormen voor websites en software en het ontwerp van inclusieve digitale systemen. Hij richt zich op ontwikkelaars, ontwerpers, studenten, mensen met een beperking, zorgverleners en het grote publiek, zonder vereiste voorkennis.",
    "url": "https://www.fun-mooc.fr/fr/cours/accessibilite-numerique/",
    "theme": "Bewustmaking & opleiding",
    "domaine": "",
@@ -457,7 +457,7 @@
    "id": "apply-the-principles-of-green-it",
    "nom": "Apply the principles of green it",
    "description": "Vaak hoort men dat digitale technologie « groen » is, dat ze weinig of geen ecologische impact heeft, of zelfs dat ze de impact van de rest van de economie verkleint. Deze MOOC stelt beide ideeën in vraag. Digitale technologie heeft integendeel reële en groeiende ecologische gevolgen: uitstoot van broeikasgassen, vervuiling, giftig afval. Bovendien is haar vermogen om de impact van de rest van de economie te verkleinen twijfelachtig, onder meer door het reboundeffect en geplande veroudering.",
-   "url": "https://openclassrooms.com/fr/courses/6227476-appliquez-les-principes-du-green-it-dans-votre-entreprise",
+   "url": "https://openclassrooms.edu/fr/courses/6227476-appliquez-les-principes-du-green-it-dans-votre-entreprise",
    "theme": "Bewustmaking & opleiding",
    "domaine": "MOOC",
    "type": "Documentatie",
@@ -473,7 +473,7 @@
   {
    "id": "bon-pote",
    "nom": "Bon Pote",
-   "description": "Frans medium dat de meest verspreide misvattingen over klimaatverandering ontmantelt, met gedocumenteerde en gerefereerde artikelen.",
+   "description": "Onafhankelijk Frans medium, voor 100% gefinancierd door zijn lezers, zonder advertenties en zonder aandeelhouders. Het publiceert onderzoeken en artikelen over ecologie, democratie en digitale thema's, plus hulpmiddelen (een Graphothèque met data en grafieken, Villes futures), afdrukbare infographics, thematische leerpaden en een gratis wekelijkse nieuwsbrief.",
    "url": "https://bonpote.com/",
    "theme": "Bewustmaking & opleiding",
    "domaine": "",
@@ -539,7 +539,7 @@
   {
    "id": "denton-declaration",
    "nom": "Denton declaration",
-   "description": "Manifest voor open data.",
+   "description": "De Denton Declaration is een manifest voor open data, opgesteld tijdens een bijeenkomst aan de University of North Texas op 22 mei 2012 door technologen, bibliothecarissen, onderzoekers en bestuurders. Het formuleert 13 principes ten gunste van open toegang tot onderzoeksgegevens, met aandacht voor bewaring, financiering, metadata en vertrouwelijkheid van proefpersonen.",
    "url": "https://openaccess.unt.edu/denton-declaration",
    "theme": "Bewustmaking & opleiding",
    "domaine": "Referentie",
@@ -589,7 +589,7 @@
   {
    "id": "digital-impacts",
    "nom": "Digital impacts",
-   "description": "Inria biedt een reeks educatieve fiches aan om de impact van digitale technologie te begrijpen.",
+   "description": "Bronnenportaal van de MOOC over de milieueffecten van digitale technologie, in 2021 samen geproduceerd door ClassCode en Inria voor docenten en het brede publiek. Het bundelt 34 conceptfiches in vier delen: infrastructuur en datacenters, indicatoren, levenscyclus van smartphones, soberheid en ecodesign, 5G. De inhoud valt onder CC-BY.",
    "url": "https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/index.html",
    "theme": "Bewustmaking & opleiding",
    "domaine": "",
@@ -708,7 +708,7 @@
   {
    "id": "green-web-foundation",
    "nom": "Green Web Foundation",
-   "description": "Deze dienst vertelt u of het datacenter dat uw website host groene energie gebruikt.",
+   "description": "Onafhankelijke non-profitstichting in Amsterdam en Berlijn die bijhoudt hoeveel van het internet op groene energie draait, met als doel een fossielvrij internet in 2030. De green web check toont of een website op groene hosting draait. De stichting publiceert ook de Green Web Dataset met API, CO2.js, carbon.txt en een hostingoverzicht.",
    "url": "https://www.thegreenwebfoundation.org/",
    "theme": "Bewustmaking & opleiding",
    "domaine": "Back-end",
@@ -726,7 +726,7 @@
   {
    "id": "inclusive",
    "nom": "Inclusive",
-   "description": "Webtoepassing om gegendeerde woorden op te sporen, zodat u ze in uw redactionele inhoud kunt aanpassen.",
+   "description": "Online Frans woordenboek voor inclusief schrijven met ongeveer 78.000 woorden. Het stelt inclusieve, niet-gegenderde, non-binaire of neutrale alternatieven voor, met instellingen voor binaire of non-binaire vormen, enkelvoud of meervoud en het scheidingsteken (middenpunt, punt of streepje). Een vertaalhulpmiddel vult de dienst aan.",
    "url": "https://eninclusif.fr/",
    "theme": "Bewustmaking & opleiding",
    "domaine": "Content",
@@ -795,7 +795,7 @@
   {
    "id": "learn-accessibility",
    "nom": "Learn accessibility",
-   "description": "Om de uitdagingen en de knelpunten van toegankelijkheid te leren begrijpen.",
+   "description": "Engelstalige site met de ondertitel \"Accessibility for everyone\" om digitale toegankelijkheid te leren. Het hoofdmenu behandelt visuele toegankelijkheid, slechtziendheid en kleur, fysieke en auditieve toegankelijkheid en cognitieve toegankelijkheid, plus een rubriek over het overtuigen van anderen van het belang ervan. De uitgever wordt niet genoemd.",
    "url": "https://www.learn-accessibility.org/index.html",
    "theme": "Bewustmaking & opleiding",
    "domaine": "Front-end",
@@ -804,22 +804,6 @@
    "cout": "Gratis",
    "tags": [
     "Toegankelijkheid"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "lowtus",
-   "nom": "Lowtus",
-   "description": "Deze site rangschikt sites volgens criteria van prestaties, SEO, beveiliging en goede praktijken. Lowtus wil niet zeggen welke site beter is dan een andere. Het test webpagina's, maar geeft geen fijnmazige indicatoren waarmee een gerichte kwaliteitsverbetering kan worden gestart. Lowtus heeft geen bedrijfsmodel of rendementsdoel: het wil vooral een andere kijk bieden op de kwaliteitscontrole van webpagina's. De code is voorlopig niet vrijgegeven, niet uit terughoudendheid, maar omdat hij nog erg specifiek is; de architectuur moet eerst bezinken.",
-   "url": "https://lowtus.fr/",
-   "theme": "Bewustmaking & opleiding",
-   "domaine": "Front-end",
-   "type": "Hulpmiddel",
-   "profil": "Contentmaker / Gemiddeld",
-   "cout": "Gratis",
-   "tags": [
-    "SEO"
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
@@ -842,7 +826,7 @@
   {
    "id": "manifesto-for-an-ecological-awakening",
    "nom": "Manifesto for an ecological awakening",
-   "description": "Studenteninitiatief uit 2018 dat jonge afgestudeerden samenbrengt die zich ertoe verbinden alleen te werken voor werkgevers die verenigbaar zijn met de ecologische grenzen.",
+   "description": "Manifest van studenten en pas afgestudeerden van het collectief Pour un réveil écologique, opgericht in 2018. Het stelt dat op groei gebaseerde systemen leiden tot een milieu- en menselijke catastrofe, roept bedrijven, overheden en verenigingen op tot actie en nodigt ondertekenaars uit hun levensstijl en loopbaankeuzes te wijzigen.",
    "url": "https://manifeste.pour-un-reveil-ecologique.org/fr",
    "theme": "Bewustmaking & opleiding",
    "domaine": "",
@@ -859,7 +843,7 @@
   {
    "id": "master-class-green-it",
    "nom": "Master class green it",
-   "description": "Masterclass van Société Générale over haar aanpak van green IT.",
+   "description": "Pagina van Société Générale over haar Green IT-opleidingsprogramma: een MOOC over verantwoorde digitalisering, gemaakt met ISIT, in een volledige versie (4,5 uur) of een korte (30 minuten), en vier masterclasses over digitale impact, digitale toegankelijkheid, Green IT-architectuur en ecodesign. Certificering kost 20 euro voor studenten en 50 euro voor werkzoekenden.",
    "url": "https://careers.societegenerale.com/green-it-program",
    "theme": "Bewustmaking & opleiding",
    "domaine": "MOOC",
@@ -876,7 +860,7 @@
   {
    "id": "periodic-table-of-scarcity",
    "nom": "Periodic table of scarcity",
-   "description": "Toegankelijke weergave van de negentig elementen waaruit onze wereld bestaat, met hoeveel er van elk overblijft en welke in een smartphone zitten.",
+   "description": "Periodiek systeem van EuChemS, de European Chemical Society, in edities van 2019, 2021, 2022 en 2023, met gratis pdf's, toelichtingen, lesmateriaal en vertalingen door de community. Een kleurcode wijst op leveringsrisico's, elementen uit conflictgebieden en verstoorde biogeochemische kringlopen. Een smartphone bevat ongeveer 30 elementen, waarvan meer dan de helft zorgen kan baren.",
    "url": "https://www.euchems.eu/euchems-periodic-table/",
    "theme": "Bewustmaking & opleiding",
    "domaine": "",
@@ -894,7 +878,7 @@
   {
    "id": "political-ecology-challenge-of-sustainability-for-democracies",
    "nom": "Political ecology: challenge of sustainability for democracies",
-   "description": "Cursus van de Universiteit van Lausanne, gegeven door Dominique Bourg en Gabriel Salerno.",
+   "description": "Franstalige cursus van de Université de Lausanne op Coursera, gegeven door Dominique Bourg en Gabriel Salerno. Vier modules, ongeveer 11 uur, voor beginners: geschiedenis van de politieke ecologie, grote stromingen, verbanden met duurzame ontwikkeling en degrowth, en de moeite van democratieën met langetermijnproblemen. Voor beoordeelde onderdelen is een betaald certificaat nodig.",
    "url": "https://www.coursera.org/learn/ecologie-politique",
    "theme": "Bewustmaking & opleiding",
    "domaine": "",
@@ -911,7 +895,7 @@
   {
    "id": "principles-of-green-software",
    "nom": "Principles of Green Software",
-   "description": "Principes en praktische richtlijnen om software met een kleinere ecologische voetafdruk te ontwerpen en te ontwikkelen.",
+   "description": "Site Principles of Green Software Engineering, met basisprincipes om duurzame softwaretoepassingen te definiëren, te bouwen en te draaien. De artikelen behandelen de koolstofintensiteit van software, schone elektriciteit voor rekenwerk, de energie-efficiëntie van microservices, verantwoorde N-tier-toepassingen en het meten van de milieu-impact. Bedoeld voor software-engineers en architecten.",
    "url": "https://principles.green/",
    "theme": "Bewustmaking & opleiding",
    "domaine": "Back-end",
@@ -928,7 +912,7 @@
   {
    "id": "principles-of-sustainable-software-engineering",
    "nom": "Principles of sustainable software engineering",
-   "description": "De principes van duurzame software engineering, uit het cursusaanbod van Microsoft.",
+   "description": "Inleidende Microsoft Learn-module in tien eenheden voor beginners (ontwikkelaars, architecten, DevOps-, data- en AI-engineers). De module presenteert de zes principes van duurzame software-engineering: koolstofefficiëntie, energie-efficiëntie, koolstofbewustzijn, hardware-efficiëntie, meting en klimaatverbintenissen. Ze eindigt met een kennistoets op het Microsoft Learn-platform; algemene kennis van informatica is vereist.",
    "url": "https://learn.microsoft.com/fr-fr/learn/modules/sustainable-software-engineering-overview/",
    "theme": "Bewustmaking & opleiding",
    "domaine": "",
@@ -1048,7 +1032,7 @@
   {
    "id": "sustainable-development-challenges-and-trajectories",
    "nom": "Sustainable development: challenges and trajectories",
-   "description": "Deze MOOC biedt een reflectie op duurzame ontwikkeling en maakt bewust van de uitdagingen ervan, vanuit historisch, ecologisch en sociaal-economisch perspectief.",
+   "description": "MOOC van Université Laval, in samenwerking met het Institut EDS, over duurzame ontwikkeling vanuit historisch, ecologisch en sociaaleconomisch perspectief. De sessie van 2027 duurt acht weken (3 tot 4 uur per week) en telt zeven modules in het Frans: bewustwording, de negen planetaire grenzen en toekomstpaden. Ingeschreven deelnemers krijgen het digitale handboek gratis.",
    "url": "https://www.ulaval.ca/etudes/mooc-formation-en-ligne-ouverte-a-tous/developpement-durable-enjeux-et-trajectoires",
    "theme": "Bewustmaking & opleiding",
    "domaine": "",
@@ -1065,7 +1049,7 @@
   {
    "id": "sustainable-it-academy",
    "nom": "Sustainable it academy",
-   "description": "De MOOC over bewustmaking rond duurzame digitale technologie is een opleidingsprogramma voor iedereen.",
+   "description": "Online leerplatform van ISIT met vier gratis MOOC's over de ecologische, sociale en ethische effecten van digitale technologie: bewustwording (30 minuten), volledige opleiding (4,5 uur, 14 modules), verantwoord ontwerp van een digitale dienst (1,5 uur, alleen Frans) en verantwoorde AI (1 uur). De inhoud valt onder CC BY-NC-ND 4.0.",
    "url": "https://www.academie-nr.org/",
    "theme": "Bewustmaking & opleiding",
    "domaine": "MOOC",
@@ -1102,7 +1086,7 @@
   {
    "id": "sustainable-it-course-full-programme-academie-nr",
    "nom": "Sustainable IT course — full programme (Académie NR)",
-   "description": "Elf modules over de grondbeginselen van duurzame IT: ecologische, sociale, economische en geopolitieke impact, gevolgd door concrete oplossingen. Het referentieprogramma van de academie van ISIT.",
+   "description": "Referentiecursus van de ISIT-academie (Académie NR): 14 modules, ongeveer 4,5 uur, voor iedereen toegankelijk en gratis. De cursus behandelt de ecologische, sociale, economische en geopolitieke effecten van digitale technologie, hun meting, daarna concrete acties en dienstontwerp. Een kennisbewijs is mogelijk via een apart betaald examen. CC BY-NC-ND 4.0; Franse, Engelse en Nederlandse versie.",
    "url": "https://www.academie-nr.org/mooc-nr/fr/index.html",
    "theme": "Bewustmaking & opleiding",
    "domaine": "",
@@ -1156,7 +1140,7 @@
   {
    "id": "the-shift-project-decarbonising-the-french-economy",
    "nom": "The Shift Project: decarbonising the French economy",
-   "description": "Het Franse plan voor economische transformatie, op gang gebracht door Jean-Marc Jancovici, dat sector per sector pragmatische paden naar decarbonisatie voorstelt.",
+   "description": "Site van het Plan de transformation de l'économie française (PTEF) van The Shift Project, een Franse denktank die de economie wil bevrijden van de koolstofbeperking. Het plan mikt op 5% minder uitstoot per jaar en omvat 15 sectoren. Elke sector toont de huidige situatie, voorgestelde maatregelen en een scenario na transformatie, met rapporten, samenvattingen en infographics.",
    "url": "https://ilnousfautunplan.fr/",
    "theme": "Bewustmaking & opleiding",
    "domaine": "",
@@ -1174,7 +1158,7 @@
   {
    "id": "thinkerview",
    "nom": "Thinkerview",
-   "description": "Kanaal met lange interviews dat argumenten op de proef stelt en ruimte geeft aan ondervertegenwoordigde standpunten, ook over energie- en grondstoffengrenzen.",
+   "description": "Onafhankelijke groep ontstaan op internet die lange video-interviews publiceert, gesorteerd op thema: geopolitiek, financiën, media, maatschappij en technologie. Het wil argumenten toetsen, minder belichte standpunten een podium geven en de complexiteit van actuele vraagstukken verkennen. Beheerd door vrijwilligers en gefinancierd met donaties van kijkers.",
    "url": "https://www.thinkerview.com/",
    "theme": "Bewustmaking & opleiding",
    "domaine": "",
@@ -1193,7 +1177,7 @@
   {
    "id": "alldup",
    "nom": "AllDup",
-   "description": "Software die dubbele bestanden op harde schijven opspoort en verwijdert, op basis van meerdere eigenschappen en niet alleen de bestandsnaam.",
+   "description": "Gratis Windows-software (32- en 64-bits, van Windows 7 tot Windows 11 en Server) van MTSD die dubbele bestanden op schijven opspoort en verwijdert. Het zoeken gebeurt op naam, extensie, grootte of inhoud en vindt ook vergelijkbare afbeeldingen en identieke mediabestanden. Met een bestandsbeheerder kunnen duplicaten worden verwijderd, gekopieerd, verplaatst of hernoemd.",
    "url": "https://alldup.de/en/alldup/download.php",
    "theme": "Datasoberheid",
    "domaine": "",
@@ -1246,7 +1230,7 @@
   {
    "id": "handbrake-video-conversion-and-compression",
    "nom": "HandBrake — video conversion and compression",
-   "description": "Opensource-videotranscoder onder GPL-licentie, voor meerdere platformen, om videobestanden lichter te maken vóór publicatie.",
+   "description": "HandBrake is een gratis en opensource videotranscoder, ontwikkeld door vrijwilligers voor Windows, macOS en Linux. Het zet video uit bijna elk invoerformaat om naar moderne, breed ondersteunde codecs, waardoor bestanden vóór publicatie lichter worden. De software valt onder de GPL-licentie, is multiplatform en multithreaded.",
    "url": "https://handbrake.fr/",
    "theme": "Datasoberheid",
    "domaine": "",
@@ -1428,7 +1412,7 @@
   {
    "id": "energy-assessment-questionnaire-green-it-switzerland",
    "nom": "Energy assessment questionnaire (Green IT Switzerland)",
-   "description": "Zelfevaluatievragenlijst die meet in hoeverre een datacenter de goede praktijken voor energie-efficiëntie toepast, en waar de resterende hiaten zitten.",
+   "description": "Online vragenlijst van Green IT Switzerland, een Zwitsers platform voor uitwisseling, tools en kennis over green IT. Beheerders van datacenters bepalen ermee in hoeverre hun installatie voldoet aan de best practices voor energie-efficiëntie en waar verbeterpotentieel ligt. ISIT neemt de vragenlijst op als beoordelingsinstrument voor datacenters.",
    "url": "https://greenit-switzerland.ch/de/evaluation-cc/?lang=fr",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "",
@@ -1449,7 +1433,7 @@
   {
    "id": "energy-languages",
    "nom": "Energy Languages",
-   "description": "Om het energieverbruik naargelang de programmeertaal te beoordelen.",
+   "description": "GitHub-repository van het GreenSoftwareLab om het energieverbruik van programmeertalen te vergelijken. Het bevat 10 benchmarks in 28 talen, afkomstig uit het Computer Language Benchmarks Game, met hulpmiddelen om te compileren, uit te voeren en te meten. Energie wordt via RAPL (PKG, CPU, GPU, DRAM) in joules gemeten, naast uitvoeringstijd en piekgeheugen. Hoort bij een wetenschappelijk artikel.",
    "url": "https://github.com/greensoftwarelab/Energy-Languages",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "Back-end",
@@ -1486,7 +1470,7 @@
   {
    "id": "energy-meter-logger",
    "nom": "Energy meter logger",
-   "description": "Registreert energiegegevens op een Raspberry Pi en laat toe grafieken van uw energieverbruik te tekenen.",
+   "description": "Open project onder de MIT-licentie dat gegevens van een energiemeter op een Raspberry Pi vastlegt en verbruiksgrafieken tekent. De hardware bestaat uit een Raspberry Pi 3 met een RS485-omzetter, aangesloten op een Modbus-meter zoals de Eastron SDM120 of SDM630. Python en Minimalmodbus lezen de metingen, InfluxDB slaat ze op en Grafana toont ze.",
    "url": "https://github.com/samuelphy/energy-meter-logger",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "Back-end",
@@ -1502,7 +1486,7 @@
   {
    "id": "energy-smells-for-android",
    "nom": "Energy smells for android",
-   "description": "Catalogus van code smells rond energie voor Android-toepassingen.",
+   "description": "Catalogus van 42 energetische code smells voor Android-apps, geschreven door Olivier Le Goaer en gehost aan de Université de Pau. Deze gebreken kunnen met statische analyse worden opgespoord en waar mogelijk automatisch worden hersteld. Ze zijn ingedeeld in categorieën zoals lekken, knelpunten, soberheid, inactiviteit en vermogen. Elk onderdeel geeft een technische beschrijving in Java en de te volgen geoptimaliseerde praktijk.",
    "url": "https://olegoaer.perso.univ-pau.fr/android-energy-smells/",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "Front-end",
@@ -1518,7 +1502,7 @@
   {
    "id": "energy-use-calculator",
    "nom": "Energy Use Calculator",
-   "description": "Schat het elektriciteitsverbruik van alledaagse elektronische apparaten, van een laptop tot een koelkast, en zet dat om in een gebruikskost.",
+   "description": "Rekenhulp van EnergyUseCalculator.com die het stroomverbruik en de gebruikskosten van apparatuur schat, hier een wifi-router. Ze vraagt naar gebruiksuren per dag, gemiddeld vermogen in watt en de prijs per kilowattuur. Ze toont de kosten per uur, dag, maand en jaar, plus de verbruikte kWh per dag.",
    "url": "https://energyusecalculator.com/electricity_wifirouter.htm",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "Front-end",
@@ -1583,7 +1567,7 @@
   {
    "id": "greenspector",
    "nom": "GreenSpector",
-   "description": "GreenSpector biedt een hulpmiddel om de doeltreffendheid van een website op een mobiel toestel te beoordelen; snelheid en impact op de batterij worden meegerekend.",
+   "description": "Greenspector biedt Greenspector Studio, een SaaS-platform dat Android-, iOS- en web-apps test op echte apparaten onder gekozen omstandigheden, zoals leeftijd van het apparaat of netwerk. Het meet batterijverbruik, prestaties, een ecoscore en milieueffect. Bedoeld voor ontwikkel- en testteams, met koppeling via API en CI/CD. Het bedrijf biedt ook advies over ecodesign.",
    "url": "https://greenspector.com/",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "Front-end",
@@ -1601,7 +1585,7 @@
   {
    "id": "imageresizer",
    "nom": "ImageResizer",
-   "description": "Bulkverkleiner voor afbeeldingen: kies een doelformaat en verwerk een volledige reeks in één keer vóór publicatie.",
+   "description": "ImageResizer is een gratis onlinedienst om afbeeldingen te verkleinen of te vergroten, zonder installatie, registratie of watermerk. Gebruikers kiezen de doelgrootte en verwerken een hele reeks afbeeldingen tegelijk voor publicatie. Bestanden lopen via een versleutelde SSL-verbinding en worden binnen 6 uur automatisch verwijderd.",
    "url": "https://imageresizer.com/fr",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "Front-end",
@@ -1668,7 +1652,7 @@
   {
    "id": "low-web",
    "nom": "Low web",
-   "description": "Extensie die helpt het energieverbruik en de koolstofvoetafdruk van uw surfgedrag te verminderen.",
+   "description": "Low-web is een extensie voor Chromium-browsers en Firefox, onder de GNU GPLv3-licentie, die het energieverbruik en de uitstoot van surfen vermindert door de overgedragen gegevens te beperken. Ze verlaagt de videokwaliteit, vervangt ingesloten video's door voorbeelden die bij klikken afspelen, bevriest geanimeerde GIF's, blokkeert avatars en sociale insluitingen en stuurt de Save-data-header. Lettertypen en CSS-animaties zijn optioneel te blokkeren.",
    "url": "https://github.com/vicocotea/low-web-extension",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "Front-end",
@@ -1699,7 +1683,7 @@
   {
    "id": "open-sustainable-technology",
    "nom": "Open sustainable technology",
-   "description": "Lijst van opentechnologieprojecten die bijdragen aan een stabiel klimaat, een zekere energievoorziening en essentiële natuurlijke hulpbronnen.",
+   "description": "Open Sustainable Technology is een online overzicht van open-sourceprojecten over klimaat, duurzame energie, biodiversiteit en natuurlijke hulpbronnen. Het wordt gepubliceerd door het project protontypes op GitHub, deelt projecten in categorieën in met links naar de repositories en biedt analyses, educatieve bronnen en een blog. Het is een erkend Digital Public Good voor ontwikkelaars, onderzoekers en professionals.",
    "url": "https://opensustain.tech",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "Referentie",
@@ -1716,7 +1700,7 @@
   {
    "id": "photographs-the-lithium-industry",
    "nom": "Photographs: the lithium industry",
-   "description": "Luchtfoto's van de Salar de Atacama en van de lithiumverdampingsbekkens van SQM en Albemarle, die de fysieke voetafdruk van de batterijketen tonen.",
+   "description": "The Lithium Series I is een reeks van 14 luchtfoto's die Tom Hegen in 2021 in Chili maakte en die als kunstprints worden aangeboden. De reeks toont de zoutvlakte Salar de Atacama, waar de winning van lithium voor batterijen en elektrische voertuigen het landschap verandert. De grootste lithiumverdampingslocatie ter wereld is vanuit de ruimte zichtbaar.",
    "url": "https://www.tomhegen.com/collections/the-lithium-series-i",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "",
@@ -1731,7 +1715,7 @@
   {
    "id": "send",
    "nom": "Send",
-   "description": "Hulpmiddelen om energiebesparingen te berekenen.",
+   "description": "OpenDSM, voorheen OpenEEmeter (het pakket eemeter), is een open Python-bibliotheek onder de Apache 2.0-licentie die het effect meet van energieprogramma's aan de vraagzijde. Ze past modellen aan op historisch verbruik en berekent daarna een contrafeitelijke voorspelling, vergeleken met het waargenomen verbruik na de ingreep: dagelijkse, maandelijkse, uurlijkse en vraagresponsmodellen.",
    "url": "https://github.com/opendsm/opendsm",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "Back-end",
@@ -1747,7 +1731,7 @@
   {
    "id": "shortpixel",
    "nom": "ShortPixel",
-   "description": "Comprimeert afbeeldingen, tot twintig tegelijk, en analyseert een website op te zware bestanden.",
+   "description": "ShortPixel is een dienst voor beeldcompressie, aangeboden als online tools en WordPress-plug-ins. De dienst verkleint JPG-, PNG-, GIF- en PDF-bestanden, zet ze om naar WebP en AVIF en accepteert HEIC-uploads. Het doel is websites sneller te maken. De dienst richt zich op website-eigenaren, WordPress-gebruikers, webwinkeliers, fotografen en ontwikkelaars.",
    "url": "https://shortpixel.com/",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "Front-end",
@@ -1762,7 +1746,7 @@
   {
    "id": "swiss-transfer",
    "nom": "SwissTransfer",
-   "description": "SwissTransfer is een eenvoudige en beveiligde manier om bestanden tot 50 GB wereldwijd te delen, zonder registratie.",
+   "description": "SwissTransfer is een gratis dienst van Infomaniak om bestanden tot 50 GB per overdracht te versturen, zonder account. Gratis overdrachten blijven maximaal 30 dagen beschikbaar, daarna worden de bestanden automatisch verwijderd. De gegevens staan uitsluitend in datacenters van Infomaniak in Zwitserland. Een bewaartermijn van 60 dagen bestaat in het betaalde Enterprise-aanbod.",
    "url": "https://www.swisstransfer.com/fr",
    "theme": "Energie- & grondstoffenbeheer",
    "domaine": "",
@@ -1830,7 +1814,7 @@
   {
    "id": "opidor",
    "nom": "OPIDoR",
-   "description": "OPIDoR begeleidt u bij het opstellen en uitvoeren van data- en softwarebeheerplannen.",
+   "description": "DMP OPIDoR is een onlinedienst, met begeleiding, voor het opstellen en toepassen van beheerplannen voor gegevens, software en andere bronnen. Gebruikers maken een plan aan en organiseren het gegevensbeheer volgens de praktijken van hun gemeenschap. Technische ondersteuning is beschikbaar. De dienst is bedoeld voor onderzoeksteams.",
    "url": "https://dmp.opidor.fr",
    "theme": "Innovatie & onderzoek",
    "domaine": "",
@@ -1849,7 +1833,7 @@
   {
    "id": "rgaa-audit-kit",
    "nom": "RGAA audit kit",
-   "description": "Startpakket voor een audit volgens het Franse toegankelijkheidsreferentiekader RGAA.",
+   "description": "De RGAA (algemeen kader voor verbetering van toegankelijkheid), uitgegeven door de Franse DINUM, is het Franse referentiekader voor digitale toegankelijkheid. Versie 4.1.2 bevat de wettelijke verplichtingen en een technische methode met 106 criteria en bijbehorende tests, te downloaden als ODT en PDF. Versie 5 is in voorbereiding, publicatie gepland eind 2026.",
    "url": "https://accessibilite.numerique.gouv.fr",
    "theme": "Innovatie & onderzoek",
    "domaine": "Front-end",
@@ -1878,7 +1862,7 @@
   {
    "id": "editorial-sobriety-framework",
    "nom": "Editorial sobriety framework",
-   "description": "Legt redactionele soberheid uit aan de hand van haar vier pijlers, en wat minder en beter schrijven oplevert voor zowel het publiek als de organisatie.",
+   "description": "Pagina van Cyclop Éditorial over redactionele soberheid, een communicatieaanpak die minder en beter gerichte content nastreeft tegenover informatie-overload. Ze rust op vier pijlers, waaronder authenticiteit en oprechtheid, nuttige content en duidelijkheid. De site biedt ook een gids, een conformiteitskader, een audit en een opleiding.",
    "url": "https://www.sobriete-editoriale.fr/ressources-sobriete-editoriale/comprendre-la-sobriete-editoriale/",
    "theme": "Marketing & communicatie",
    "domaine": "",
@@ -1893,7 +1877,7 @@
   {
    "id": "how-reliable-are-the-numbers",
    "nom": "How reliable are the numbers?",
-   "description": "Module uit de cursus van Inria die nagaat hoeveel vertrouwen te hechten valt aan de gepubliceerde milieucijfers over digitale technologie.",
+   "description": "Conceptblad 1.3.4 \"Hoe betrouwbaar zijn de cijfers?\" uit de MOOC over de milieueffecten van digitale technologie, in 2021 opgesteld door Françoise Berthoud (GRICAD, CNRS), coproductie van ClassCode en Inria onder CC BY. Het legt uit hoe de betrouwbaarheid van impactcijfers te beoordelen: methodologie, onzekerheden en transparantie, met drie voorbeelden en het begrip ordegrootte.",
    "url": "https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/Partie1/FichesConcept/FC1.3.4-FiabiliteResulatsChiffres-MoocImpactNum.html",
    "theme": "Marketing & communicatie",
    "domaine": "",
@@ -1923,7 +1907,7 @@
   {
    "id": "responsible-digital-marketing-framework",
    "nom": "Responsible digital marketing framework",
-   "description": "Manifest en referentiekader om verantwoorde praktijken in marketingteams te verankeren, met normen die gebruikers en hun aandacht respecteren.",
+   "description": "Project Verantwoorde Digitale Marketing: een kader met meer dan 200 best practices voor digitale marketing, per hefboomfamilie gegroepeerd en sinds juni 2023 als bètaversie gepubliceerd, plus een waardenmanifest dat persoonlijk kan worden ondertekend. Het wil sobere, inclusieve en ethische praktijken in marketingteams verankeren en greenwashing voorkomen.",
    "url": "https://marketingdigitalresponsable.org/",
    "theme": "Marketing & communicatie",
    "domaine": "",
@@ -1938,7 +1922,7 @@
   {
    "id": "responsible-influencer-certificate",
    "nom": "Responsible influencer certificate",
-   "description": "Certificering voor influencers, contentmakers en merkambassadeurs die hun gemeenschap willen beschermen, met aandacht voor transparantie over reclame en voor verantwoorde promotie.",
+   "description": "Certificaat voor Verantwoorde Commerciële Influence van de ARPP, voor influencers, contentmakers en ambassadeurs die ethisch willen communiceren. Versie 2.0, gelanceerd op 14 april 2025, bevat een onderdeel \"Good influence\" over greenwashing, klimaatverandering en inclusie. Het wordt behaald na een geschiktheidstoets en een eindexamen, volgens een tarievenlijst.",
    "url": "https://www.arpp.org/influence-responsable/",
    "theme": "Marketing & communicatie",
    "domaine": "",
@@ -1953,7 +1937,7 @@
   {
    "id": "sustainable-it-kit-communicating-your-approach-anct",
    "nom": "Sustainable IT kit — communicating your approach (ANCT)",
-   "description": "Communicatiekit voor lokale besturen die hun aanpak van duurzame IT bekend willen maken, intern en bij de inwoners, zonder in greenwashing te vervallen.",
+   "description": "Communicatiekit van de ANCT, in PPT- en PDF-formaat, om lokale overheden te helpen hun verantwoorde digitale aanpak bekend te maken. Het bevat een methodologische kit en voorbeelden van communicatie van de overheden die in de eerste golf zijn begeleid. Gepubliceerd op 21 maart 2024 en bijgewerkt op 18 juli 2024, vrij beschikbaar onder de Etalab 2.0-licentie.",
    "url": "https://lesbases.anct.gouv.fr/ressources/kit-nr-communiquer-autour-de-sa-demarche-numerique-responsable",
    "theme": "Marketing & communicatie",
    "domaine": "",
@@ -1972,7 +1956,7 @@
   {
    "id": "white-papers-on-responsible-communication",
    "nom": "White papers on responsible communication",
-   "description": "Barometer van de communicatieberoepen, die sinds 2013 volgt in welke mate verantwoorde praktijken werkelijk door communicatieteams worden overgenomen.",
+   "description": "Pagina van uitgever Sup' de com op Les Livres Blancs, met zes whitepapers in pdf. Drie ervan, \"Pour une communication plus responsable\" (delen 1, 2 en 3, van 25 tot 38 pagina's), gaan over verantwoorde communicatie. De overige behandelen de barometer van communicatieberoepen, gedeelde waarden in bedrijven en sponsoring.",
    "url": "https://leslivresblancs.fr/editeur/sup-de-com",
    "theme": "Marketing & communicatie",
    "domaine": "",
@@ -1987,7 +1971,7 @@
   {
    "id": "42u",
    "nom": "42u",
-   "description": "Meting van de prestaties van datacenters.",
+   "description": "Artikel uit 2009, gepubliceerd door 42U, leverancier van datacenterapparatuur, over het meten van datacenterprestaties. Het behandelt Power Usage Effectiveness (PUE) en Datacenter Efficiency (DCiE), uptimedoelen voor apparatuur, faciliteitsclassificaties van het Uptime Institute en Syska Hennessy en omgevingsmonitoring. Het richt zich op IT-managers en datacentermanagers.",
    "url": "https://www.42u.com/measuring-datacenter-performance.htm",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2004,7 +1988,7 @@
   {
    "id": "agaro",
    "nom": "Agaro",
-   "description": "Agaro is een oplossing op ServiceNow om uw koolstofimpact en uw elektronisch afval te meten en te verminderen.",
+   "description": "Aguaro is een module voor duurzame IT en verantwoorde AI, native gebouwd op ServiceNow. De module meet de milieuvoetafdruk van IT-middelen, clouddiensten, AI-tools, datacenters, netwerken, gebouwen en vervoer en koppelt die effecten aan kostenbesparingen. Ze richt zich op CIO's, duurzaamheidsmanagers, project- en applicatiemanagers en ServiceNow-partners.",
    "url": "https://www.aguaro.io/fr/",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2022,7 +2006,7 @@
   {
    "id": "air-e-lca",
    "nom": "Air.e LCA",
-   "description": "Air.e is een LCA-hulpmiddel, betalende software.",
+   "description": "Air.e LCA is professionele software voor levenscyclusanalyse (LCA), uitgegeven door Solid Forest. De software berekent en rapporteert de milieueffecten van producten, diensten en organisaties met internationale methoden en referentiedatabases zoals ecoinvent. Ze draait lokaal of in de cloud en ondersteunt rapportage volgens ISO 14040, ISO 14044, EN 15804 en ISO 14067.",
    "url": "https://www.solidforest.com/",
    "theme": "Meting & beoordeling",
    "domaine": "",
@@ -2054,27 +2038,9 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "arneo",
-   "nom": "Arneo",
-   "description": "Biedt een milieuscan van uw website.",
-   "url": "https://arneo.io/fr/ecoconception-allier-performance-frugalite",
-   "theme": "Meting & beoordeling",
-   "domaine": "Front-end",
-   "type": "Hulpmiddel",
-   "profil": "IT-professional / Expert",
-   "cout": "",
-   "tags": [
-    "Voetafdruk",
-    "Meting",
-    "Web"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "aro",
    "nom": "ARO",
-   "description": "Application Resource Optimizer (ARO) is een diagnosehulpmiddel om de prestaties van mobiele webtoepassingen te analyseren, ontwikkeld door AT&T.",
+   "description": "ARO (Application Resource Optimizer) is de opensource-diagnosetool van AT&T voor de prestaties van mobiele apps. De Data Collector legt het verkeer van het toestel vast in tracebestanden en de Data Analyzer beoordeelt die volgens best practices om gebruik van middelen, batterijverbruik en netwerkimpact te verminderen. Licentie Apache 2.0; de repository meldt dat de code voortleeft als Video Optimizer.",
    "url": "https://github.com/attdevsupport/ARO",
    "theme": "Meting & beoordeling",
    "domaine": "Front-end",
@@ -2148,7 +2114,7 @@
   {
    "id": "boavizta-environmental-footprint-dataset",
    "nom": "Boavizta environmental footprint dataset",
-   "description": "Open dataset om de milieu-impact van digitale technologie te meten, met zowel de productie als de elektriciteit die het leveren van een dienst verbruikt.",
+   "description": "Open dataset van Boavizta over de milieuvoetafdruk van IT-apparatuur (werkplekapparaten, datacenterapparatuur), op GitHub gepubliceerd als CSV-bestanden in een Franse en Engelse versie. De data komt vooral uit de CO2-voetafdrukrapporten van fabrikanten en eigen analyses van Boavizta. Ze geeft ordegroottes, geen nauwkeurige beoordelingen. Licenties ODbL 1.0 en DbCL 1.0.",
    "url": "https://github.com/Boavizta/environmental-footprint-data",
    "theme": "Meting & beoordeling",
    "domaine": "Referentie",
@@ -2165,7 +2131,7 @@
   {
    "id": "boavizta-server-manufacturing-footprint",
    "nom": "Boavizta — server manufacturing footprint",
-   "description": "Studie met een voorstel om de voetafdruk van de productie van een server te beoordelen, ruimer dan alleen de uitstoot van broeikasgassen.",
+   "description": "Blogartikel van Boavizta, een Franse non-profitvereniging, gepubliceerd op 5 mei 2022 ter presentatie van de opensource-REST-API voor het beoordelen van de effecten van digitale apparatuur, eerst voor AWS. De API raamt het opwarmingspotentieel, de uitputting van abiotische grondstoffen en het primaire energiegebruik bij fabricage en gebruik van servers, dus meer dan alleen broeikasgassen.",
    "url": "https://boavizta.org/blog/boavizta-api-automated-evaluation-of-ict-impacts-on-the-environment",
    "theme": "Meting & beoordeling",
    "domaine": "",
@@ -2202,7 +2168,7 @@
   {
    "id": "carbon-footprint-web-page",
    "nom": "Carbon footprint web page",
-   "description": "Methode om de koolstofvoetafdruk van een webpagina te schatten op basis van dataverkeer en bezoekersaantallen.",
+   "description": "Website Carbon-badge, een inbedbare widget van Wholegrain Digital, onderdeel van de Website Carbon Calculator. De badge schat en toont de CO2-uitstoot van elke pagina van een website, rechtstreeks in de voettekst. Installatie vraagt twee regels HTML, met een optie voor een donker thema. De broncode is open en staat op GitLab. Resultaten worden maximaal een dag in de cache bewaard.",
    "url": "https://www.websitecarbon.com/",
    "theme": "Meting & beoordeling",
    "domaine": "Front-end",
@@ -2219,7 +2185,7 @@
   {
    "id": "carbonalyser",
    "nom": "Carbonalyser",
-   "description": "Browserextensie die het energieverbruik en de CO2-uitstoot van een browsersessie zichtbaar maakt.",
+   "description": "Carbonalyser is een Firefox-extensie van The Shift Project, met een Android-app van Orange Labs als aanvulling. De extensie raamt het elektriciteitsverbruik en de broeikasgasuitstoot van surfen op basis van de overgedragen gegevens. Het is een bewustmakingstool en geen audit; de broncode is openbaar op GitHub.",
    "url": "https://addons.mozilla.org/en-US/firefox/addon/carbonalyser/",
    "theme": "Meting & beoordeling",
    "domaine": "Front-end",
@@ -2236,7 +2202,7 @@
   {
    "id": "carbone-4-doing-your-part",
    "nom": "Carbone 4: Doing your part",
-   "description": "Publicatie van Carbone 4, een adviesbureau voor decarbonisatie en klimaatadaptatie, die kwantificeert wat individueel handelen wel en niet kan bereiken.",
+   "description": "Publicatie \"Faire sa part ?\" van adviesbureau Carbone 4, verschenen in juni 2019 en geschreven door Alexia Soyeux met Jean-Marc Jancovici, Alain Grandjean en Alexandre Joly. Ze raamt de gemiddelde Franse CO2-voetafdruk op 10,8 tCO2e per persoon in 2017 en beoordeelt hoeveel individuele acties kunnen verminderen; de rest hangt af van de staat en bedrijven.",
    "url": "https://carbone4.com/fr/publication-faire-sa-part",
    "theme": "Meting & beoordeling",
    "domaine": "Klimaaturgentie",
@@ -2266,21 +2232,6 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "carbonviz-equiwatt",
-   "nom": "CarbonViz / Equiwatt",
-   "description": "Verkent in realtime de verborgen kant van online activiteit. Gebouwd door Equiwatt, Lausanne.",
-   "url": "https://www.equiwatt-lausanne.ch/challenge-numerique-inscription/?",
-   "theme": "Meting & beoordeling",
-   "domaine": "",
-   "type": "Hulpmiddel",
-   "profil": "Algemeen publiek / Beginner",
-   "cout": "Gratis",
-   "tags": [],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15",
-   "ajoute_le": "2024"
   },
   {
    "id": "cloud-carbon-footprint",
@@ -2324,7 +2275,7 @@
    "id": "cloud-jewels",
    "nom": "Cloud Jewels",
    "description": "Methodologie om het verbruik in kWh in de cloud te schatten.",
-   "url": "https://codeascraft.com/2020/04/23/cloud-jewels-estimating-kwh-in-the-cloud/",
+   "url": "https://www.etsy.com/codeascraft/cloud-jewels-estimating-kwh-in-the-cloud/",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
    "type": "Gids / Referentiekader",
@@ -2341,7 +2292,7 @@
   {
    "id": "co2-digital-calculator",
    "nom": "CO2 Digital Calculator",
-   "description": "Rekenmodule van Decathlon om de digitale impact op het werk eenvoudig te schatten en de gevolgen van digitaal oververbruik zichtbaar te maken.",
+   "description": "Webcalculator (HTML, CSS, JavaScript), gemaakt door Decathlon om de CO2-impact van iemands professioneel digitaal gebruik te schatten. Hij past emissiefactoren van ADEME en GreenIT.fr toe en vergelijkt de resultaten met alledaagse activiteiten zoals woon-werkverkeer en vliegreizen. Broncode onder de Apache 2.0-licentie op GitHub.",
    "url": "https://github.com/julienGONTIER/CO2DigitalDalculator",
    "theme": "Meting & beoordeling",
    "domaine": "",
@@ -2379,7 +2330,7 @@
   {
    "id": "co2scope",
    "nom": "CO2Scope",
-   "description": "Volgt de CO₂-uitstoot van IT-diensten in realtime, op basis van het werkelijke verbruik van virtuele machines en servers.",
+   "description": "CO2 Scope is een platform van EasyVirt, een bedrijf uit Nantes, dat de milieueffecten meet van hybride gevirtualiseerde en fysieke IT-infrastructuren, on-premise en in de cloud. Het biedt realtime meting, voetafdrukanalyse, optimalisatie en rapportage volgens een FinOps/GreenOps-aanpak, met dashboards voor technische teams en managers.",
    "url": "https://www.easyvirt.com/",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2394,7 +2345,7 @@
   {
    "id": "code-carbon",
    "nom": "CodeCarbon",
-   "description": "Python-pakket dat de CO2-uitstoot van computerprogramma's en machine-learningexperimenten meet.",
+   "description": "CodeCarbon is een opensource-Pythonpakket, bruikbaar vanuit code of via de opdrachtregel, dat de uitstoot van lokale berekeningen schat. Het raamt de elektriciteit die CPU, GPU en RAM verbruiken en past de koolstofintensiteit toe van de regio waar het werk draait. Schijf-I/O, netwerk, beeldschermen en koeling zijn niet gemodelleerd. MIT-licentie, onderhouden door mlco2.",
    "url": "https://github.com/mlco2/codecarbon",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2411,7 +2362,7 @@
   {
    "id": "cookieviz",
    "nom": "Cookieviz",
-   "description": "Cookieviz is een datavisualisatiehulpmiddel van de CNIL waarmee u in realtime kunt volgen hoe uw surfgedrag wordt getraceerd.",
+   "description": "Cookieviz is een vrije opensource-tool voor datavisualisatie, sinds 2013 ontwikkeld door het LINC, het laboratorium voor digitale innovatie van de CNIL, voor Windows, Linux en Mac. Hij toont realtime hoe cookies en andere trackers worden gebruikt tijdens je eigen surfen en identificeert elke partij met toegang tot de gegevens, als histogram, Voronoi-diagram of graaf. Het project wordt niet meer onderhouden sinds versie 2.3 van juni 2022.",
    "url": "https://linc.cnil.fr/cookieviz-une-dataviz-en-temps-reel-du-tracking-de-votre-navigation",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2429,7 +2380,7 @@
   {
    "id": "data-centre-kpis",
    "nom": "Data centre KPIs",
-   "description": "Indicatoren voor de energie- en milieuprestaties van datacenters, en hoe u ze interpreteert.",
+   "description": "Whitepaper van Alliance Green IT, opgesteld met France Datacenter en Gimélec, over indicatoren voor energie- en milieuprestaties van datacenters. Het is opgebouwd uit hoofdstukken (energie, water, einde levensduur, broeikasgassen, grondstoffen, levenscyclus) en stelt een methode voor om een milieugezondheidsdossier van een datacenter op te stellen. Een pdf is te downloaden.",
    "url": "https://alliancegreenit.org/les-kpi-des-datacenters",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2464,7 +2415,7 @@
   {
    "id": "diff-jjoules",
    "nom": "Diff-JJoules",
-   "description": "Opensource-hulpmiddel van Davidson Consulting dat de impact van afzonderlijke commits op het energieverbruik van een programma meet, en de build laat falen wanneer het verbruik verslechtert.",
+   "description": "Diff-JJoules is een continuous-integrationtool van Davidson Consulting, opensource onder GPL-3.0, die meet hoe elke commit het energieverbruik van een programma beïnvloedt en de build laat mislukken bij een energieregressie. Geschreven in Java (Java 8 en Maven 3) draait de tool als Maven-plugin met TLPC-sensor.",
    "url": "https://github.com/davidson-consulting/diff-jjoules",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2481,7 +2432,7 @@
   {
    "id": "digital-carbon-footprint",
    "nom": "Digital Carbon Footprint",
-   "description": "Eenvoudige, speelse en aanpasbare rekenmodule voor uw digitale voetafdruk: klik elk element aan om de gebruiksparameters op uw eigen situatie af te stemmen.",
+   "description": "Calculator voor de digitale CO2-voetafdruk van Jens Gröger, een privéproject gebaseerd op zijn werk bij het Öko-Institut. Gebruikers kiezen of slepen producten en diensten (gemiddeld of intensief digitaal gebruik, videostreaming, thuiswerken) en krijgen de bijbehorende CO2-voetafdruk. De gegevens komen uit de studie van het Öko-Institut uit 2020 en de Green Cloud Computing-studie van het Umweltbundesamt uit 2021.",
    "url": "https://www.digitalcarbonfootprint.eu/",
    "theme": "Meting & beoordeling",
    "domaine": "",
@@ -2513,7 +2464,7 @@
   {
    "id": "ecocode-javascript",
    "nom": "ecoCode JavaScript",
-   "description": "Regels voor statische analyse om de milieuvoetafdruk van JavaScript- en TypeScript-programma's te verkleinen, van het Green Code Initiative.",
+   "description": "Creedengo JavaScript (voorheen EcoCode JavaScript) is een statische analyser van de Green Code Initiative die in JavaScript- en TypeScript-code structuren met mogelijk ecologisch effect signaleert. De regels bestrijken JavaScript, TypeScript, NestJS, React, React Native/Expo en Vue. Hij is er als SonarQube-plugin en als zelfstandige ESLint-plugin op npm, onder GPL-3.0.",
    "url": "https://github.com/green-code-initiative/creedengo-javascript",
    "theme": "Meting & beoordeling",
    "domaine": "",
@@ -2580,21 +2531,6 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "ecoindex-cypress",
-   "nom": "EcoIndex Cypress",
-   "description": "Cypress-plug-in die de EcoIndex van een pagina meet tijdens geautomatiseerde tests, zodat de milieuscore een aanvaardingscriterium wordt zoals elke functionele test.",
-   "url": "https://github.com/EmmanuelDemey/eco-index-audit",
-   "theme": "Meting & beoordeling",
-   "domaine": "",
-   "type": "Hulpmiddel",
-   "profil": "",
-   "cout": "Gratis",
-   "tags": [],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15",
-   "ajoute_le": "2024"
-  },
-  {
    "id": "ecosonar",
    "nom": "EcoSonar",
    "description": "SonarQube-plug-in die ecodesign en toegankelijkheid toevoegt aan de bestaande analyse van codekwaliteit: EcoIndex, Lighthouse en groene regels verschijnen in hetzelfde dashboard als de technische schuld. Onderhouden door het Green Code Initiative.",
@@ -2632,7 +2568,7 @@
   {
    "id": "energy-efficiency-across-programming-languages",
    "nom": "Energy efficiency across programming languages",
-   "description": "Referentiedocument over de mogelijke invloed van de keuze van de programmeertaal op de milieuvoetafdruk van een digitale dienst.",
+   "description": "Wetenschappelijk artikel van Rui Pereira en collega's van HASLab/INESC TEC (Universidade do Minho), NOVA LINCS en de Universiteit van Coimbra. Het onderzoekt looptijd, geheugengebruik en energieverbruik van zevenentwintig programmeertalen aan de hand van tien programmeerproblemen. Het legt het verband tussen snelheid, geheugen en energie en helpt bij de keuze van een taal wanneer energie-efficiëntie telt.",
    "url": "https://greenlab.di.uminho.pt/wp-content/uploads/2017/09/paperSLE.pdf",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2650,7 +2586,7 @@
   {
    "id": "energy-profiler",
    "nom": "Energy Profiler",
-   "description": "Energy Profiler helpt u te vinden waar uw toepassing meer energie verbruikt dan nodig.",
+   "description": "Power Profiler in Android Studio, van Google, die het stroomverbruik van een toestel per subsysteem toont (CPU, GPU, scherm, wifi, mobiel netwerk, GPS, geheugen). Hij leest gegevens van de ODPM-monitor, beschikbaar op Pixel 6 en nieuwer met Android 10 of hoger. Ontwikkelaars vergelijken ermee het verbruik van verschillende implementaties van een functie in hun app.",
    "url": "https://developer.android.com/studio/profile/power-profiler",
    "theme": "Meting & beoordeling",
    "domaine": "Front-end",
@@ -2683,7 +2619,7 @@
   {
    "id": "ethereum-nft-activity",
    "nom": "Ethereum-nft-activity",
-   "description": "Hoeveel energie kost het om populaire CryptoArt-platformen op Ethereum te laten draaien, en welke uitstoot hoort bij dat energieverbruik?",
+   "description": "GitHub-repository van Kyle McDonald onder MIT-licentie dat het energieverbruik en de uitstoot schat van CryptoArt-platforms op Ethereum (Art Blocks, Foundation, OpenSea, Rarible, SuperRare, Zora en andere). Scripts halen transactiekosten op via Etherscan en koppelen ze aan de dagelijkse uitstoot van het netwerk. Resultaten staan als CSV-, JSON- en TSV-bestanden online.",
    "url": "https://github.com/kylemcdonald/ethereum-nft-activity",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2773,7 +2709,7 @@
   {
    "id": "google-cloud-carbon-footprint",
    "nom": "Google Cloud Carbon Footprint",
-   "description": "Klanten van Google Cloud krijgen in Active Assist Recommender een categorie milieu-impact, om de IT-impact van hun workloads te meten en te helpen verminderen.",
+   "description": "Blogbericht van Google Cloud (oktober 2021) over Carbon Footprint, een gratis tool in de Cloud Console dat de uitstoot van het verbruikte elektriciteitsgebruik rapporteert, per project, product en regio. Het introduceert ook een duurzaamheidscategorie in Active Assist Recommender, die koolstofbesparingen door het verwijderen van ongebruikte projecten schat. Bedoeld voor IT-teams en duurzaamheidsrapportage.",
    "url": "https://cloud.google.com/blog/topics/sustainability/new-tools-to-measure-and-reduce-your-environmental-impact?utm_source=twitter&utm_medium=unpaidsoc&utm_campaign=fy21q4-googlecloud-blog-other-infeed-no-brand-global&utm_content=next-blog-day1&utm_term=-",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2810,7 +2746,7 @@
   {
    "id": "green-algorithms",
    "nom": "Green Algorithms",
-   "description": "Klein online hulpmiddel om na te gaan hoe groen uw berekeningen zijn.",
+   "description": "Green Algorithms, een initiatief van het Cambridge Sustainable Computing Lab (Universiteit van Cambridge, onder leiding van Loïc Lannelongue). De online calculator schat de CO2-voetafdruk van een berekening. De site bevat ook een dashboard voor energieverbruik en CO2-voetafdruk van HPC-gebruik, en GA4HPC, de eenvoudigere versie voor één gebruiker. De inhoud valt onder CC BY 4.0.",
    "url": "http://www.green-algorithms.org/",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2830,7 +2766,7 @@
   {
    "id": "green-it-switzerland-tools-catalogue",
    "nom": "Green IT Switzerland tools catalogue",
-   "description": "Lijst van hulpmiddelen, uitgegeven door Green IT Switzerland in het Duits, Engels en Frans, om goede praktijken voor green IT in een datacenter te beoordelen.",
+   "description": "Toolspagina van Green IT Switzerland, een Zwitsers platform voor het delen van Green IT-ervaring, opgezet door de Green IT-afdeling van de Zwitserse Informaticavereniging en de Zwitserse telecomvereniging asut. Ze biedt een beoordeling voor datacenters, een maatregelencatalogus voor datacenters en een algemene catalogus van Green IT-maatregelen voor organisaties.",
    "url": "https://greenit-switzerland.ch/en/tools-2/",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2867,7 +2803,7 @@
   {
    "id": "greenframe",
    "nom": "GreenFrame",
-   "description": "Gratis rekenmodule om de impact van uw website op de planeet te beoordelen.",
+   "description": "GreenFrame, een open-sourcetool van Marmelab die de CO2-uitstoot van een website meet. Het voert gebruikersscenario's uit, verzamelt metingen van browser, netwerk, server en database en rekent ze om naar energie (Wh) en uitstoot (g eq. CO2). Het gratis plan omvat de opdrachtregel en CI-runs; een betaald Enterprise-plan voegt een webinterface toe.",
    "url": "https://greenframe.io/",
    "theme": "Meting & beoordeling",
    "domaine": "Front-end",
@@ -2884,7 +2820,7 @@
   {
    "id": "greenframe-cli",
    "nom": "GreenFrame CLI",
-   "description": "Schat de koolstofvoetafdruk van een gebruikersscenario op een webtoepassing, vanaf de opdrachtregel zodat het in continue integratie kan draaien. Gebouwd door Marmelab.",
+   "description": "GreenFrame CLI, een opdrachtregeltool van Marmelab die de CO2-voetafdruk van een gebruikersscenario op een webapplicatie schat. Het voert het scenario uit met Playwright, meet CPU, geheugen, netwerk en schijf van Docker-containers en past een model toe dat ze omzet in energie en CO2. Een drempelwaarde kan een CI-build laten mislukken. Elastic License v2.",
    "url": "https://github.com/marmelab/greenframe-cli",
    "theme": "Meting & beoordeling",
    "domaine": "",
@@ -2917,7 +2853,7 @@
   {
    "id": "greenoco",
    "nom": "Greenoco",
-   "description": "Online hulpmiddel om websites te meten en te optimaliseren: de jaarlijkse koolstofuitstoot van de site, plus de uitstoot van elke afzonderlijke pagina.",
+   "description": "Greenoco, een online platform van Resilio dat de CO2-voetafdruk van een website auditeert: tot 75 pagina's in minder dan vijf minuten, gewogen naar publiek. Het becijfert de uitstoot per pagina, stelt optimalisaties per bestand voor met het reductiepotentieel en levert een inbedbare eco-score. Bedoeld voor bureaus, ontwikkelaars, consultants en opleiders. Gratis account beschikbaar.",
    "url": "https://greenoco.io/",
    "theme": "Meting & beoordeling",
    "domaine": "Front-end",
@@ -2968,7 +2904,7 @@
   {
    "id": "intel-pcm-formerly-power-gadget",
    "nom": "Intel PCM (formerly Power Gadget)",
-   "description": "Meet het energieverbruik via een kleine desktoptoepassing die zowel op pc als op Mac draait.",
+   "description": "Intel PCM (Performance Counter Monitor), een API en tools van Intel onder de BSD-3-Clause-licentie. Ze meten prestaties en energie van Intel Core-, Xeon-, Atom- en Xeon Phi-processors: instructies per cyclus, frequentie, geheugenbandbreedte, cache-missers en energieverbruik van CPU en geheugen. Draait onder Linux, Windows, FreeBSD en ChromeOS.",
    "url": "https://github.com/intel/pcm",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -2983,7 +2919,7 @@
   {
    "id": "inr-calculator",
    "nom": "ISIT calculator",
-   "description": "Berekent uw professionele milieuvoetafdruk.",
+   "description": "MyImpact is de calculator voor de digitale CO2-voetafdruk van ISIT, onderhouden met de Belgische en Zwitserse instituten. Hij raamt de jaarlijkse professionele uitstoot in kg CO2e op basis van apparatuur, online video en surfgedrag, cloudopslag, e-mail en zakelijke reizen. De emissiefactoren komen vooral van ADEME, ENERGY STAR en een studie van het Duitse Umweltbundesamt.",
    "url": "https://myimpact.isit-europe.org/",
    "theme": "Meting & beoordeling",
    "domaine": "",
@@ -3000,7 +2936,7 @@
   {
    "id": "joularjx",
    "nom": "JoularJX",
-   "description": "Meet het stroomverbruik van de broncode van Java-toepassingen tot op het niveau van de afzonderlijke methode.",
+   "description": "JoularJX, een Java-agent voor het meten van het stroomverbruik van software op broncodeniveau, tot op de afzonderlijke methode. Het wordt uitgegeven door het Joular-project onder GPL v3 of hoger. De GitLab-repository is gearchiveerd en alleen-lezen, want het project is naar GitHub verhuisd. Geschikt voor ontwikkelaars die de meest stroomvretende methoden van een Java-applicatie willen vinden.",
    "url": "https://gitlab.com/joular/joularjx",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -3052,7 +2988,7 @@
   {
    "id": "leaf",
    "nom": "LEAF",
-   "description": "Simulator voor het analytisch modelleren van energieverbruik in cloud-, fog- en edgecomputingomgevingen.",
+   "description": "LEAF, een open-source Python-simulator (MIT-licentie) om energieverbruik in cloud-, fog- en edge-computing te modelleren. Het verwerkt eenvoudige taken op één node of applicatiegrafen op gedistribueerde, heterogene infrastructuur, met dynamische netwerken en energiebewuste plaatsingsalgoritmen. Gebouwd op SimPy en NetworkX en te installeren met pip (leafsim).",
    "url": "https://github.com/dos-group/leaf",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -3083,7 +3019,7 @@
   {
    "id": "lighthouse",
    "nom": "Lighthouse",
-   "description": "Geautomatiseerde tool van Google voor audits van webpagina's op prestaties, toegankelijkheid, best practices en SEO.",
+   "description": "Lighthouse, een geautomatiseerde open-sourcetool voor het controleren van de kwaliteit van webpagina's, ontwikkeld door Google Chrome. Het beoordeelt prestaties, toegankelijkheid, SEO en andere criteria en legt bij elke mislukte controle uit hoe die te verhelpen is. Te gebruiken in Chrome DevTools, via de opdrachtregel, als Node-module voor continue integratie of via PageSpeed Insights.",
    "url": "https://developer.chrome.com/docs/lighthouse/",
    "theme": "Meting & beoordeling",
    "domaine": "Front-end",
@@ -3100,7 +3036,7 @@
   {
    "id": "likwid",
    "nom": "Likwid",
-   "description": "Likwid is een eenvoudig te installeren reeks opdrachtregelhulpmiddelen voor programmeurs die op prestaties werken. Het werkt met Intel- en AMD-processoren op Linux.",
+   "description": "Likwid, een opdrachtregelsuite voor prestatiemonitoring en benchmarking, uitgegeven door RRZE-HPC (FAU) onder GPL-3.0. Ze bevat onder meer likwid-perfctr voor hardwaretellers, likwid-powermeter voor RAPL-energiegegevens, likwid-topology en likwid-pin. Ze draait onder Linux op Intel-, AMD-, ARMv8- en POWER9-processors, met ondersteuning voor Nvidia- en AMD-GPU's.",
    "url": "https://github.com/RRZE-HPC/likwid",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -3132,7 +3068,7 @@
   {
    "id": "monconvertisseurco2",
    "nom": "Monconvertisseurco2",
-   "description": "Hulpmiddel om CO₂-equivalenten om te zetten in eenheden die voor iedereen begrijpelijk zijn.",
+   "description": "CO2-vergelijker van de site Impact CO2, die een hoeveelheid CO2 omrekent naar alledaagse equivalenten. De gebruiker voert een aantal kg CO2e in, kan equivalenten toevoegen of opnieuw genereren en het resultaat delen, insluiten of downloaden. De site maakt milieugegevens van ADEME (Base Empreinte) toegankelijk. Open broncode op GitHub en een openbare API.",
    "url": "https://impactco2.fr/outils/comparateur",
    "theme": "Meting & beoordeling",
    "domaine": "Transversaal",
@@ -3149,7 +3085,7 @@
   {
    "id": "mx-power-gadget",
    "nom": "Mx Power Gadget",
-   "description": "Geavanceerde systeemmonitor voor Mac, met plug-ins voor temperatuur en ventilatoren, die het opgenomen vermogen in de menubalk toont.",
+   "description": "Mx Power Gadget, een systeemmonitor voor Macs met Apple Silicon onder macOS 14 of nieuwer, uitgegeven door Seense (Fabrice Leyne). Hij volgt de prestaties van het apparaat in realtime vanuit de menubalk, met plug-ins voor temperatuur en ventilatoren. Onderdeel van de MenuBar Stats-familie. Gratis te downloaden.",
    "url": "https://www.seense.com/menubarstats/mxpg/",
    "theme": "Meting & beoordeling",
    "domaine": "",
@@ -3180,7 +3116,7 @@
   {
    "id": "node-js-ecoindex",
    "nom": "Node.js EcoIndex",
-   "description": "Node.js-code om de EcoIndex van uw webpagina te berekenen.",
+   "description": "Node.js-module onder MIT-licentie dat de ecoindex van een webpagina berekent, de milieuscore van ecoindex.fr. Het neemt drie waarden: aantal DOM-elementen, aantal externe verzoeken en totale paginagrootte in KB. Het geeft een score van 0 tot 100, een cijfer van A tot G en schattingen van broeikasgasuitstoot en waterverbruik terug.",
    "url": "https://github.com/cyve/ecoindex_node",
    "theme": "Meting & beoordeling",
    "domaine": "Front-end",
@@ -3231,7 +3167,7 @@
   {
    "id": "numerik-ea",
    "nom": "Numerik EA",
-   "description": "Solidair webontwikkelingscentrum voor de tewerkstelling van werknemers met een beperking.",
+   "description": "Webbureau, opgericht in 2016 en erkend als \"entreprise adaptée\" (Frans bedrijf voor beschutte arbeid), gespecialiseerd in digitale toegankelijkheid. Het biedt toegankelijkheidsaudits, het maken en vernieuwen van websites, contentbeheer en nieuwsbrief- en sms-campagnes. In 2023 telde het 22 medewerkers, van wie 90% met een beperking. Het maakt deel uit van de groep ctrla.",
    "url": "https://www.numerik-ea.fr/",
    "theme": "Meting & beoordeling",
    "domaine": "Transversaal",
@@ -3344,7 +3280,7 @@
   {
    "id": "pingdom",
    "nom": "Pingdom",
-   "description": "Pingdom analyseert de beschikbaarheid en de prestaties van websites: opvolging van beschikbaarheid, prestaties en interacties.",
+   "description": "Pingdom Website Speed Test, een tool van SolarWinds dat de laadtijd van een pagina test op basis van een URL en knelpunten opspoort. Het toont de timing van verzoeken (DNS, SSL, verbinding, wachten, ontvangen), groepeert ze per inhoudstype en meldt HTTP 4XX- en 5XX-fouten en omleidingen. Pingdom biedt ook betaalde monitoring.",
    "url": "https://tools.pingdom.com/",
    "theme": "Meting & beoordeling",
    "domaine": "Front-end",
@@ -3379,7 +3315,7 @@
   {
    "id": "power-supply-calculator",
    "nom": "Power Supply Calculator",
-   "description": "Simuleert de voeding die een werkstationconfiguratie nodig heeft, en daarmee het energieverbruik ervan.",
+   "description": "PowerSupplyCalculator.net, een gratis online calculator die het stroomverbruik van een pc schat om een voeding te kiezen. De gebruiker geeft moederbord, processor, geheugen, videokaarten, schijven, ventilatoren, randapparatuur en dagelijkse gebruiksuren op. De tool toont het verbruik bij inactiviteit en volledige belasting en adviseert een wattage. Monitoren en printers zijn niet inbegrepen.",
    "url": "https://powersupplycalculator.net/",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -3479,7 +3415,7 @@
   {
    "id": "pyjoules",
    "nom": "pyJoules",
-   "description": "Softwaretoolkit om de energievoetafdruk van een machine te meten tijdens de uitvoering van een stuk Python-code.",
+   "description": "pyJoules, een Python-toolkit onder MIT-licentie die de energie meet die de hostmachine verbruikt tijdens het uitvoeren van een stuk code. Het ondersteunt Intel-CPU's, RAM, Intel-geïntegreerde GPU's (via RAPL) en NVIDIA-GPU's. Een @measure_energy-decorator of een EnergyContext volstaat. Alleen GNU/Linux. Ontwikkeld door Spirals (Universiteit van Lille, Inria) binnen PowerAPI.",
    "url": "https://github.com/powerapi-ng/pyJoules",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -3496,7 +3432,7 @@
   {
    "id": "simapro",
    "nom": "SimaPro",
-   "description": "LCA-software met een brede verspreiding en een lange staat van dienst.",
+   "description": "SimaPro, software voor levenscyclusanalyse (LCA) van SimaPro B.V., onderdeel van de One Click LCA-groep. Er is een cloudeditie en een desktopeditie voor geavanceerde modellering, met pedigreematrices, Monte Carlo-analyse en volledige traceerbaarheid. De site noemt meer dan 250.000 datasets en ongeveer 40 impactbeoordelingsmethoden. Commerciële, educatieve en enterprise-abonnementen.",
    "url": "https://simapro.com/",
    "theme": "Meting & beoordeling",
    "domaine": "Strategie",
@@ -3512,7 +3448,7 @@
   {
    "id": "speed-insights-page",
    "nom": "Speed insights page",
-   "description": "Verbetert de laadsnelheid van uw pagina's op alle apparaten.",
+   "description": "PageSpeed Insights, een webtool van Google die de laadsnelheid van een pagina analyseert. Gebruikers voeren een URL in en starten de analyse, zonder installatie. De dienst is gebaseerd op Lighthouse en wil pagina's snel maken op alle apparaten. Sneller laden beperkt ook de overgedragen bronnen en dus de milieu-impact van een digitale dienst.",
    "url": "https://pagespeed.web.dev/?utm_source=psi&utm_medium=redirect",
    "theme": "Meting & beoordeling",
    "domaine": "",
@@ -3523,23 +3459,6 @@
     "Voetafdruk",
     "Meting",
     "Web"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "state-design-system",
-   "nom": "State design system",
-   "description": "Referentiekader van de Franse staat op het vlak van design.",
-   "url": "https://gouvfr.atlassian.net/wiki/spaces/DB/overview",
-   "theme": "Meting & beoordeling",
-   "domaine": "Transversaal",
-   "type": "",
-   "profil": "",
-   "cout": "",
-   "tags": [
-    "Design",
-    "Referentiekader"
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
@@ -3583,7 +3502,7 @@
   {
    "id": "tracarbon",
    "nom": "Tracarbon",
-   "description": "Python-bibliotheek die het energieverbruik van een apparaat volgt en de bijbehorende koolstofuitstoot berekent, met automatische detectie van locatie en hardware.",
+   "description": "Tracarbon, een Python-bibliotheek en CLI onder Apache 2.0-licentie die het energieverbruik van een apparaat volgt en de bijbehorende CO2-uitstoot berekent. Het detecteert apparaat en locatie automatisch, gebruikt koolstofintensiteit van Electricity Maps of meegeleverde data en exporteert naar stdout, JSON, Prometheus of Datadog. Werkt op Mac, Linux en Windows en schat AWS-, GCP- en Azure-instances.",
    "url": "https://github.com/fvaleye/tracarbon",
    "theme": "Meting & beoordeling",
    "domaine": "Back-end",
@@ -3598,7 +3517,7 @@
   {
    "id": "umberto-lca",
    "nom": "Umberto LCA+",
-   "description": "Umberto is een van de toonaangevende softwarepakketten voor levenscyclusanalyse en wordt aanbevolen door deskundigen uit de industrie, het advieswezen, het onderzoek en het onderwijs.",
+   "description": "Umberto, modelleersoftware voor levenscyclusanalyse (LCA) van IPOINT, nu aangeboden door Assent. Het bouwt materiaal- en energiestroommodellen, met rendementen, recyclinglussen en energiegebruik per stap, en maakt Sankey-diagrammen. Elk resultaat is terug te voeren op de processtap die het veroorzaakt. Bedoeld voor LCA-specialisten en expertteams.",
    "url": "https://www.ipoint-systems.com/software/umberto/",
    "theme": "Meting & beoordeling",
    "domaine": "Strategie",
@@ -3724,7 +3643,7 @@
   {
    "id": "data-centre-measures-catalogue-green-it-switzerland",
    "nom": "Data centre measures catalogue (Green IT Switzerland)",
-   "description": "Catalogus van aanbevelingen en goede praktijken voor datacenters, geordend volgens het bereikte effect en de bijbehorende kost.",
+   "description": "Maatregelencatalogus voor datacenters van Green IT Switzerland, een Zwitsers platform voor uitwisseling en hulpmiddelen rond green IT, opgezet door de Zwitserse Informaticavereniging en de vereniging asut. Hij bundelt aanbevelingen en goede praktijken voor datacenters, gerangschikt naar behaald effect en bijbehorende kosten. Hij helpt bij de keuze van de eerst te nemen maatregelen.",
    "url": "https://greenit-switzerland.ch/de/cc-mesures/?lang=fr",
    "theme": "Organisatorische routekaart",
    "domaine": "Back-end",
@@ -3739,7 +3658,7 @@
   {
    "id": "deploying-digital-sobriety-the-shift-project",
    "nom": "Deploying digital sobriety (The Shift Project)",
-   "description": "Rapport met operationele kaders voor digitale soberheid: in het overheidsbeleid, binnen ondernemingen en in het privégebruik.",
+   "description": "Rapport van The Shift Project, een Franse denktank, gepubliceerd op 14 oktober 2020: het derde deel van zijn werk over de milieueffecten van digitale technologie. Het biedt methodologische kaders voor digitale soberheid in overheidsbeleid, organisaties en privégebruik. Het omvat een volledig rapport van 120 pagina's, een samenvatting van 4 pagina's, bijlagen en het STERM-model.",
    "url": "https://theshiftproject.org/publications/deployer-sobriete-numerique/",
    "theme": "Organisatorische routekaart",
    "domaine": "",
@@ -3754,7 +3673,7 @@
   {
    "id": "digital-solidarity",
    "nom": "Digital solidarity",
-   "description": "Om u te ondersteunen bij uw dagelijkse digitale noden.",
+   "description": "Solidarité numérique is een platform dat in 2020 tijdens de lockdown is opgezet en praktische bronnen biedt voor mensen die moeite hebben met digitale hulpmiddelen. De 86 bronnen vormen zes collecties over apparaten, dagelijkse taken, gezondheid, communicatie, administratieve procedures en onderwijs. Voor mensen die zelfstandig kunnen leren en voor digitale bemiddelaars. Gehost door ANCT.",
    "url": "https://lesbases.anct.gouv.fr/bases/solidarite-numerique",
    "theme": "Organisatorische routekaart",
    "domaine": "",
@@ -3770,7 +3689,7 @@
   {
    "id": "ganr",
    "nom": "GANR",
-   "description": "Gids voor verantwoorde digitale aankopen.",
+   "description": "Praktische gids voor verantwoorde digitale aankopen, uitgegeven door de Franse interdepartementale missie voor ecologisch verantwoorde digitale technologie, aangestuurd door de interdepartementale digitale directie en het ministerie van Ecologische Transitie. Met fiches voor zes aankoopcategorieën: kantoorapparatuur, printen, netwerken en telecom, infrastructuur en cloud, intellectuele diensten en software. Etalab 2.0-licentie, vooral voor inkopers van de Staat.",
    "url": "https://ecoresponsable.numerique.gouv.fr/publications/guide-pratique-achats-numeriques-responsables/",
    "theme": "Organisatorische routekaart",
    "domaine": "",
@@ -3808,7 +3727,7 @@
   {
    "id": "green-it-switzerland-measures-catalogue",
    "nom": "Green IT Switzerland measures catalogue",
-   "description": "Catalogus van aanbevelingen en goede praktijken voor green IT, met voor elke maatregel een score voor het milieuvoordeel en voor de uitvoeringskost.",
+   "description": "Maatregelencatalogus van Green IT Switzerland, een Zwitsers platform voor uitwisseling en hulpmiddelen rond green IT, opgezet door de vakgroep Green IT van de Zwitserse Informaticavereniging en de telecomvereniging asut. De catalogus somt goede praktijken op en beoordeelt elke maatregel op milieuvoordeel en kosten van invoering.",
    "url": "https://greenit-switzerland.ch/de/catalogue-de-mesures/?lang=fr",
    "theme": "Organisatorische routekaart",
    "domaine": "",
@@ -3864,7 +3783,7 @@
   {
    "id": "les-bons-clics",
    "nom": "Les Bons Clics",
-   "description": "Frans platform met kant-en-klaar materiaal voor begeleiders van digitale inclusie: lesplannen, oefeningen en evaluatieroosters om mensen met beperkte digitale vaardigheden te ondersteunen.",
+   "description": "Les bons clics is een gratis platform tegen de digitale kloof, opgezet door WeTechCare met partners zoals Google.org. Het biedt educatieve inhoud, speelse oefeningen, hulpmiddelen om vaardigheden te beoordelen, een kaart en een forum. Bedoeld voor digitale begeleiders en ondersteunende organisaties; voor sommige inhoud is registratie nodig.",
    "url": "https://www.lesbonsclics.fr/fr/",
    "theme": "Organisatorische routekaart",
    "domaine": "",
@@ -3880,7 +3799,7 @@
   {
    "id": "offering-sustainable-it-support-anct",
    "nom": "Offering sustainable IT support (ANCT)",
-   "description": "Gids van het ANCT voor bundelende structuren, zoals intercommunales en territoriale operatoren, die verschillende lokale besturen in hun aanpak van duurzame IT willen begeleiden.",
+   "description": "ANCT-gids voor samenwerkingsverbanden, zoals gemeenschappelijke regelingen, die meerdere lokale overheden begeleiden naar duurzame ICT. Hij bevat een methodologische gids, ervaringen van verbanden uit de eerste golf en links naar aanpakken voor overheden met meer of minder dan 3.500 inwoners. PPT- en PDF-bestanden, gepubliceerd in maart 2024.",
    "url": "https://lesbases.anct.gouv.fr/ressources/proposer-un-accompagnement-numerique-responsable",
    "theme": "Organisatorische routekaart",
    "domaine": "",
@@ -3899,7 +3818,7 @@
   {
    "id": "planet-centric-toolkit",
    "nom": "Planet centric toolkit",
-   "description": "Methoden en hulpmiddelen om duurzame producten en diensten te ontwikkelen.",
+   "description": "Planet Centric Design Toolkit: een set canvassen om producten en diensten te ontwerpen die de planeet niet schaden, met de planeet centraal in het ontwerpproces. Gemaakt door experts in duurzaamheid, ICT en ontwerp bij Vincit (Finland), bedoeld voor multidisciplinaire teams en te gebruiken in workshops met een facilitator. Licentie CC BY 4.0.",
    "url": "https://6362597.fs1.hubspotusercontent-eu1.net/hubfs/6362597/Oppaat%20EN/Planet%20Centric%20Design%20toolkit%20-%2025.11.2019.pdf",
    "theme": "Organisatorische routekaart",
    "domaine": "Back-end",
@@ -3915,7 +3834,7 @@
   {
    "id": "pop",
    "nom": "POP",
-   "description": "Overzicht van hulpmiddelen voor HPC-centra, met het oog op prestaties en productiviteit.",
+   "description": "Toolpagina van POP (Performance Optimisation and Productivity), een Europees uitmuntendheidscentrum voor high-performance computing. Ze vermeldt opensourcetools van de partners, waaronder Extrae, Paraver, Score-P, Scalasca, MAQAO en MUST, en commerciële tools. Ze analyseren het gedrag van toepassingen om de prestaties te verbeteren. Het project wordt gefinancierd door EuroHPC JU.",
    "url": "https://pop-coe.eu/partners/tools",
    "theme": "Organisatorische routekaart",
    "domaine": "Back-end",
@@ -3933,7 +3852,7 @@
   {
    "id": "presoft",
    "nom": "PRESOFT",
-   "description": "Sjabloon voor een beheerplan voor onderzoekssoftware.",
+   "description": "Sjabloon voor een beheerplan voor onderzoekssoftware, opgesteld in het project PRESOFT (behoud van onderzoekssoftware) door T. Gomez-Diaz (CNRS/LIGM) en G. Romier (CNRS/CC-IN2P3). Tweetalig document Frans-Engels, versie 3.2 van april 2018, onder licentie CC BY-SA 4.0. Het helpt de huidige en toekomstige staat van software te beschrijven en het behoud ervan te verbeteren.",
    "url": "https://www.france-grilles.fr/wp-content/uploads/2018/04/ModeleSMP_PRESOFTV3.2.pdf",
    "theme": "Organisatorische routekaart",
    "domaine": "Transversaal",
@@ -3965,7 +3884,7 @@
   {
    "id": "sustainable-business-canvas",
    "nom": "Sustainable business canvas",
-   "description": "Hulpmiddel om workshops op te zetten en om milieukosten en -baten te beoordelen.",
+   "description": "Sustainable Business Model Canvas: een variant van het Business Model Canvas, geleverd als afbeelding om af te drukken voor workshops. Bij de negen klassieke blokken (partners, activiteiten, middelen, waardeproposities, relaties, kanalen, segmenten, kosten, inkomsten) komen twee blokken: eco-sociale kosten en eco-sociale baten. Het canvas beoordeelt de milieukosten en -baten van een bedrijfsmodel. Licentie CC BY-SA 3.0.",
    "url": "https://www.case-ka.eu/wp/wp-content/uploads/2017/05/SustainableBusinessModelCanvas_highresolution.jpg",
    "theme": "Organisatorische routekaart",
    "domaine": "",
@@ -4002,7 +3921,7 @@
   {
    "id": "sustainable-it-kit-from-the-administration-to-the-territory-anct",
    "nom": "Sustainable IT kit — from the administration to the territory (ANCT)",
-   "description": "Kit om een interne aanpak van duurzame IT uit te breiden naar een heel gebied: te betrekken belanghebbenden, hefbomen en kant-en-klaar materiaal.",
+   "description": "ANCT-kit om een interne aanpak voor duurzame ICT uit te breiden naar een heel gebied. Het wordt aangeboden als PowerPoint- en PDF-bestanden en komt voort uit de experimentele fase en golf 1 (november 2022 en september 2023), waarin 24 gemeenten werden begeleid. Bestemd voor lokale overheden en uitgebracht onder de Etalab 2.0-licentie, dus herbruikbaar en aanpasbaar.",
    "url": "https://lesbases.anct.gouv.fr/ressources/kit-nr-passer-de-l-echelle-de-l-administration-a-celle-du-territoire",
    "theme": "Organisatorische routekaart",
    "domaine": "",
@@ -4041,7 +3960,7 @@
   {
    "id": "sustainable-it-roadmap-short-version-anct",
    "nom": "Sustainable IT roadmap, short version (ANCT)",
-   "description": "Lichtere versie van de ANCT-methode voor lokale besturen met minder dan 3 500 inwoners en zonder eigen digitale dienst: dezelfde fasen, minder werk.",
+   "description": "Lichtere versie van de ANCT-aanpak voor duurzame ICT, bestemd voor gemeenten met minder dan 3.500 inwoners zonder digitale afdeling. Ze kent vijf stappen: voorwaarden regelen, de aanpak officieel starten, de digitale volwassenheid diagnosticeren, een routekaart opstellen en deze valideren. Handleidingen in PPT en PDF, Excel-hulpmiddelen en presentatiesjablonen onder open licentie.",
    "url": "https://lesbases.anct.gouv.fr/ressources/demarche-numerique-responsable-flash",
    "theme": "Organisatorische routekaart",
    "domaine": "",
@@ -4075,7 +3994,7 @@
   {
    "id": "systemic-design-method-and-toolkit",
    "nom": "Systemic design method and toolkit",
-   "description": "Methode en bijbehorende hulpmiddelen om de complexiteit van organisaties en samenleving te vatten bij het ontwerpen van een dienst.",
+   "description": "Systemic Design Toolkit: een toolkit die helpt om samen interventies te ontwerpen voor complexe organisatorische en maatschappelijke uitdagingen. Hij bundelt 30 sjablonen uit het boek \"Design Journeys through Complex Systems\", met gedetailleerde instructies, als pdf te downloaden na het invullen van een formulier. Bruikbaar om een dienst of interventie in een complex systeem te ontwerpen.",
    "url": "https://www.systemicdesigntoolkit.org/download",
    "theme": "Organisatorische routekaart",
    "domaine": "",
@@ -4092,7 +4011,7 @@
   {
    "id": "treebal",
    "nom": "Treebal",
-   "description": "Duurzame berichtendienst die bomen plant en gegevens beschermt.",
+   "description": "Treebal is een Franse chat-app. De Pro-versie richt zich op veilige interne communicatie voor bedrijven, lokale overheden, ondernemingsraden, scholen, ziekenhuizen en verenigingen: groepsgesprekken, peilingen, een beheerdashboard, geplande berichten en anonieme meldingen. Ze wordt in Europa gehost en berichten zijn versleuteld. De persoonlijke versie is gratis en zonder reclame; de Pro-versie is betaald.",
    "url": "https://www.treebal.green/",
    "theme": "Organisatorische routekaart",
    "domaine": "",
@@ -4110,7 +4029,7 @@
   {
    "id": "why-it-s-time-for-a-green-revolution-for-your-organization-s-it",
    "nom": "Why it's time for a Green revolution for your organization's IT",
-   "description": "Rapport van Capgemini over praktijken rond duurzame IT binnen organisaties.",
+   "description": "Rapport van Capgemini over duurzame ICT in ondernemingen, gebaseerd op een enquête onder 1.000 organisaties met een jaaromzet van meer dan 1 miljard dollar. Het beoordeelt de milieueffecten van bedrijfs-ICT, de bewustwording en prioriteit binnen organisaties, en schetst daarna toepassingen en een routekaart. Slechts 18 procent van de organisaties heeft een volledige strategie voor duurzame ICT.",
    "url": "https://www.capgemini.com/wp-content/uploads/2021/05/Sustainable-IT_Report.pdf",
    "theme": "Organisatorische routekaart",
    "domaine": "",
@@ -4181,7 +4100,7 @@
   {
    "id": "data-design",
    "nom": "Data & design",
-   "description": "Gebruikerstrajecten samen opbouwen met respect voor de AVG en de privacy.",
+   "description": "Données & Design is een platform van LINC (CNIL) om gebruikerstrajecten mee te ontwerpen die de AVG en de privacy respecteren. Het presenteert AVG-concepten waarmee ontwerpers aan de slag kunnen, casestudy's die samen met de gemeenschap zijn opgesteld, toolkits en ontwerpmethoden. Deze bronnen vullen die van de CNIL aan en zijn geen kant-en-klare oplossingen.",
    "url": "https://design.cnil.fr/",
    "theme": "Privacy, transparantie & ethiek",
    "domaine": "",
@@ -4199,7 +4118,7 @@
   {
    "id": "data-science-ethics-checklist",
    "nom": "Data Science Ethics Checklist",
-   "description": "Ethische checklist voor data science.",
+   "description": "Deon is een opdrachtregeltool, te installeren met pip, die een ethische checklist aan een data-scienceproject toevoegt. Het schrijft een zelfstandige checklist of voegt die in vele formaten toe aan een bestaande analyse, met een standaardlijst, praktijkvoorbeelden en eigen checklists. Het wil de discussie binnen teams op gang brengen.",
    "url": "https://deon.drivendata.org/#data-science-ethics-checklist",
    "theme": "Privacy, transparantie & ethiek",
    "domaine": "Back-end",
@@ -4268,7 +4187,7 @@
   {
    "id": "ethics-algorithms-toolkit",
    "nom": "Ethics & algorithms toolkit",
-   "description": "Praktische toolkit die steden en gebieden helpt de gevolgen van het gebruik van een algoritme te begrijpen, de mogelijke risico's helder te benoemen en manieren te vinden om ze te beperken.",
+   "description": "Ethics & Algorithms Toolkit is een risicobeheerkader, in bètaversie, voor overheden. Het is ontwikkeld door GovEx, de stad en het county van San Francisco, Harvard DataSmart en Data Community DC. Het helpt teams de gevolgen van het gebruik van een algoritme te begrijpen, mogelijke risico's te benoemen en manieren om ze te beperken te bepalen.",
    "url": "http://ethicstoolkit.ai",
    "theme": "Privacy, transparantie & ethiek",
    "domaine": "Back-end",
@@ -4301,7 +4220,7 @@
   {
    "id": "https-everywhere",
    "nom": "HTTPS Everywhere",
-   "description": "HTTPS Everywhere is een extensie voor Firefox, Chrome en Opera die de communicatie met veel websites versleutelt en het surfen zo veiliger maakt.",
+   "description": "HTTPS Everywhere is een browserextensie van de EFF die sites naar HTTPS omschakelde in plaats van het minder veilige HTTP. Het project is beëindigd: grote browsers bieden nu een eigen modus met alleen HTTPS, en in 2021 gebruikte ongeveer 90% van de paginabezoeken HTTPS. De pagina legt uit hoe die modus wordt ingeschakeld.",
    "url": "https://www.eff.org/https-everywhere",
    "theme": "Privacy, transparantie & ethiek",
    "domaine": "Front-end",
@@ -4376,7 +4295,7 @@
   {
    "id": "privacy-bager",
    "nom": "Privacy Badger",
-   "description": "Privacy Badger blokkeert automatisch onzichtbare trackers.",
+   "description": "Privacy Badger is een gratis browserextensie van de EFF, een organisatie voor digitale rechten, om verborgen trackers te blokkeren. Ze is beschikbaar voor Chrome, Firefox, Safari, Edge, Opera en Brave. Ze behandelt onder meer sociale-mediawidgets en het signaal Global Privacy Control, en de pagina legt de werking uit in een FAQ.",
    "url": "https://privacybadger.org/",
    "theme": "Privacy, transparantie & ethiek",
    "domaine": "Front-end",
@@ -4432,7 +4351,7 @@
   {
    "id": "ublock-origin",
    "nom": "uBlock Origin",
-   "description": "Vrije en opensource-advertentieblokkeerder.",
+   "description": "Onofficiële presentatiesite van uBlock Origin, een gratis browserextensie onder de GPL-3.0-licentie, ontwikkeld door Raymond Hill. De extensie blokkeert advertenties, trackers en kwaadaardige domeinen met filterlijsten van de community. De volledige versie draait op Firefox (desktop en Android); uBlock Origin Lite werkt op Chrome, Edge, Firefox en Safari.",
    "url": "https://ublockorigin.com/fr",
    "theme": "Privacy, transparantie & ethiek",
    "domaine": "Front-end",
@@ -4504,7 +4423,7 @@
   {
    "id": "click-connect",
    "nom": "Clic Connect",
-   "description": "Om u te begeleiden bij de digitalisering van uw activiteit.",
+   "description": "Clic Connect is een website met praktische gidsen en toegankelijke analyses over digitale onderwerpen: webontwikkeling, kunstmatige intelligentie, zoekmachineoptimalisatie (SEO), sociale media en digitale tools. Het publiceert artikelen per thema, zoals cyberbeveiliging, no-codetools en digitale marketing, om deze onderwerpen te begrijpen en te beheersen.",
    "url": "https://www.clic-connect.fr/",
    "theme": "Referenties & gidsen",
    "domaine": "Content",
@@ -4518,26 +4437,9 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "digital-labor-code",
-   "nom": "Digital labor code",
-   "description": "Bouwproject voor een digitale versie van het Franse arbeidswetboek.",
-   "url": "https://github.com/SocialGouv/code-du-travail-numerique",
-   "theme": "Referenties & gidsen",
-   "domaine": "Referentie",
-   "type": "",
-   "profil": "",
-   "cout": "",
-   "tags": [
-    "Code",
-    "Wetgeving"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "ecogine",
    "nom": "Ecogine",
-   "description": "Groene zoekmachine.",
+   "description": "Ecogine is een Franse zoekmachine, die zich presenteert als ecologisch en door vrijwilligers wordt beheerd. De startpagina biedt webzoekopdrachten en snelkoppelingen naar Wikipedia, afbeeldingen, kaarten en nieuws. De site organiseert ook een openbare stemming om een bedrag van 10.000 euro over verenigingen te verdelen.",
    "url": "https://ecogine.org/",
    "theme": "Referenties & gidsen",
    "domaine": "",
@@ -4554,7 +4456,7 @@
    "id": "egapro",
    "nom": "Egapro",
    "description": "Berekening van de index voor gelijkheid tussen vrouwen en mannen in ondernemingen.",
-   "url": "https://github.com/SocialGouv/egapro",
+   "url": "https://egapro.travail.gouv.fr/",
    "theme": "Referenties & gidsen",
    "domaine": "Strategie",
    "type": "",
@@ -4562,23 +4464,6 @@
    "cout": "",
    "tags": [
     "Index gelijkheid vrouwen-mannen"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "etalab",
-   "nom": "Etalab",
-   "description": "Gids voor publieke algoritmen.",
-   "url": "https://etalab.github.io/algorithmes-publics/guide.html",
-   "theme": "Referenties & gidsen",
-   "domaine": "Referentie",
-   "type": "",
-   "profil": "",
-   "cout": "",
-   "tags": [
-    "Etalab",
-    "Referentiekader"
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
@@ -4602,7 +4487,7 @@
   {
    "id": "green-cost-explorer",
    "nom": "Green cost explorer",
-   "description": "Analyseert de milieuvoetafdruk van architecturen op Amazon Web Services.",
+   "description": "Opdrachtregeltool van The Green Web Foundation die duurzaamheidsgegevens van AWS-regio's combineert met AWS Cost Explorer. Ze schat het aandeel van de cloudkosten dat naar regio's op fossiele energie gaat en toont groene en grijze kosten in procenten en dollars, per maand. Apache-2.0-licentie; de repository is in september 2023 gearchiveerd.",
    "url": "https://github.com/thegreenwebfoundation/green-cost-explorer",
    "theme": "Referenties & gidsen",
    "domaine": "Hosting",
@@ -4652,7 +4537,7 @@
   {
    "id": "regis",
    "nom": "REGIS",
-   "description": "REGIS laat toe milieuprestaties te meten, op te volgen en erover te communiceren. Betalende software.",
+   "description": "REGIS, software van sinum AG (Sankt Gallen, Zwitserland) voor ecobalans en CO2-boekhouding van organisaties, producten en diensten over hun levenscyclus. Het dekt bedrijfs- en productcarbonfootprints, milieuproductverklaringen en levenscyclusanalyses, met een reviewworkflow, dashboard en ondersteuning van ISO 14040/14044, ISO 14064 en het GHG Protocol. Bedoeld voor milieuverantwoordelijken.",
    "url": "https://sinum.com/regis",
    "theme": "Referenties & gidsen",
    "domaine": "Strategie",
@@ -4668,7 +4553,7 @@
   {
    "id": "sustainable-it-wiki",
    "nom": "Sustainable it wiki",
-   "description": "Wiki over duurzame digitale technologie. Bètaversie, werk in uitvoering. Publicatie voorzien voor september 2021.",
+   "description": "Wiki over verantwoorde digitalisering, uitgegeven door ISIT binnen het netwerk ISIT Europe. Het bevat 199 artikelen over ecodesign, digitale soberheid, toegankelijkheid en verantwoorde AI, met thematische paden (meting, referentiekaders, regelgeving, levenscyclus van apparatuur, datacenters) en een alfabetische index. Vrij toegankelijk zonder account, inhoud onder CC0; zusterwiki's bestaan in het Engels, Duits, Nederlands en Spaans.",
    "url": "https://fr.wiki.isit-europe.org/nr/Accueil",
    "theme": "Referenties & gidsen",
    "domaine": "Referentie",
@@ -4717,7 +4602,7 @@
   {
    "id": "access-score",
    "nom": "Access-Score",
-   "description": "Geeft gebruikers van openbare digitale ruimten een eenvoudige, directe indruk van de toegankelijkheid, in plaats van alleen een ruwe nalevingsscore.",
+   "description": "Onafhankelijke indicator voor de toegankelijkheidskwaliteit van een digitale ruimte, met een score op 100: 60 punten komen uit het gemiddelde resultaat van een RGAA-audit en tot 40 bonuspunten belonen sleutelcriteria, vertaald naar een schaal van A tot E. De score geldt voor een hele digitale ruimte, niet voor één pagina. Gratis te gebruiken.",
    "url": "https://access-score.org",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -4731,7 +4616,7 @@
   {
    "id": "accessconfig-a11y",
    "nom": "AccessConfig A11Y",
-   "description": "Lichte opensource-stijlwisselaar waarmee bezoekers met een beperking een website aan een deel van hun eigen behoeften kunnen aanpassen.",
+   "description": "Lichte JavaScript-component, uitgegeven door Access42 onder de MIT-licentie, waarmee bezoekers van een website de weergave aanpassen: sterker of omgekeerd contrast, regelafstand, een dyslexievriendelijk lettertype, het uitzetten van uitgevulde tekst en het vervangen van tekstafbeeldingen door gewone tekst. Geschikt voor sitebeheerders die deze instellingen willen bieden. De licentie vereist vermelding van Access42.",
    "url": "https://accessconfig.a11y.fr",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "",
@@ -4746,7 +4631,7 @@
   {
    "id": "accessibility-checker",
    "nom": "Accessibility Checker",
-   "description": "Gratis websitecontrole die toegankelijkheidsproblemen opspoort en precieze aanwijzingen geeft om ze op te lossen. Voer een URL in om te beginnen.",
+   "description": "Online toegankelijkheidsscanner voor websites, uitgegeven door AccessibilityChecker.org. Hij toetst een site aan WCAG 2.2 en verwante regels (ADA, EAA, Section 508, AODA) en geeft instructies om elk probleem op te lossen. Een optionele controle op gereedheid voor AI-agenten is beschikbaar. De basisscan is gratis; het volledige platform begint met een proefperiode van 7 dagen.",
    "url": "https://www.accessibilitychecker.org/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -4760,7 +4645,7 @@
   {
    "id": "accessible-design-website",
    "nom": "Accessible Design website",
-   "description": "Bronnen voor het ontwerpen van diensten die voor iedereen nuttig en bruikbaar zijn, met een praktische checklist.",
+   "description": "Franstalige bronnensite voor het ontwerpen van toegankelijke, inclusieve websites en apps. Ze biedt een inleiding in toegankelijkheid, een checklist voor ontwerpers, een selectie artikelen en video's en een maandelijkse nieuwsbrief. Ze richt zich op ontwerpers en iedereen die digitale diensten bouwt die voor iedereen bruikbaar moeten zijn.",
    "url": "https://design-accessible.fr/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "",
@@ -4797,7 +4682,7 @@
   {
    "id": "accessible-dfa-font",
    "nom": "Accessible-DfA font",
-   "description": "Lettertype ontworpen voor maximale leesbaarheid voor iedereen: hoog contrast, sobere vormen, brede lettervormen en ondubbelzinnige tekens.",
+   "description": "Lettertype Accessible-DfA, uitgegeven door Orange onder de SIL OFL-licentie en ontworpen onder leiding van Denis Chêne bij Orange Labs in Grenoble. Het streeft naar maximale leesbaarheid: hoog contrast, brede lettervormen, duidelijk onderscheiden gelijkende tekens, minder omkeringen van letters en versterkte leestekens en accenten. Bestanden in TTF, WOFF en WOFF2. Nuttig voor slechtzienden en dyslectici.",
    "url": "https://github.com/Orange-OpenSource/font-accessible-dfa",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -4812,7 +4697,7 @@
   {
    "id": "assistant-rgaa",
    "nom": "Assistant RGAA",
-   "description": "Browserextensie voor Firefox en Chrome die de volledige lijst met criteria en tests van het Franse toegankelijkheidsreferentiekader RGAA toont, versies 3.0 tot en met 4.1.",
+   "description": "Browserextensie voor Firefox en Chrome, onderhouden door Boscop en oorspronkelijk gemaakt voor DINUM. Ze toont de volledige lijst met criteria en tests van RGAA 3 en 4, met per test beoordelingsinstructies, het markeren van de betrokken elementen en een lijst met wijzigingen op de pagina. Ze richt zich op auditors en ontwikkelaars. MIT-licentie.",
    "url": "https://github.com/boscop-fr/assistant-rgaa/blob/main/README.md",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -4831,7 +4716,7 @@
   {
    "id": "axe-auditor",
    "nom": "axe Auditor",
-   "description": "Oplossing voor handmatige toegankelijkheidstests, bedoeld voor toegankelijkheidsspecialisten, met begeleiding stap voor stap, opvolging en rapportgeneratie.",
+   "description": "Oplossing voor handmatig toegankelijkheidstesten van Deque Systems, met begeleide stappen, geprioriteerde resultaten, bibliotheken met herstelvoorstellen, auditsporen, het opstellen van ACR/VPAT-rapporten en Jira-synchronisatie. Ze test ook native mobiele apps, desktopapplicaties en pdf-bestanden. Ze richt zich op toegankelijkheidsspecialisten bij bureaus, bedrijven en adviesfirma's. Commercieel product, demonstratie op aanvraag.",
    "url": "https://www.deque.com/axe/auditor/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -4851,7 +4736,7 @@
   {
    "id": "axe-devtools",
    "nom": "axe DevTools",
-   "description": "Geautomatiseerde en begeleide toegankelijkheidstests voor componentontwikkelaars, front-endontwikkelaars, ontwikkelaars van native mobiele apps en testingenieurs.",
+   "description": "Suite voor geautomatiseerd en begeleid toegankelijkheidstesten van web en mobiel, uitgegeven door Deque Systems. Ze integreert met de IDE, de browser en CI/CD-pijplijnen en biedt door AI begeleide tests en ontdubbelde rapporten. Ze richt zich op ontwikkelteams en testingenieurs. Commercieel product met gratis proefversies; axe-core en de Chrome-extensie zijn gratis.",
    "url": "https://www.deque.com/axe/devtools/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -4870,7 +4755,7 @@
   {
    "id": "axe-monitor",
    "nom": "axe Monitor",
-   "description": "Analyse- en rapportagehulpmiddel op ondernemingsschaal dat de toegankelijkheid van volledige websites beoordeelt, inclusief zones achter een wachtwoord.",
+   "description": "Analyse- en rapportagetool van Deque Systems die de toegankelijkheid van hele websites en pdf-bestanden beoordeelt, ook van met wachtwoord beveiligde zones. Het biedt overzicht over meerdere programma's, geprioriteerde oplossingen, Jira-integratie, rapporten volgens WCAG of Section 508 en geplande monitoring. Het richt zich op productverantwoordelijken, bureaus en ontwikkel- en kwaliteitsteams. Er is een API-versie beschikbaar.",
    "url": "https://www.deque.com/axe/monitor/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -4892,7 +4777,7 @@
   {
    "id": "chrome-devtools-accessibility-tree",
    "nom": "Chrome DevTools — Accessibility tree",
-   "description": "Volledige inspectie van de toegankelijkheidsboom, ingebouwd in de ontwikkelaarstools van Chrome.",
+   "description": "Blogartikel van Chrome for Developers, geschreven door Johan Bay, over de weergave van de volledige toegankelijkheidsboom in Chrome DevTools. Het legt uit hoe Chromium de boom uit het DOM afleidt en hoe DevTools hem op aanvraag opbouwt, actueel houdt en genegeerde knooppunten verbergt. Het richt zich op webontwikkelaars die hun pagina's willen zien zoals ondersteunende technologieën dat doen.",
    "url": "https://developer.chrome.com/blog/full-accessibility-tree/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "",
@@ -4926,7 +4811,7 @@
   {
    "id": "color-contrast-analyzer-cca",
    "nom": "Color contrast analyzer (CCA)",
-   "description": "Hulpmiddel om kleurcontrast te controleren.",
+   "description": "Gratis open-sourcedesktoptoepassing van Vispero (het bedrijf achter Freedom Scientific en TPGi) die het kleurcontrast toetst aan WCAG 2.0, 2.1 en 2.2. Ze biedt een pipet voor het scherm, resultaten voor AA en AAA, een simulator voor kleurenblindheid, meerdere kleurformaten en kopieerbare rapporten. Beschikbaar voor Windows en Mac, zonder account.",
    "url": "https://vispero.com/lp/color-contrast-checker/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5014,7 +4899,7 @@
   {
    "id": "designgouv-toolkit",
    "nom": "DesignGouv toolkit",
-   "description": "Toolkit van het designteam van de Franse overheid: methoden, sjablonen en checklists voor het ontwerpen van publieke digitale diensten, met richtlijnen voor toegankelijkheid en ecodesign.",
+   "description": "Pagina \"Outils\" van DesignGouv, het designteam van de Franse overheid, met eigen hulpmiddelen voor de toegankelijkheid en het ontwerp van websites en apps: een Diagnostic Flash, checklists voor formulieren en pdf-bestanden, memo's voor ontwikkelaars en ontwerpers, de auditentool Ara, RGAA-auditsjablonen en tests met gebruikers met een beperking. Voor ontwerpers, ontwikkelaars en overheidsteams.",
    "url": "https://design.numerique.gouv.fr/outils/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5032,7 +4917,7 @@
   {
    "id": "digital-accessibility-awareness-posters-uk-government",
    "nom": "Digital accessibility awareness posters (UK Government)",
-   "description": "Posters met do's en don'ts over ontwerpen voor toegankelijkheid, uitgegeven door de Britse overheid en vertaald in meer dan tien talen.",
+   "description": "Posters van het Britse ministerie van Binnenlandse Zaken (Home Office), gehost op GitHub, met algemene richtlijnen voor het ontwerpen van toegankelijke diensten per behoefte: autisme, doofheid, dyslexie, motorische beperking, slechtziendheid, schermlezergebruik en angst. Formaten SVG en HTML, in Brits Engels en vele vertalingen. Licentie CC BY-NC-SA: niet-commercieel hergebruik met bronvermelding.",
    "url": "https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "",
@@ -5047,7 +4932,7 @@
   {
    "id": "european-accessibility-act",
    "nom": "European Accessibility Act",
-   "description": "Referentiemateriaal over richtlijn (EU) 2019/882, die de vereisten voor digitale toegankelijkheid in de Europese Unie vastlegt.",
+   "description": "Pagina van de Europese Commissie over Richtlijn (EU) 2019/882, de Europese toegankelijkheidsrichtlijn. Ze wil de interne markt voor toegankelijke producten en diensten verbeteren door belemmeringen door uiteenlopende nationale regels weg te nemen. De richtlijn omvat onder meer computers, smartphones, geldautomaten, bankdiensten, e-boeken, e-commerce en personenvervoer. De lidstaten moesten haar uiterlijk juni 2022 omzetten.",
    "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "",
@@ -5062,7 +4947,7 @@
   {
    "id": "experte-com-accessibility-test",
    "nom": "EXPERTE.com Accessibility Test",
-   "description": "Doorloopt een website en gaat na of elke subpagina correct kan worden weergegeven door schermlezers, met een verslag van wat moet worden hersteld.",
+   "description": "Online toegankelijkheidstest van EXPERTE.com (EXPERTE.de GmbH, Freiburg). Hij doorloopt een website en controleert of elke subpagina correct wordt weergegeven voor schermlezers, met 41 controles in 8 categorieën, waaronder navigatie, ARIA, contrast en tabellen. Hij geeft een technische score van 0 tot 100 op basis van de open-sourcetool Lighthouse.",
    "url": "https://www.experte.com/fr/accessibilite",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5077,7 +4962,7 @@
   {
    "id": "mobile-accessibility",
    "nom": "Mobile accessibility",
-   "description": "Checklist voor mobiele toegankelijkheid.",
+   "description": "Beknopte checklist van MDN Web Docs, door de gemeenschap in het Frans vertaald, over de toegankelijkheid van mobiele apps. Ze behandelt kleurcontrast (WCAG 2.2 AA), zichtbaarheid, selectie met aanraking, tekstalternatieven, ARIA-statussen, schermoriëntatie, koppen, landmarks en de grootte van aanraakdoelen. Ze richt zich op ontwikkelaars van mobiele apps.",
    "url": "https://developer.mozilla.org/fr/docs/Web/Accessibility/Guides/Mobile_accessibility_checklist",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Referentie",
@@ -5095,7 +4980,7 @@
   {
    "id": "one-click-accessibility",
    "nom": "One click accessibility",
-   "description": "WordPress-plug-in voor toegankelijkheid.",
+   "description": "Ally, een gratis WordPress-plug-in voor toegankelijkheid van Elementor. Hij bevat een paginascanner die WCAG 2.1 AA-problemen opspoort met begeleide oplossingen, een gebruiksvriendelijke widget voor bezoekers en een generator voor toegankelijkheidsverklaringen. Betaalde abonnementen voegen geavanceerde widgetfuncties toe en AI-correcties die met tegoeden werken.",
    "url": "https://fr.wordpress.org/plugins/pojo-accessibility/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5111,7 +4996,7 @@
   {
    "id": "opendyslexic",
    "nom": "OpenDyslexic",
-   "description": "Lettertype ontworpen om veelvoorkomende symptomen van dyslexie tegen te gaan, met verzwaarde letteronderkanten die verhinderen dat tekens omkantelen.",
+   "description": "Lettertype ontworpen om enkele veelvoorkomende symptomen van dyslexie tegen te gaan, met verzwaarde onderkanten van letters die voorkomen dat tekens lijken te draaien. Gratis te downloaden via Itch.io. De SIL-OFL-licentie staat persoonlijk, zakelijk, educatief en commercieel gebruik toe, onder meer voor boeken, e-readers, apps en websites.",
    "url": "https://opendyslexic.org",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5145,7 +5030,7 @@
   {
    "id": "randoma11y-accessible-colour-pairs",
    "nom": "RandomA11y — accessible colour pairs",
-   "description": "Kleurenspeeltuin in realtime die miljoenen toegankelijke kleurencombinaties voorstelt, elk beoordeeld op de contrastvereisten.",
+   "description": "Kleurenspeeltuin in realtime met miljoenen toegankelijke kleurencombinaties, elk beoordeeld op de contrasteisen. RandomA11y presenteert zich als een eindeloze verzameling toegankelijke kleurparen. De site helpt ontwerpers en ontwikkelaars leesbare tekst- en achtergrondkleuren te kiezen voor interfaces en kleurpaletten die de toegankelijkheid respecteren.",
    "url": "https://randoma11y.com/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "",
@@ -5160,7 +5045,7 @@
   {
    "id": "rgaa",
    "nom": "RGAA",
-   "description": "Algemeen referentiekader voor de verbetering van de toegankelijkheid.",
+   "description": "Algemeen referentiekader voor het verbeteren van toegankelijkheid (RGAA), uitgegeven door DINUM, de Franse interdepartementale digitale directie. Het wil onlinediensten begrijpelijk en bruikbaar maken voor mensen met een beperking. De presentatiepagina gaat vergezeld van bronnen en hulpmiddelen om de conformiteit van websites en digitale diensten te beoordelen en te verbeteren.",
    "url": "https://www.numerique.gouv.fr/offre-accompagnement/reference-accessibilite-rgaa/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "",
@@ -5212,7 +5097,7 @@
   {
    "id": "the-a11y-project",
    "nom": "The A11Y Project",
-   "description": "Door de gemeenschap beheerde verzameling bronnen over toegankelijkheid: checklists, artikelen en hulpmiddelen, onderhouden in het Engels.",
+   "description": "Bronnenpagina van The A11Y Project met software, boeken, blogs en online tools over digitale toegankelijkheid. De items zijn ingedeeld naar media, tools, opleiding, onderwerpen en groepen en omvatten browserextensies, schermlezers, cursussen en podcasts. De pagina richt zich op ontwerpers, ontwikkelaars, testers en leerlingen. De inhoud is in het Engels.",
    "url": "https://www.a11yproject.com/resources/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5227,7 +5112,7 @@
   {
    "id": "the-oaa-accessibility-game",
    "nom": "The OAA accessibility game",
-   "description": "Begeleid spel dat een team stap voor stap door het toegankelijk maken van een digitale dienst loodst.",
+   "description": "Online spel van DesignGouv, het designteam van de Franse overheid, dat een team in negen stappen begeleidt bij het toegankelijk maken van de digitale dienst, van bewustwording en opleiding tot audits, correcties en onderhoud op lange termijn. Elke stap vermeldt een geschatte duur. Bedoeld voor teams in de publieke sector: managers, ontwerpers en ontwikkelaars. In eigen tempo in de browser.",
    "url": "https://design.numerique.gouv.fr/outils/jeu-de-oaa/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "",
@@ -5281,7 +5166,7 @@
   {
    "id": "wave-webaim",
    "nom": "WAVE (WebAIM)",
-   "description": "Hulpmiddel om de toegankelijkheid van een website te beoordelen.",
+   "description": "WAVE is een suite van evaluatietools voor webtoegankelijkheid, uitgegeven door WebAIM aan de Utah State University. Ze helpt auteurs WCAG-fouten te vinden en ondersteunt de menselijke beoordeling, met een online checker, browserextensies, een testengine en AIM-rapporten. Voor gebruik op grotere schaal bestaat een API met abonnement.",
    "url": "https://wave.webaim.org/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5299,7 +5184,7 @@
   {
    "id": "webaccessibility",
    "nom": "WebAccessibility",
-   "description": "Test en API om de toegankelijkheid van een externe of interne website te beoordelen.",
+   "description": "Toolspagina van WebAccessibility.com, beheerd door Level Access, om de toegankelijkheid van externe of interne websites te testen. Ze biedt de Continuum-bibliotheken voor continu testen (Java, JavaScript, Python, Ruby, C#), de browserextensie Continuum Explorer, de werkbalk Access Assistant, die gratis uit te proberen is, en een Accessible Color Picker.",
    "url": "https://www.webaccessibility.com/tools/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5315,7 +5200,7 @@
   {
    "id": "wp-accessibility",
    "nom": "WP Accessibility",
-   "description": "WP Accessibility: WordPress-plug-in die veelvoorkomende toegankelijkheidsproblemen in thema's oplost, zoals skiplinks, ontbrekende alt-teksten en taalattributen.",
+   "description": "WP Accessibility, een WordPress-plug-in van Joe Dolson die op meer dan 60.000 sites actief is. Hij verhelpt veelvoorkomende toegankelijkheidsproblemen in thema's en de WordPress-kern: skiplinks, formulierlabels, focusomlijningen, verplichte alternatieve teksten, contrasttest van kleuren en lange beschrijvingen van afbeeldingen. Bedoeld voor beheerders van WordPress-sites.",
    "url": "https://fr.wordpress.org/plugins/wp-accessibility/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5332,7 +5217,7 @@
   {
    "id": "wah",
    "nom": "WP Accessibility Helper",
-   "description": "WP Accessibility Helper: WordPress-plug-in die een toegankelijkheidsbalk toevoegt (lettergrootte, contrast, leesbare lettertypen) en veelvoorkomende toegankelijkheidsproblemen oplost.",
+   "description": "WP Accessibility Helper, een gratis WordPress-plug-in van Alex Volkov. Hij voegt een toegankelijkheidsbalk toe met tekstgrootte, contrastmodi en een Lights Off-modus, skiplinks en beheer van alternatieve teksten bij afbeeldingen, en herstelt veelvoorkomende toegankelijkheidsproblemen. Er bestaan een gratis versie en een betaalde PRO-versie.",
    "url": "https://fr.wordpress.org/plugins/wp-accessibility-helper/",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5349,7 +5234,7 @@
   {
    "id": "amnesty-international-report-this-is-what-we-die-for",
    "nom": "Amnesty International report: This is what we die for",
-   "description": "Onderzoek naar mensenrechtenschendingen in de Democratische Republiek Congo, verbonden aan de kobaltketen die de consumentenelektronica bevoorraadt.",
+   "description": "Rapport van Amnesty International van januari 2016, \"This is what we die for\". Het documenteert mensenrechtenschendingen in de ambachtelijke kobaltwinning in de Democratische Republiek Congo, waaronder kinderarbeid vanaf zeven jaar. Het onderzoekt het ontbreken van due diligence in de toeleveringsketen die de oplaadbare batterijen van consumentenelektronica voedt.",
    "url": "https://www.amnesty.org/en/wp-content/uploads/2021/05/AFR6231832016ENGLISH.pdf",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5394,7 +5279,7 @@
   {
    "id": "epeat-label",
    "nom": "EPEAT label",
-   "description": "Wereldwijd ecolabel voor IT-producten, dat klimaatimpact, duurzaam grondstoffengebruik, zorgwekkende chemische stoffen en de omstandigheden in de toeleveringsketen dekt.",
+   "description": "EPEAT is een wereldwijd ecolabel voor elektronica, opgericht in 2006 en beheerd door de non-profitorganisatie Global Electronics Council. Onafhankelijke externe deskundigen controleren producten voordat ze in het register komen. De criteria betreffen klimaat, duurzaam gebruik van grondstoffen, zorgwekkende stoffen en verantwoorde toeleveringsketens. Inkopers, investeerders, beleidsmakers en fabrikanten gebruiken het in meer dan 50 landen.",
    "url": "https://www.epeat.net/",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5409,7 +5294,7 @@
   {
    "id": "global-e-waste-monitor-united-nations",
    "nom": "Global E-waste Monitor (United Nations)",
-   "description": "Referentierapporten over de wereldwijde hoeveelheden elektrisch en elektronisch afval, over de stromen ervan en over hun eindbestemming.",
+   "description": "Website van de Global E-waste Monitor, uitgegeven door het SCYCLE-programma van UNITAR in Bonn. Ze bevat mondiale, regionale en nationale rapporten, Monitors genoemd, plus speciale rapporten en nieuws over hoeveelheden elektronisch afval, recycling en grensoverschrijdende stromen. Voor beleidsmakers, onderzoekers en professionals in de sector van elektronisch afval.",
    "url": "https://ewastemonitor.info/",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5424,7 +5309,7 @@
   {
    "id": "ifixit-repair-manuals",
    "nom": "iFixit — repair manuals",
-   "description": "Wereldwijde gemeenschap die elkaar helpt de voorwerpen rondom hen te herstellen, met gratis demontagegidsen, onderdelen en een vragenforum.",
+   "description": "iFixit is een online platform met reparatiehandleidingen, gevoed door een internationale gemeenschap. Het biedt ongeveer 63.800 stapsgewijze reparatiehandleidingen die gratis toegankelijk zijn, en een antwoordenforum waar gebruikers ook zelf handleidingen schrijven. Een webwinkel verkoopt precisiegereedschap en reserveonderdelen. Bedoeld voor particulieren die hun eigen apparaten willen repareren.",
    "url": "https://fr.ifixit.com/",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5454,7 +5339,7 @@
   {
    "id": "right-to-repair-europe",
    "nom": "Right to Repair Europe",
-   "description": "Europese coalitie die campagne voert voor het recht op herstelling, met standpuntnota's en opvolging van het beleid per land.",
+   "description": "Right to Repair Europe is een coalitie van Europese organisaties die pleit voor systeemverandering rond reparatie. De website publiceert nieuws en bronnen, dient beleidsreacties in over EU-regels, bijvoorbeeld ecodesign voor vaatwassers en wasmachines, en voert campagnes, waaronder een petitie over de Europese wet op de circulaire economie. Gericht op burgers, reparatiebedrijven en beleidsmakers.",
    "url": "https://repair.eu/",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5489,7 +5374,7 @@
   {
    "id": "tco-certified",
    "nom": "TCO Certified",
-   "description": "Wereldwijde duurzaamheidscertificering voor IT-producten, met aandacht voor klimaat, gevaarlijke stoffen, circulariteit en verantwoordelijkheid in de toeleveringsketen.",
+   "description": "TCO Certified is een wereldwijde duurzaamheidscertificering voor ICT-producten. Ze behandelt vier gebieden: klimaat, gevaarlijke stoffen, circulariteit en verantwoordelijkheid in de toeleveringsketen. Kopers van ICT-producten, zoals beeldschermen en computers, kunnen apparaten vergelijken op deze milieu- en sociale criteria en zo hun keuze onderbouwen.",
    "url": "https://tcocertified.com/",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5504,7 +5389,7 @@
   {
    "id": "tv-size-to-distance-calculator",
    "nom": "TV Size to Distance Calculator",
-   "description": "Berekent de juiste verhouding tussen schermgrootte, resolutie en kijkafstand, zodat een groter of scherper scherm niet nodeloos wordt gekocht.",
+   "description": "Rekenhulp van RTINGS.com, een site met tv-tests, getiteld \"TV Size To Distance Calculator (And The Science Behind It)\". Ze verbindt schermgrootte, resolutie en kijkafstand om de formaat te bepalen dat bij een ruimte past. Nuttig om te voorkomen dat een groter scherm of een hogere resolutie wordt gekocht dan nodig is.",
    "url": "https://www.rtings.com/tv/reviews/by-size/size-to-distance-relationship",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5519,7 +5404,7 @@
   {
    "id": "aequitas",
    "nom": "Aequitas",
-   "description": "Open source toolkit voor bias-audits en eerlijke machine learning, voor data scientists, ML-onderzoekers en beleidsmakers.",
+   "description": "Aequitas is een open-sourcetoolkit (MIT-licentie) voor het auditen van vooroordelen en eerlijke ML, gepubliceerd door dssg. Dit Python-pakket biedt op de verwarringsmatrix gebaseerde eerlijkheidsmetrieken, grafieken, methoden voor eerlijke ML en datasets. Het wordt gebruikt via de klassen Audit en DefaultExperiment. Doelgroep: datawetenschappers, onderzoekers en beleidsmakers.",
    "url": "https://github.com/dssg/aequitas",
    "theme": "AI",
    "domaine": "Back-end",
@@ -5533,7 +5418,7 @@
   {
    "id": "avolin",
    "nom": "Avolin",
-   "description": "Energiebeheer van IT-parken.",
+   "description": "Verdiem, software voor energiebeheer van pc-parken van IgniteTech. Het past geautomatiseerde energiebeleidsregels toe, wekt computers op afstand (Wake-On-WAN) voor beveiligingsupdates en schakelt ze daarna uit, en biedt een dashboard met verbruiksanalyse. Het werkt samen met SCCM en andere beheerplatforms. Bedoeld voor IT-afdelingen.",
    "url": "https://ignitetech.ai:443/software-library/verdiem/",
    "theme": "Web-ecodesign",
    "domaine": "Back-end",
@@ -5549,7 +5434,7 @@
   {
    "id": "carbon-emissions-tracker",
    "nom": "Carbon emissions tracker",
-   "description": "Berekent de koolstofuitstoot op basis van batterijverbruik, autoverplaatsingen en andere factoren. De informatie wordt aan de gebruiker getoond en bevordert zo het milieubewustzijn.",
+   "description": "Opensource-applicatie onder de MIT-licentie, getiteld Carbon Emissions Tracker, die CO2-uitstoot berekent op basis van batterijgebruik, autoritten en andere factoren en het resultaat aan de gebruiker toont om het milieubewustzijn te vergroten. De GitHub-repository bevat een applicatieproject dat met Gradle is opgebouwd.",
    "url": "https://github.com/yang573/carbon-footprint",
    "theme": "Web-ecodesign",
    "domaine": "Back-end",
@@ -5584,7 +5469,7 @@
   {
    "id": "checklist-115-good-practices",
    "nom": "Checklist 115 good practices",
-   "description": "Checklist met 115 goede praktijken voor webecodesign, om aan te geven of ze zijn toegepast en om uw maturiteitsscore te bepalen.",
+   "description": "Pagina van het Collectif Conception responsable de service numérique met de 115 goede praktijken voor webecodesign in één genummerde tabel, met rubriek en beschrijving. De praktijken vallen onder specificatie (4), ontwerp (25), realisatie (39), productie (28), gebruik (15) en ondersteuning, onderhoud en einde levensduur (4). Een nieuwere editie staat op rweb.greenit.fr.",
    "url": "https://collectif.greenit.fr/ecoconception-web/115-bonnes-pratiques-eco-conception_web.html",
    "theme": "Web-ecodesign",
    "domaine": "",
@@ -5619,7 +5504,7 @@
   {
    "id": "dareboost",
    "nom": "Dareboost",
-   "description": "Test, analyseer en optimaliseer uw website.",
+   "description": "Dareboost is een tool voor snelheidstests en kwaliteitsanalyse van websites, uitgegeven door Dareboost, onderdeel van Contentsquare. De tool signaleert problemen met laadtijd en kwaliteit, stelt verbeteringen voor, biedt doorlopende monitoring en vergelijkt pagina's naast elkaar. De pagina meldt dat de dienst is stopgezet en vervangen door Speed Analysis van Contentsquare.",
    "url": "https://www.dareboost.com/en",
    "theme": "Web-ecodesign",
    "domaine": "Front-end",
@@ -5635,7 +5520,7 @@
   {
    "id": "dark-patterns-study-cnil-linc",
    "nom": "Dark Patterns study (CNIL LINC)",
-   "description": "Leesrooster gepubliceerd door het laboratorium voor digitale innovatie van de CNIL om misleidend ontwerp te karakteriseren. De studie analyseerde programmatisch 53.000 pagina's op ongeveer 11.000 sites.",
+   "description": "Dark patterns is een studie van het LINC, het laboratorium voor digitale innovatie van de CNIL, met een leesraster voor misleidend ontwerp. Geautomatiseerde analyse van 53.000 pagina's van ongeveer 11.000 e-commercesites telde 1.841 gevallen, verdeeld over 15 typen en 7 categorieën: misleiding, urgentie, afleiding, sociale druk, schaarste, obstructie en gedwongen handeling.",
    "url": "https://www.calameo.com/read/007567583e85a4130362c",
    "theme": "Web-ecodesign",
    "domaine": "Front-end",
@@ -5687,7 +5572,7 @@
   {
    "id": "ecodesign-web-compliance-checklist",
    "nom": "Ecodesign web compliance checklist",
-   "description": "Conformiteitschecklist om op een consistente en objectieve manier te beoordelen in hoeverre de goede praktijken voor ecodesign op een website zijn toegepast.",
+   "description": "Conformiteitsreferentiekader voor webecodesign (RCEW) 3.0, een spreadsheet van GreenIT.fr onder leiding van Frédéric Bordage, gebaseerd op het boek Écoconception web : les 115 bonnes pratiques (Eyrolles, 3e druk, 2019). Elke rij vermeldt front- of backlaag, levenscyclusfase, categorie, testregel en drempelwaarde om een volwassenheidsniveau te berekenen. Licentie CC BY-NC-ND 4.0.",
    "url": "https://collectif.greenit.fr/ecoconception-web/2019-05-Ref-eco_web-conformite.v3.xls",
    "theme": "Web-ecodesign",
    "domaine": "Referentie",
@@ -5704,7 +5589,7 @@
   {
    "id": "ecoindex-simulator",
    "nom": "EcoIndex simulator",
-   "description": "Kleine simulator om te bepalen op welke assen u moet inzetten voor het ecodesign van uw websites.",
+   "description": "Opensourcesimulator, gebouwd en onderhouden door Rachel Pellin om prioritaire optimalisaties en realistische ecodesigndoelen voor websites te bepalen. De gebruiker voert de DOM-grootte, het paginagewicht in kilobytes en het aantal verzoeken in; de simulator geeft de bijbehorende EcoIndex-score terug. De broncode staat op GitHub.",
    "url": "https://rachelwe.github.io/Simulateur-ecoindex/",
    "theme": "Web-ecodesign",
    "domaine": "Front-end",
@@ -5789,7 +5674,7 @@
   {
    "id": "gr491",
    "nom": "GR491",
-   "description": "Referentiegids van ISIT voor verantwoord ontwerp van digitale diensten, georganiseerd in aanbevelingsfamilies en verifieerbare criteria.",
+   "description": "GR491 is de referentiegids voor verantwoord ontwerp van digitale diensten, uitgegeven door ISIT. Hij bevat 61 aanbevelingen en 516 criteria, verdeeld over 8 families die de ontwerpcyclus volgen, van strategie tot hosting. De gids richt zich op product-, ontwerp-, ontwikkel-, inkoop- en digitale directieteams en valt onder de Etalab Open Licence 2.0.",
    "url": "https://gr491.isit-europe.org",
    "theme": "Web-ecodesign",
    "domaine": "",
@@ -5839,7 +5724,7 @@
   {
    "id": "ionos",
    "nom": "IONOS",
-   "description": "Websiteanalyse die een eerste beoordeling geeft van de naleving van beveiligingsvereisten, de laadsnelheid van pagina's en UX-aanbevelingen voor weergave en zichtbaarheid.",
+   "description": "Gratis website-analysetool van IONOS. Het test de prestaties van een site en geeft advies op vier gebieden: weergave (mobiele optimalisatie, favicon, titel), zichtbaarheid (SEO, sitemap, sociale media), beveiliging (cookies, SSL-versleuteling, serverversie) en laadtijd (CDN, sitegrootte, gzip-compressie). De tool is volledig gratis en vereist geen installatie.",
    "url": "https://www.ionos.fr/tools/analyse-site-web",
    "theme": "Web-ecodesign",
    "domaine": "Front-end",
@@ -5857,7 +5742,7 @@
   {
    "id": "linux-extended-bpf",
    "nom": "Linux extended BPF",
-   "description": "Programma's om de kernel te traceren en te bewerken.",
+   "description": "Pagina van Brendan Gregg over Linux-tracingtools op basis van eBPF (extended BPF) in de kernel. Ze behandelt eBPF-concepten, de front-ends BCC, bpftrace en perf, installatienotities, one-liners, voorbeelduitvoer en programmeerrichtlijnen. De pagina richt zich op ingenieurs die de prestaties van Linux-systemen analyseren.",
    "url": "https://www.brendangregg.com/ebpf.html",
    "theme": "Web-ecodesign",
    "domaine": "Back-end",
@@ -5873,7 +5758,7 @@
   {
    "id": "opquast",
    "nom": "Opquast",
-   "description": "Goede praktijken voor webkwaliteit.",
+   "description": "Het Opquast-referentiekader Digitale kwaliteit, uitgegeven door Opquast, een Frans bedrijf voor opleiding en certificering in webkwaliteit. Het bundelt 245 regels voor digitale diensten, verdeeld over 14 thema's, waaronder inhoud, persoonsgegevens, e-commerce, formulieren, links, navigatie, beveiliging en serverprestaties. Het dient als checklist voor webteams.",
    "url": "https://checklists.opquast.com/fr/qualite-numerique/",
    "theme": "Web-ecodesign",
    "domaine": "Front-end",
@@ -5922,7 +5807,7 @@
   {
    "id": "responsible-design-of-a-digital-service-academie-nr",
    "nom": "Responsible design of a digital service (Académie NR)",
-   "description": "Tien videomodules over de eerste sleutels van verantwoord ontwerp: methode, hulpmiddelen, referentiekaders en beroepspraktijk. Gericht op teams die digitale diensten ontwerpen.",
+   "description": "Gratis MOOC van Académie NR, uitgegeven door ISIT, met tien videomodules die elk een pdf en een podcast bevatten. De cursus presenteert de eerste sleutels voor verantwoord ontwerp van een digitale dienst: aanpak, tools, referentiekaders en professionele praktijk. Ze richt zich op studenten en teams die digitale diensten ontwerpen.",
    "url": "https://www.academie-nr.org/mooc-conception/fr/index.html",
    "theme": "Web-ecodesign",
    "domaine": "",
@@ -6051,7 +5936,7 @@
   {
    "id": "uptrends",
    "nom": "Uptrends",
-   "description": "Test de snelheid van een website.",
+   "description": "Gratis websitesnelheidstest van Uptrends, onderdeel van ITRS. De test laadt de pagina in Chrome of Edge, op desktop of mobiel, en meet Core Web Vitals, W3C-navigatietijden, een PageSpeed Insights-score, een waterfall van de pagina-elementen en een filmstrip van schermafbeeldingen. De test is gratis vanaf 10 locaties.",
    "url": "https://www.uptrends.fr/outils-gratuits/speed-test-site-web",
    "theme": "Web-ecodesign",
    "domaine": "Front-end",
@@ -6106,7 +5991,7 @@
   {
    "id": "yslow",
    "nom": "YSlow",
-   "description": "Opensourceproject dat webpagina's analyseert en verbeteringen voorstelt op basis van een reeks regels voor goed presterende pagina's.",
+   "description": "YSlow is een opensourceproject, onderhouden door marcelduran op GitHub, dat webpagina's beoordeelt en prestatieverbeteringen voorstelt volgens de regels van Yahoo! voor snelle sites. Het is beschikbaar als extensie voor Firefox, Chrome, Opera en Safari, als mobiele bookmarklet, als opdrachtregeltool, PhantomJS en Node.js-server. Het test 23 van de 34 regels.",
    "url": "https://yslow.org",
    "theme": "Web-ecodesign",
    "domaine": "",
@@ -6121,7 +6006,7 @@
   {
    "id": "dinum-sustainable-it-toolbox",
    "nom": "DINUM sustainable IT toolbox",
-   "description": "Bewust korte, geselecteerde lijst van het Franse directoraat voor digitale zaken, met een indeling en de aanbevolen hulpmiddelen.",
+   "description": "Korte selectie van gratis open-sourcetools om de milieu-impact van digitale technologie te meten, uitgegeven door DINUM en het Franse ministerie van Ecologische Transitie (MiNumEco), bijgewerkt op 18 juli 2023. De tools zijn ingedeeld in Web, Cloud, AI, Software, Organisatie en Server. De lijst staat niet borg voor de betrouwbaarheid van de methoden. Voor overheden, lokale besturen en it-professionals.",
    "url": "https://ecoresponsable.numerique.gouv.fr/publications/boite-outils/",
    "theme": "Webdesign",
    "domaine": "",
@@ -6137,23 +6022,9 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "ecodit",
-   "nom": "Ecodit",
-   "description": "Beoordelingstool van Keleo, gebaseerd op GR491 en het Franse RGESN-kader voor ecologisch ontwerp, om de milieu-impact van een digitale dienst te schatten.",
-   "url": "https://ecodit.keleo.fr/",
-   "theme": "Webdesign",
-   "domaine": "Front-end",
-   "type": "Hulpmiddel",
-   "profil": "Contentmaker / Gemiddeld",
-   "cout": "Gratis",
-   "tags": [],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "eleventy-dsfr",
    "nom": "eleventy-dsfr",
-   "description": "Sjabloon om met Eleventy een site te bouwen op basis van het designsysteem van de Franse staat. Door statische generatie blijft het serververbruik minimaal.",
+   "description": "Sitesjabloon dat het ontwerpsysteem van de Franse staat (DSFR) met Eleventy gebruikt, uitgegeven door codegouvfr onder de MIT-licentie. Eleventy genereert statische pagina's, wat het gebruik van serverbronnen beperkt en het laden versnelt. De demosite bevat artikelen, een documentatieblog, een RSS-feed, een sitemap, FR/EN-versies en lichte of donkere thema's.",
    "url": "https://codegouvfr.github.io/eleventy-dsfr/",
    "theme": "Webdesign",
    "domaine": "Back-end",
@@ -6168,7 +6039,7 @@
   {
    "id": "inclusive-design-toolkit",
    "nom": "Inclusive design toolkit",
-   "description": "Toolkits om redenen voor inclusie en uitsluiting in kaart te brengen.",
+   "description": "Pagina \"Tools and guidance\" van Microsoft Design over inclusief ontwerpen. Ze geeft toegang tot een Inclusive 101-gids, activiteitenkaarten en een inleiding over AI-vooringenomenheid, met thema's als fysieke toegankelijkheid, geestelijke gezondheid en neurodiversiteit. Deze toolkits helpen redenen voor inclusie en uitsluiting te herkennen. Voor ontwerp- en productteams.",
    "url": "https://inclusive.microsoft.design/tools-and-guidance",
    "theme": "Webdesign",
    "domaine": "Back-end",
@@ -6185,7 +6056,7 @@
   {
    "id": "lisio",
    "nom": "Lisio",
-   "description": "Dynamische sitelezer, toegankelijkheid, koolstofimpact.",
+   "description": "Frans B2B-softwarebedrijf dat websites inclusiever, toegankelijker en milieuvriendelijker maakt. Het aanbod omvat Lisio Humanity (een gepersonaliseerde inclusieplug-in), Lisio Welcome (vertaling in meer dan 30 talen) en Lisio Conformity (toegankelijkheidsaudits en opleiding). Commerciële oplossing, op offerte of demonstratie, voor organisaties en hun websitebezoekers.",
    "url": "https://lisio.fr/",
    "theme": "Webdesign",
    "domaine": "Back-end",
@@ -6201,7 +6072,7 @@
   {
    "id": "tinypng",
    "nom": "TinyPNG",
-   "description": "Comprimeert afbeeldingen zodat ze minder wegen voordat ze op een website worden gepubliceerd.",
+   "description": "Online beeldcompressor en -converter van Tinify. Hij verwerkt AVIF, JPEG XL, WebP, PNG en JPEG, plus SVG, APNG en GIF, om afbeeldingen lichter te maken vóór publicatie. De webversie is gratis, beperkt tot 20 afbeeldingen van elk 5 MB per keer. Er zijn een Developer API en een Image CDN beschikbaar.",
    "url": "https://tinypng.com/",
    "theme": "Webdesign",
    "domaine": "Front-end",
@@ -6219,7 +6090,7 @@
   {
    "id": "unused-css",
    "nom": "Unused CSS",
-   "description": "Spoort stijlregels op die nooit worden toegepast, zodat ze uit de download van bezoekers kunnen worden gehaald.",
+   "description": "Webdienst van Unused CSS, gevestigd in Londen, die overbodige CSS verwijdert. Hij onderzoekt de HTML en JavaScript van een site om regels te vinden die nooit worden toegepast en laat gebruikers daarna opgeschoonde CSS-bestanden downloaden, met visuele vergelijkingen en controle op wijzigingen. De prijs van de hoofdservice staat op een aparte pagina.",
    "url": "https://unused-css.com",
    "theme": "Webdesign",
    "domaine": "Front-end",

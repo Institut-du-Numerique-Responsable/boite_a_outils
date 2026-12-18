@@ -144,6 +144,42 @@ RewriteRule ^nl/tools/designing-for-guidance\.html$ https://sustainableit-tools.
 RewriteRule ^de/tools/team-for-the-planet-videos\.html$ https://sustainableit-tools.isit-europe.org/de/tools/small-gestures-will-not-be-enough.html [L,R=301]
 RewriteRule ^de/tools/designing-for-guidance\.html$ https://sustainableit-tools.isit-europe.org/de/tools/inclusive-design-toolkit.html [L,R=301]
 
+# ------------------------------------------------ fiches d'outils : liens morts
+# Fiches retirées le 2026-12-18 : la ressource n'existe plus (404, domaine
+# parqué ou redirigé vers un autre site). L'ancienne fiche renvoie vers son thème.
+RewriteRule ^outils/ecodit\.html$ https://sustainableit-tools.isit-europe.org/themes/conception-web.html [L,R=301]
+RewriteRule ^outils/code-du-travail-numerique\.html$ https://sustainableit-tools.isit-europe.org/themes/references-et-guides.html [L,R=301]
+RewriteRule ^outils/etalab\.html$ https://sustainableit-tools.isit-europe.org/themes/references-et-guides.html [L,R=301]
+RewriteRule ^outils/lowtus\.html$ https://sustainableit-tools.isit-europe.org/themes/sensibilisation-et-formation.html [L,R=301]
+RewriteRule ^outils/arneo\.html$ https://sustainableit-tools.isit-europe.org/themes/evaluation-et-mesure.html [L,R=301]
+RewriteRule ^outils/carbonviz-equiwatt\.html$ https://sustainableit-tools.isit-europe.org/themes/evaluation-et-mesure.html [L,R=301]
+RewriteRule ^outils/design-system-de-l-etat\.html$ https://sustainableit-tools.isit-europe.org/themes/evaluation-et-mesure.html [L,R=301]
+RewriteRule ^outils/ecoindex-cypress\.html$ https://sustainableit-tools.isit-europe.org/themes/evaluation-et-mesure.html [L,R=301]
+RewriteRule ^en/tools/lowtus\.html$ https://sustainableit-tools.isit-europe.org/en/topics/awareness-training.html [L,R=301]
+RewriteRule ^en/tools/arneo\.html$ https://sustainableit-tools.isit-europe.org/en/topics/measurement-assessment.html [L,R=301]
+RewriteRule ^en/tools/carbonviz-equiwatt\.html$ https://sustainableit-tools.isit-europe.org/en/topics/measurement-assessment.html [L,R=301]
+RewriteRule ^en/tools/ecoindex-cypress\.html$ https://sustainableit-tools.isit-europe.org/en/topics/measurement-assessment.html [L,R=301]
+RewriteRule ^en/tools/state-design-system\.html$ https://sustainableit-tools.isit-europe.org/en/topics/measurement-assessment.html [L,R=301]
+RewriteRule ^en/tools/digital-labor-code\.html$ https://sustainableit-tools.isit-europe.org/en/topics/references-guides.html [L,R=301]
+RewriteRule ^en/tools/etalab\.html$ https://sustainableit-tools.isit-europe.org/en/topics/references-guides.html [L,R=301]
+RewriteRule ^en/tools/ecodit\.html$ https://sustainableit-tools.isit-europe.org/en/topics/web-design.html [L,R=301]
+RewriteRule ^nl/tools/lowtus\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/bewustmaking-opleiding.html [L,R=301]
+RewriteRule ^nl/tools/arneo\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/meting-beoordeling.html [L,R=301]
+RewriteRule ^nl/tools/carbonviz-equiwatt\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/meting-beoordeling.html [L,R=301]
+RewriteRule ^nl/tools/ecoindex-cypress\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/meting-beoordeling.html [L,R=301]
+RewriteRule ^nl/tools/state-design-system\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/meting-beoordeling.html [L,R=301]
+RewriteRule ^nl/tools/digital-labor-code\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/referenties-gidsen.html [L,R=301]
+RewriteRule ^nl/tools/etalab\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/referenties-gidsen.html [L,R=301]
+RewriteRule ^nl/tools/ecodit\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/webdesign.html [L,R=301]
+RewriteRule ^de/tools/lowtus\.html$ https://sustainableit-tools.isit-europe.org/de/topics/sensibilisierung-schulung.html [L,R=301]
+RewriteRule ^de/tools/arneo\.html$ https://sustainableit-tools.isit-europe.org/de/topics/messung-bewertung.html [L,R=301]
+RewriteRule ^de/tools/carbonviz-equiwatt\.html$ https://sustainableit-tools.isit-europe.org/de/topics/messung-bewertung.html [L,R=301]
+RewriteRule ^de/tools/ecoindex-cypress\.html$ https://sustainableit-tools.isit-europe.org/de/topics/messung-bewertung.html [L,R=301]
+RewriteRule ^de/tools/state-design-system\.html$ https://sustainableit-tools.isit-europe.org/de/topics/messung-bewertung.html [L,R=301]
+RewriteRule ^de/tools/digital-labor-code\.html$ https://sustainableit-tools.isit-europe.org/de/topics/referenzen-leitfaden.html [L,R=301]
+RewriteRule ^de/tools/etalab\.html$ https://sustainableit-tools.isit-europe.org/de/topics/referenzen-leitfaden.html [L,R=301]
+RewriteRule ^de/tools/ecodit\.html$ https://sustainableit-tools.isit-europe.org/de/topics/webdesign.html [L,R=301]
+
 # ---------------------------------------------------- compression statique
 # Les .br et .gz sont produits une fois par tools/precompresser.py, au niveau
 # maximal. Les servir tels quels évite de recompresser à chaque requête : plus
