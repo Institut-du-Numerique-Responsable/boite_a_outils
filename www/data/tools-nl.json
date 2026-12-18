@@ -135,6 +135,26 @@
    "ajoute_le": "2026"
   },
   {
+   "id": "cleer-dashboard-cleerdash",
+   "nom": "CLEER Dashboard (Cleerdash)",
+   "description": "Publiek dashboard van de Sustainable AI Group (SAIG) dat het energieverbruik en de CO₂-uitstoot van AI-modelinferentie schat — ook van gesloten modellen (GPT, Claude, Gemini) waarvan de aanbieders deze cijfers niet publiceren. Gebaseerd op de CLEER-methodologie (Closed-model Latent Energy Estimation Range) vergelijkt het modellen op representatieve gebruikssituaties (chat, agents), rekening houdend met de energie van accelerators, servers, koeling en de productie van hardware, plus de koolstofintensiteit van de elektriciteitsmix, aanpasbaar per regio. Data en code zijn gedeeltelijk open (CC BY 4.0, Apache-2.0); commercieel gebruik vereist toestemming van SAIG.",
+   "url": "https://cleerdash.sustainableaigroup.com/",
+   "theme": "AI",
+   "domaine": "Back-end",
+   "type": "Hulpmiddel",
+   "profil": "IT-professional / Expert",
+   "cout": "Gratis",
+   "tags": [
+    "AI",
+    "Meting",
+    "CO2-voetafdruk",
+    "Energie"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-17",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "ecologits",
    "nom": "EcoLogits",
    "description": "Open source-bibliotheek om de milieu-impact van generatieve AI-modellen te schatten.",
@@ -783,6 +803,26 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "numericotest",
+   "nom": "Le Numéricotest (OICN)",
+   "description": "Speelse vragenlijst van het Franse Observatorium voor informatieoverload (OICN), online of als pdf. Negen werksituaties met elk vier antwoordmogelijkheden leiden tot een van vier profielen over uw omgang met digitale tools op het werk. De test stelt geen diagnose: hij helpt collega's en leidinggevenden het gesprek over informatieoverload te openen. Alleen in het Frans.",
+   "url": "https://www.infobesite.org/outils/numericotest",
+   "theme": "Bewustmaking & opleiding",
+   "domaine": "",
+   "type": "Hulpmiddel",
+   "profil": "Algemeen publiek / Beginner",
+   "cout": "Gratis",
+   "tags": [
+    "Informatieoverload",
+    "Bewustmaking",
+    "Gebruik",
+    "Welzijn op het werk"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
   },
   {
    "id": "learn-accessibility",
@@ -3885,6 +3925,26 @@
    "verifie_le": "2026-08-15"
   },
   {
+   "id": "oicn-mesure-infobesite",
+   "nom": "Informatieoverload meten in organisaties (OICN / Mailoop)",
+   "description": "Meetdienst van het Franse Observatorium voor informatieoverload (OICN), dat het bedrijf Mailoop beheert. De dienst berekent de referentie-indicatoren voor uw organisatie (e-mailvolume, vergadertijd, opnieuw inloggen 's avonds en in het weekend, reactiesnelheid, multitasking) en vergelijkt ze met een nationale referentie van meer dan 31.000 personen. Alleen metadata van berichten, hosting in Frankrijk. Betaalde dienst, op afspraak. Alleen in het Frans.",
+   "url": "https://www.infobesite.org/mesurer",
+   "theme": "Organisatorische routekaart",
+   "domaine": "Strategie",
+   "type": "Hulpmiddel",
+   "profil": "Contentmaker / Gemiddeld",
+   "cout": "Betaald",
+   "tags": [
+    "Informatieoverload",
+    "Meting",
+    "E-mail",
+    "Welzijn op het werk"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "introduction-to-the-sustainable-it-roadmap-anct",
    "nom": "Introduction to the sustainable IT roadmap (ANCT)",
    "description": "Ingang tot de toolbox duurzame IT van het ANCT: stelt de beschikbare versies van de methode voor en helpt de versie kiezen die past bij de omvang en de maturiteit van het bestuur.",
@@ -4165,6 +4225,25 @@
    "ajoute_le": "2024"
   },
   {
+   "id": "suppression-de-comptes-unlock-my-data",
+   "nom": "Accounts verwijderen Unlock My Data",
+   "description": "Maakt AVG-conforme vergeetverzoeken (artikel 17) klaar voor de diensten die u wilt verlaten: voorgemekte e-mails om vanuit uw eigen mailbox te verzenden. De site verzamelt niets, u blijft meester over de verzending. Toegang tot procedures voor het verwijderen van accounts.",
+   "url": "https://unlock-my-data.com/supprimer-mes-donnees/",
+   "theme": "Privacy, transparantie & ethiek",
+   "domaine": "",
+   "type": "Hulpmiddel",
+   "profil": "Algemeen publiek / Beginner",
+   "cout": "Gratis",
+   "tags": [
+    "Persoonlijke gegevens",
+    "AVG",
+    "Recht op vergeetachtigheid"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-17",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "captology-matrix",
    "nom": "Captology matrix",
    "description": "Analyse van de aandachtsvangst en de overtuigingstechnieken van een dienst.",
@@ -4181,6 +4260,25 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "catalogue-unlock-my-data",
+   "nom": "Catalogue Unlock My Data",
+   "description": "Gids van online diensten geanalyseerd door Unlock My Data: voor elke app een privacyscore, de gevraagde rechten, de trackers, het land van verwerking en tips om uw rechten uit te oefenen. Zoek en raadpleeg de fiches van digitale diensten.",
+   "url": "https://unlock-my-data.com/liste-applications/",
+   "theme": "Privacy, transparantie & ethiek",
+   "domaine": "",
+   "type": "Hulpmiddel",
+   "profil": "Algemeen publiek / Beginner",
+   "cout": "Gratis",
+   "tags": [
+    "Persoonlijke gegevens",
+    "Privacy",
+    "Catalogus"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-17",
+   "ajoute_le": "2026"
   },
   {
    "id": "data-design",
@@ -4216,6 +4314,26 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "alerte-fuite-de-donnees-unlock-my-data",
+   "nom": "Datalek-melding Unlock My Data",
+   "description": "Stapsgewijze interactieve gids om te reageren na een melding van een datalek: controleren of de melding echt is, phishing onderscheiden van een echt incident, de getroffen wachtwoorden wijzigen, twee-factor-authenticatie inschakelen en kritieke accounts beveiligen.",
+   "url": "https://unlock-my-data.com/ateliers/urgence-fuite/",
+   "theme": "Privacy, transparantie & ethiek",
+   "domaine": "",
+   "type": "Hulpmiddel",
+   "profil": "Algemeen publiek / Beginner",
+   "cout": "Gratis",
+   "tags": [
+    "Persoonlijke gegevens",
+    "Beveiliging",
+    "Datalek",
+    "Phishing"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-17",
+   "ajoute_le": "2026"
   },
   {
    "id": "deda-data-ethics-decision-aid",
@@ -4376,6 +4494,25 @@
    "verifie_le": "2026-08-15"
   },
   {
+   "id": "parcours-guide-unlock-my-data",
+   "nom": "Rondleiding Unlock My Data",
+   "description": "Startpagina en rondleiding van Unlock My Data om een app te identificeren, te begrijpen wat deze over u weet en verzamelt, en vervolgens te leren hoe u uw persoonlijke gegevens kunt opschonen.",
+   "url": "https://unlock-my-data.com/",
+   "theme": "Privacy, transparantie & ethiek",
+   "domaine": "",
+   "type": "Hulpmiddel",
+   "profil": "Algemeen publiek / Beginner",
+   "cout": "Gratis",
+   "tags": [
+    "Persoonlijke gegevens",
+    "Privacy",
+    "Rondleiding"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-17",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "scanner-de-cookies-consentlab",
    "nom": "Scanner de cookies (ConsentLab)",
    "description": "Analyseert online de cookies en trackers die een pagina plaatst vóór de toestemming van de bezoeker, met hun looptijd en de trackers van derden, en geeft een AVG-conformiteitsscore. Gratis, zonder registratie.",
@@ -4411,6 +4548,25 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "comparateur-de-services-unlock-my-data",
+   "nom": "Vergelijker van diensten Unlock My Data",
+   "description": "Gepersonaliseerde vergelijking van maximaal drie online apps of diensten: rechten, trackers, data-export en minpunten zij aan zij, om hun praktijken rond persoonlijke gegevens te beoordelen en met kennis van zaken te kiezen.",
+   "url": "https://unlock-my-data.com/comparer/",
+   "theme": "Privacy, transparantie & ethiek",
+   "domaine": "",
+   "type": "Hulpmiddel",
+   "profil": "Algemeen publiek / Beginner",
+   "cout": "Gratis",
+   "tags": [
+    "Persoonlijke gegevens",
+    "Privacy",
+    "Vergelijking"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-17",
+   "ajoute_le": "2026"
   },
   {
    "id": "amazon-codeguru",
@@ -4900,6 +5056,26 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "colorpairlab",
+   "nom": "ColorPairLab",
+   "description": "Gratis online contrastchecker, zonder account. Hij vergelijkt twee dekkende sRGB-kleuren, berekent de contrastverhouding en toont de WCAG 2.2 AA- en AAA-drempels voor gewone en grote tekst. Hij stelt ook aanpassingen voor die een van beide kleuren behouden. Berekening in de browser, openbare methode. Interface in het Engels. Een goed resultaat vervangt geen volledige toegankelijkheidsaudit.",
+   "url": "https://colorpairlab.online/tools/contrast-checker/",
+   "theme": "Toegankelijkheid & inclusie",
+   "domaine": "Front-end",
+   "type": "Hulpmiddel",
+   "profil": "Contentmaker / Gemiddeld",
+   "cout": "Gratis",
+   "tags": [
+    "Toegankelijkheid",
+    "Contrast",
+    "Kleur",
+    "WCAG"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
   },
   {
    "id": "contrast-advisor-facil-iti",
@@ -6207,66 +6383,6 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "numericotest",
-   "nom": "Le Numéricotest (OICN)",
-   "description": "Speelse vragenlijst van het Franse Observatorium voor informatieoverload (OICN), online of als pdf. Negen werksituaties met elk vier antwoordmogelijkheden leiden tot een van vier profielen over uw omgang met digitale tools op het werk. De test stelt geen diagnose: hij helpt collega's en leidinggevenden het gesprek over informatieoverload te openen. Alleen in het Frans.",
-   "url": "https://www.infobesite.org/outils/numericotest",
-   "theme": "Bewustmaking & opleiding",
-   "domaine": "",
-   "type": "Hulpmiddel",
-   "profil": "Algemeen publiek / Beginner",
-   "cout": "Gratis",
-   "tags": [
-    "Informatieoverload",
-    "Bewustmaking",
-    "Gebruik",
-    "Welzijn op het werk"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-12-16",
-   "ajoute_le": "2026"
-  },
-  {
-   "id": "oicn-mesure-infobesite",
-   "nom": "Informatieoverload meten in organisaties (OICN / Mailoop)",
-   "description": "Meetdienst van het Franse Observatorium voor informatieoverload (OICN), dat het bedrijf Mailoop beheert. De dienst berekent de referentie-indicatoren voor uw organisatie (e-mailvolume, vergadertijd, opnieuw inloggen 's avonds en in het weekend, reactiesnelheid, multitasking) en vergelijkt ze met een nationale referentie van meer dan 31.000 personen. Alleen metadata van berichten, hosting in Frankrijk. Betaalde dienst, op afspraak. Alleen in het Frans.",
-   "url": "https://www.infobesite.org/mesurer",
-   "theme": "Organisatorische routekaart",
-   "domaine": "Strategie",
-   "type": "Hulpmiddel",
-   "profil": "Contentmaker / Gemiddeld",
-   "cout": "Betaald",
-   "tags": [
-    "Informatieoverload",
-    "Meting",
-    "E-mail",
-    "Welzijn op het werk"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-12-16",
-   "ajoute_le": "2026"
-  },
-  {
-   "id": "colorpairlab",
-   "nom": "ColorPairLab",
-   "description": "Gratis online contrastchecker, zonder account. Hij vergelijkt twee dekkende sRGB-kleuren, berekent de contrastverhouding en toont de WCAG 2.2 AA- en AAA-drempels voor gewone en grote tekst. Hij stelt ook aanpassingen voor die een van beide kleuren behouden. Berekening in de browser, openbare methode. Interface in het Engels. Een goed resultaat vervangt geen volledige toegankelijkheidsaudit.",
-   "url": "https://colorpairlab.online/tools/contrast-checker/",
-   "theme": "Toegankelijkheid & inclusie",
-   "domaine": "Front-end",
-   "type": "Hulpmiddel",
-   "profil": "Contentmaker / Gemiddeld",
-   "cout": "Gratis",
-   "tags": [
-    "Toegankelijkheid",
-    "Contrast",
-    "Kleur",
-    "WCAG"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-12-16",
-   "ajoute_le": "2026"
   }
  ]
 }

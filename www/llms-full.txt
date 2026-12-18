@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-12-16. 379 ressources.
+Généré le 2026-12-17. 385 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -538,6 +538,10 @@ Site : https://github.com/saintslab/carbontracker — Fiche : https://sustainabl
 Extension open source qui affiche l'empreinte carbone d'une session Claude Code directement dans la barre d'état du terminal : coût, consommation du quota et grammes de CO₂ émis, mis à jour en continu. Rend visible l'impact d'un usage quotidien de l'IA générative au moment même où il est produit. Licence MIT.
 Site : https://github.com/gwittebolle/claude-carbon — Fiche : https://sustainableit-tools.isit-europe.org/outils/claude-carbon.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Mesure, Empreinte Carbone, Open Source
 
+### CLEER Dashboard (Cleerdash)
+Tableau de bord public du Sustainable AI Group (SAIG) qui estime la consommation d'énergie et les émissions de CO₂ de l'inférence des modèles d'IA — y compris les modèles fermés (GPT, Claude, Gemini) dont les fournisseurs ne communiquent pas ces chiffres. Fondé sur la méthodologie CLEER (Closed-model Latent Energy Estimation Range), il compare les modèles sur des cas d'usage représentatifs (chat, agents) en intégrant l'énergie des accélérateurs, des serveurs, du refroidissement et la fabrication du matériel, ainsi que l'intensité carbone du mix électrique, ajustable selon la région. Données et code partiellement ouverts (CC BY 4.0, Apache-2.0) ; l'usage commercial requiert une autorisation de SAIG.
+Site : https://cleerdash.sustainableaigroup.com/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/cleer-dashboard-cleerdash.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Mesure, Empreinte Carbone, Energie
+
 ### EcoLogits
 Bibliothèque Python open source qui estime la consommation d'énergie et l'empreinte environnementale des appels aux modèles d'IA générative (OpenAI, Anthropic, Mistral, Google, Hugging Face…). S'ajoute au code existant et rend les impacts visibles à chaque requête, texte, image ou vidéo. Projet porté par GenAI Impact.
 Site : https://ecologits.ai/latest/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/ecologits.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Mesure, Empreinte Carbone, Open Source
@@ -721,6 +725,18 @@ Site : https://marketingdigitalresponsable.org/ — Fiche : https://sustainablei
 Framework d'audit des préjugés open source pour les développeurs, les analystes et les décideurs de l'apprentissage automatique afin d'auditer les modèles d'apprentissage automatique pour la discrimination et les préjugés, et prendre des décisions éclairées et équitables concernant le développement et le déploiement d'outils d'évaluation prédictive des risques.
 Site : https://datasciencepublicpolicy.org/our-work/tools-guides/aequitas/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/aequitas.html — Mots-clés : Ethique
 
+### Alerte fuite de données Unlock My Data
+Guide interactif pas à pas pour réagir après une alerte de fuite de données : vérifier si l'alerte est réelle, distinguer un phishing d'un incident avéré, changer les mots de passe concernés, activer la double authentification et sécuriser les comptes critiques.
+Site : https://unlock-my-data.com/ateliers/urgence-fuite/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/alerte-fuite-de-donnees-unlock-my-data.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Données personnelles, Sécurité, Fuite de données, Phishing
+
+### Catalogue Unlock My Data
+Annuaire des services en ligne analysés par Unlock My Data : pour chaque application, un score de confidentialité, les permissions demandées, les trackers, le pays de traitement et des conseils pour exercer vos droits. Recherche et consultation des fiches de services numériques.
+Site : https://unlock-my-data.com/liste-applications/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/catalogue-unlock-my-data.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Données personnelles, Vie privée, Catalogue
+
+### Comparateur de services Unlock My Data
+Comparatif personnalisé de jusqu'à trois applications ou services en ligne : permissions, trackers, export de données et points négatifs présentés côte à côte, pour évaluer leurs pratiques en matière de données personnelles et choisir en connaissance de cause.
+Site : https://unlock-my-data.com/comparer/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/comparateur-de-services-unlock-my-data.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Données personnelles, Vie privée, Comparaison
+
 ### Data science ethics checklist
 Checklist de l'éthique de la Data Science
 Site : https://deon.drivendata.org/#data-science-ethics-checklist — Fiche : https://sustainableit-tools.isit-europe.org/outils/data-science-ethics-checklist.html — Type : Documentation — Public : Créateur contenu/Intermédiaire — Accès : Gratuit — Mots-clés : Data, Ethique
@@ -761,6 +777,10 @@ Site : https://github.com/gridboy/libroubli — Fiche : https://sustainableit-to
 Analyse de la captation et persuasion du service
 Site : https://docs.google.com/spreadsheets/d/1dj_KIKzyPlSND1-fSYNb0BgupCmh2XoYTPkFTKPiaq0/edit#gid=1991215211 — Fiche : https://sustainableit-tools.isit-europe.org/outils/matrice-de-captology.html — Type : Documentation — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Attention, Captologie, Design
 
+### Parcours guidé Unlock My Data
+Page d'accueil et parcours guidé d'Unlock My Data pour identifier une application, comprendre ce qu'elle sait de vous et ce qu'elle collecte, puis savoir comment faire le ménage dans vos données personnelles.
+Site : https://unlock-my-data.com/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/parcours-guide-unlock-my-data.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Données personnelles, Vie privée, Parcours guidé
+
 ### Pia
 Le logiciel PIA est un outil distribué librement par la CNIL afin de faciliter la réalisation d’analyses d’impact sur la protection des données prévues par le RGPD.
 Site : https://github.com/LINCnil/pia — Fiche : https://sustainableit-tools.isit-europe.org/outils/pia.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : CNIL, Data Privacy, RGPD
@@ -772,6 +792,10 @@ Site : https://privacybadger.org/ — Fiche : https://sustainableit-tools.isit-e
 ### Scanner de cookies (ConsentLab)
 Analyse en ligne les cookies et traceurs qu'une page dépose avant le consentement de l'internaute, avec leurs durées et les traceurs tiers, puis donne un score de conformité RGPD. Gratuit, sans inscription.
 Site : https://consentlab.eu/fr/scanner-cookies — Fiche : https://sustainableit-tools.isit-europe.org/outils/scanner-de-cookies-consentlab.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : RGPD, Cookie, Data privacy, CNIL
+
+### Suppression de comptes Unlock My Data
+Prépare des demandes d'effacement conformes au RGPD (article 17) pour les services que vous voulez quitter : e-mails pré-rédigés à envoyer depuis votre propre messagerie. Le site ne collecte rien, vous restez maître de l'envoi. Accède aux procédures de suppression de comptes.
+Site : https://unlock-my-data.com/supprimer-mes-donnees/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/suppression-de-comptes-unlock-my-data.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Données personnelles, RGPD, Droit à l'effacement
 
 ### Ublock origin
 Bloqueur de publicités gratuit et open-source

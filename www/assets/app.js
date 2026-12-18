@@ -11,7 +11,8 @@
   // navigateur autour du pré-rendu/preload). Le chemin, lui, correspond
   // toujours au document réellement chargé.
   var LANG = /^\/en\//.test(location.pathname) ? "en"
-    : /^\/nl\//.test(location.pathname) ? "nl" : "fr";
+    : /^\/nl\//.test(location.pathname) ? "nl"
+    : /^\/de\//.test(location.pathname) ? "de" : "fr";
   var PAGE = 48; // fiches rendues par lot
 
   var T = {
@@ -104,6 +105,36 @@
       annonce: function (n) {
         return n + (n > 1 ? " hulpmiddelen gevonden" : " hulpmiddel gevonden");
       }
+    },
+    de: {
+      resultats: "Werkzeuge",
+      resultat: "Werkzeug",
+      sur: "von",
+      vide_titre: "Kein Werkzeug passt",
+      vide_texte: "Erweitern Sie die Suche: Entfernen Sie einen Filter oder versuchen Sie ein kürzeres Stichwort.",
+      tout_effacer: "Alle löschen",
+      voir_plus: "Weitere Werkzeuge anzeigen",
+      verifie: "Link geprüft am",
+      doute: "Link erneut prüfen",
+      fiche: "Details",
+      dossier_fiches: "tools/",
+      filtres_ouvrir: "Filter",
+      liste_en: "Gelistet in ",
+      gratuit: "Kostenlos",
+      payant: "Kostenpflichtig",
+      liens_verifies: "Geprüfte Links",
+      retirer_filtre: "Filter entfernen ",
+      qualite_liens: "Linkqualität",
+      liens_verifies_uniquement: "Nur geprüfte Links",
+      loi_concernes: "Wer ist betroffen",
+      loi_depuis: "In Kraft seit",
+      loi_contenu: "Inhalt des Gesetzes",
+      loi_sanctions: "Sanktionen",
+      erreur_titre: "Die Daten konnten nicht geladen werden",
+      erreur_texte: "Laden Sie die Seite neu. Wenn das Problem weiterhin besteht, schreiben Sie an contact@institutnr.org.",
+      annonce: function (n) {
+        return n + (n === 1 ? " Werkzeug gefunden" : " Werkzeuge gefunden");
+      }
     }
   }[LANG];
 
@@ -129,6 +160,7 @@
     var parts = iso.split("-");
     if (parts.length !== 3) return iso;
     if (LANG === "en") return iso;
+    if (LANG === "de") return parts[2] + "." + parts[1] + "." + parts[0];
     return parts[2] + "/" + parts[1] + "/" + parts[0];
   }
 
@@ -169,10 +201,10 @@
   };
 
   var FACETTES = [
-    { cle: "theme", champ: "theme", titre: { fr: "Thème", en: "Topic", nl: "Thema" } },
-    { cle: "type", champ: "type", titre: { fr: "Type de ressource", en: "Resource type", nl: "Type hulpmiddel" } },
-    { cle: "profil", champ: "profil", titre: { fr: "Public visé", en: "Audience", nl: "Doelgroep" } },
-    { cle: "cout", champ: "cout", titre: { fr: "Accès", en: "Access", nl: "Toegang" } }
+    { cle: "theme", champ: "theme", titre: { fr: "Thème", en: "Topic", nl: "Thema", de: "Thema" } },
+    { cle: "type", champ: "type", titre: { fr: "Type de ressource", en: "Resource type", nl: "Type hulpmiddel", de: "Ressourcentyp" } },
+    { cle: "profil", champ: "profil", titre: { fr: "Public visé", en: "Audience", nl: "Doelgroep", de: "Zielgruppe" } },
+    { cle: "cout", champ: "cout", titre: { fr: "Accès", en: "Access", nl: "Toegang", de: "Zugang" } }
   ];
 
   /* --------------------------------------------------------- recherche */
@@ -324,7 +356,7 @@
     if (outil.type) meta.appendChild(el("span", "etiquette", outil.type));
     // Les données portent le libellé dans leur propre langue : on reconnaît les
     // trois, sinon l'étiquette perdrait sa couleur sur les versions traduites.
-    if (outil.cout === "Gratuit" || outil.cout === "Free" || outil.cout === "Gratis") {
+    if (outil.cout === "Gratuit" || outil.cout === "Free" || outil.cout === "Gratis" || outil.cout === "Kostenlos") {
       meta.appendChild(el("span", "etiquette etiquette--gratuit", T.gratuit));
     }
     if (outil.cout === "Payant" || outil.cout === "Paid" || outil.cout === "Betaald") {

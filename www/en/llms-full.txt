@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — full catalogue
 
 Source: https://sustainableit-tools.isit-europe.org/en/ — Institute for Sustainable IT (ISIT).
-Generated on 2026-12-16. 365 resources.
+Generated on 2026-12-17. 371 resources.
 
 ## AI
 
@@ -36,6 +36,10 @@ Website: https://www.greens-efa.eu/fr/article/document/digital-technologies-in-e
 ### claude-carbon
 Open source extension displaying the carbon footprint of a Claude Code session directly in the terminal status line: cost, quota usage and grams of CO₂ emitted, updated continuously. Makes the impact of everyday AI use visible as it happens. MIT licence.
 Website: https://github.com/gwittebolle/claude-carbon — Entry: https://sustainableit-tools.isit-europe.org/en/tools/claude-carbon.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: AI, Measurement, Carbon footprint, Open source
+
+### CLEER Dashboard (Cleerdash)
+Public dashboard from the Sustainable AI Group (SAIG) that estimates the energy use and CO₂ emissions of AI model inference — including closed models (GPT, Claude, Gemini) whose providers do not publish these figures. Based on the CLEER methodology (Closed-model Latent Energy Estimation Range), it compares models on representative use cases (chat, agents), accounting for the energy of accelerators, servers, cooling and hardware manufacturing, plus the carbon intensity of the electricity mix, adjustable by region. Data and code are partly open (CC BY 4.0, Apache-2.0); commercial use requires authorisation from SAIG.
+Website: https://cleerdash.sustainableaigroup.com/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/cleer-dashboard-cleerdash.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: AI, Measurement, Carbon footprint, Energy
 
 ### EcoLogits
 Open source Python library estimating the energy consumption and environmental footprint of calls to generative AI models (OpenAI, Anthropic, Mistral, Google, Hugging Face). Drops into existing code and surfaces the impact of every request, whether text, image or video. Maintained by GenAI Impact.
@@ -1153,13 +1157,25 @@ Website: https://www.capgemini.com/wp-content/uploads/2021/05/Sustainable-IT_Rep
 
 ## Privacy, transparency & ethics
 
+### Account deletion Unlock My Data
+Prepares GDPR-compliant erasure requests (article 17) for the services you want to leave: pre-drafted emails to send from your own mailbox. The site collects nothing, you stay in control of sending. Access to account deletion procedures.
+Website: https://unlock-my-data.com/supprimer-mes-donnees/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/suppression-de-comptes-unlock-my-data.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: Personal data, GDPR, Right to erasure
+
 ### Captology matrix
 Analysis of the capture and persuasion of the service
 Website: https://docs.google.com/spreadsheets/d/1dj_KIKzyPlSND1-fSYNb0BgupCmh2XoYTPkFTKPiaq0/edit#gid=1991215211 — Entry: https://sustainableit-tools.isit-europe.org/en/tools/captology-matrix.html — Type: Documentation — Audience: General public / Beginner — Access: Free — Keywords: Attention, Captology, Design
 
+### Catalogue Unlock My Data
+Directory of online services analysed by Unlock My Data: for each app, a privacy score, the permissions it requests, its trackers, the country of processing and tips on exercising your rights. Search and browse the records of digital services.
+Website: https://unlock-my-data.com/liste-applications/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/catalogue-unlock-my-data.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: Personal data, Privacy, Directory
+
 ### Data & design
 Co-construct user journeys that respect GDPR and privacy
 Website: https://design.cnil.fr/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/data-design.html — Type: Documentation — Audience: General public / Beginner — Access: Free — Keywords: Design, GDPR, RGPD
+
+### Data breach alert Unlock My Data
+Step-by-step interactive guide for reacting to a data breach alert: check whether the alert is real, tell phishing apart from a genuine incident, change the affected passwords, enable two-factor authentication and secure critical accounts.
+Website: https://unlock-my-data.com/ateliers/urgence-fuite/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/alerte-fuite-de-donnees-unlock-my-data.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: Personal data, Security, Data breach, Phishing
 
 ### Data science ethics checklist
 Data Science Ethics Checklist
@@ -1208,6 +1224,14 @@ Website: https://consentlab.eu/fr/scanner-cookies — Entry: https://sustainable
 ### Ublock origin
 Free and open-source ad blocker
 Website: https://ublockorigin.com/fr — Entry: https://sustainableit-tools.isit-europe.org/en/tools/ublock-origin.html — Type: Tool — Audience: General public / Beginner — Keywords: Block advertising, Office automation, Terminals
+
+### Unlock My Data guided tour
+Unlock My Data homepage and guided tour to identify an app, understand what it knows about you and collects, then learn how to clean up your personal data.
+Website: https://unlock-my-data.com/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/parcours-guide-unlock-my-data.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: Personal data, Privacy, Guided tour
+
+### Unlock My Data service comparator
+Personalised comparison of up to three online apps or services: permissions, trackers, data export and drawbacks shown side by side, to assess their personal-data practices and choose with full knowledge.
+Website: https://unlock-my-data.com/comparer/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/comparateur-de-services-unlock-my-data.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: Personal data, Privacy, Comparison
 
 ## References & guides
 

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="de" data-donnees="../data/">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sustainable IT Toolbox — Werkzeuge für nachhaltige IT | ISIT</title>
+<meta name="description" content="Die Sustainable IT Toolbox: 371 Werkzeuge, Leitfäden und Referenzrahmen für nachhaltige IT, ausgewählt vom ISIT. Alle Links sind geprüft.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://sustainableit-tools.isit-europe.org/de/">
+<link rel="alternate" hreflang="fr" href="https://sustainableit-tools.isit-europe.org/">
+<link rel="alternate" hreflang="en" href="https://sustainableit-tools.isit-europe.org/en/">
+<link rel="alternate" hreflang="nl" href="https://sustainableit-tools.isit-europe.org/nl/">
+<link rel="alternate" hreflang="de" href="https://sustainableit-tools.isit-europe.org/de/">
+<link rel="alternate" hreflang="x-default" href="https://sustainableit-tools.isit-europe.org/langues/">
+<link rel="icon" href="../favicon.ico">
+<link rel="preload" href="../data/tools-de.json" as="fetch" crossorigin>
+<link rel="preconnect" href="https://analytic.institutnr.org:8443" crossorigin>
+<link rel="stylesheet" href="../assets/style.css?v=26fe1fda">
+<meta property="og:title" content="Sustainable IT Toolbox — Werkzeuge für nachhaltige IT | ISIT">
+<meta property="og:description" content="371 Werkzeuge für nachhaltige IT, filterbar nach Thema, Zielgruppe und Typ. Links geprüft.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sustainableit-tools.isit-europe.org/de/">
+<!-- donnees-structurees -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Sustainable IT Toolbox","url":"https://sustainableit-tools.isit-europe.org/de/","inLanguage":"de","description":"371 sustainable IT tools, guides and frameworks, curated and checked by the ISIT.","publisher":{"@type":"Organization","name":"Institute for Sustainable IT","url":"https://institutnr.org","logo":"https://sustainableit-tools.isit-europe.org/assets/logo-isit.png"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://sustainableit-tools.isit-europe.org/de/?q={search_term_string}"},"query-input":"required name=search_term_string"}}</script>
+<!-- /donnees-structurees -->
+<meta property="og:site_name" content="Sustainable IT Toolbox">
+<meta property="og:locale" content="de_DE">
+<meta property="og:image" content="https://sustainableit-tools.isit-europe.org/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sustainable IT Toolbox">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sustainableit-tools.isit-europe.org/assets/og-image.png">
+</head>
+<body>
+
+<a class="lien-evitement" href="#resultats">Zu den Ergebnissen springen</a>
+
+<header class="entete">
+  <div class="entete__inner">
+    <a class="entete__marque" href="./">
+      <img class="entete__logo" src="../assets/logo-isit.png" alt="" width="118" height="36" decoding="async">
+      <span class="entete__titre">
+        <span class="entete__sur-titre">Institute for Sustainable IT</span>
+        Sustainable IT Toolbox
+      </span>
+    </a>
+    <nav class="entete__nav" aria-label="Hauptnavigation">
+      <a href="./" aria-current="true">Werkzeuge</a>
+      <a href="../a-propos.html" lang="fr" hreflang="fr">À propos</a>
+      <a href="https://institutnr.org" target="_blank" rel="noopener">ISIT-Website</a>
+      <details class="entete__langues">
+        <summary aria-label="Sprache wählen"><span aria-hidden="true">🌐</span> DE</summary>
+        <ul>
+          <li><a href="../" lang="fr" hreflang="fr">Français</a></li>
+          <li><a href="../en/" lang="en" hreflang="en">English</a></li>
+          <li><a href="../nl/" lang="nl" hreflang="nl">Nederlands</a></li>
+          <li><a href="./" lang="de" hreflang="de" aria-current="true">Deutsch</a></li>
+        </ul>
+      </details>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <section class="hero">
+    <div class="hero__inner">
+      <h1 class="hero__titre">Finden Sie das Werkzeug, das Ihre nachhaltige IT voranbringt</h1>
+      <p class="hero__intro">
+        Eine Auswahl des ISIT: Messwerkzeuge, Referenzrahmen, Leitfäden und Kurse.
+        Jeder Link wird getestet – Links, die nicht mehr funktionierten, wurden entfernt.
+      </p>
+
+      <ul class="fraicheur">
+        <li><b id="total-outils">371</b> Ressourcen gelistet</li>
+        <li><b>14</b> Themen</li>
+      </ul>
+
+      <div class="recherche">
+        <div class="recherche__champ">
+          <label class="contenu-cache" for="champ-recherche">Werkzeug suchen</label>
+          <input id="champ-recherche" type="search" autocomplete="off"
+                 placeholder="Suchen: CO2-Fußabdruck, Barrierefreiheit, Ökodesign…">
+          <span class="recherche__raccourci" id="raccourci" aria-hidden="true">/</span>
+          <button class="recherche__effacer" id="effacer-recherche" type="button" hidden>
+            <span aria-hidden="true">×</span>
+            <span class="contenu-cache">Suche löschen</span>
+          </button>
+        </div>
+      </div>
+
+      <p class="suggestions" id="suggestions">Häufige Themen:</p>
+    </div>
+  </section>
+
+  <div class="corps">
+
+    <aside class="filtres" aria-label="Filter">
+      <button class="filtres__bascule" id="filtres-bascule" type="button"
+              aria-expanded="false" aria-controls="filtres-panneau">
+        Filter <span aria-hidden="true">▾</span>
+      </button>
+      <div id="filtres-panneau" class="filtres__panneau">
+        <div class="filtres__entete">
+          <h2 class="filtres__titre">Eingrenzen</h2>
+          <button class="bouton-lien" id="reinitialiser" type="button" disabled>Alle löschen</button>
+        </div>
+      </div>
+    </aside>
+
+    <section id="resultats" aria-labelledby="titre-resultats">
+      <h2 class="contenu-cache" id="titre-resultats">Ergebnisse</h2>
+
+      <div class="resultats__barre">
+        <p class="resultats__compte" id="compte"></p>
+        <p class="tri">
+          <label for="tri">Sortieren nach</label>
+          <select id="tri">
+            <option value="pertinence">Relevanz</option>
+            <option value="nom">Name (A → Z)</option>
+            <option value="theme">Thema</option>
+          </select>
+        </p>
+      </div>
+
+      <div class="jetons" id="jetons"></div>
+      <p class="contenu-cache" id="annonce" role="status" aria-live="polite"></p>
+
+      <ul class="grille" id="grille"></ul>
+
+      <div class="vide" id="vide" hidden>
+        <h2>Kein Werkzeug passt</h2>
+        <p>Erweitern Sie die Suche: Entfernen Sie einen Filter oder versuchen Sie ein kürzeres Stichwort.</p>
+      </div>
+
+      <button class="plus" id="voir-plus" type="button" hidden>Weitere Werkzeuge anzeigen</button>
+    </section>
+
+  </div>
+</main>
+
+<dialog class="fiche" id="fiche" aria-labelledby="fiche-titre">
+  <div class="fiche__entete">
+    <h2 id="fiche-titre"></h2>
+    <button class="fiche__fermer" type="button">
+      <span aria-hidden="true">×</span>
+      <span class="contenu-cache">Schließen</span>
+    </button>
+  </div>
+  <div class="fiche__corps"></div>
+</dialog>
+
+<footer class="pied">
+  <div class="pied__inner">
+    <div>
+      <p>
+        Sustainable IT Toolbox, betreut vom
+        <a href="https://institutnr.org" target="_blank" rel="noopener">Institute for Sustainable IT (ISIT)</a>.
+      </p>
+      <p>Fehlt eine Ressource oder ist ein Link defekt? Schreiben Sie an
+        <a href="mailto:contact@institutnr.org">contact@institutnr.org</a>.
+      </p>
+    </div>
+    <div>
+      <p><a href="topics/">Alle Themen</a> · <a href="../mentions-legales.html" lang="fr" hreflang="fr">Impressum (französisch)</a></p>
+      <p>Statische Website. <a href="../mentions-legales.html" lang="fr" hreflang="fr">Reichweitenmessung ohne Cookies</a>.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/app.js?v=9cbea85f" defer></script>
+<script src="../assets/matomo.js?v=b5ff2a5d" defer></script>
+</body>
+</html>
