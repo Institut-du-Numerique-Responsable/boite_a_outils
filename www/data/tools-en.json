@@ -1655,7 +1655,7 @@
   {
    "id": "small-gestures-will-not-be-enough",
    "nom": "Small gestures will not be enough",
-   "description": "Interview series from Time for the Planet on why individual eco-gestures cannot substitute for structural change.",
+   "description": "Interview series from Team for the Planet on why individual eco-gestures cannot substitute for structural change.",
    "url": "https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1776,21 +1776,6 @@
    "lien_ok": "ok",
    "verifie_le": "2026-08-15",
    "ajoute_le": "2026"
-  },
-  {
-   "id": "team-for-the-planet-videos",
-   "nom": "Team for the Planet videos",
-   "description": "Interview series produced by Team for the Planet on climate solutions and the companies attempting them.",
-   "url": "https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1",
-   "theme": "Awareness & training",
-   "domaine": "",
-   "type": "Video",
-   "profil": "General public / Beginner",
-   "cout": "Free",
-   "tags": [],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15",
-   "ajoute_le": "2024"
   },
   {
    "id": "the-gdpr-workshop",
@@ -5544,23 +5529,6 @@
    "ajoute_le": "2024"
   },
   {
-   "id": "designing-for-guidance",
-   "nom": "Designing for guidance",
-   "description": "Tool proposed by Microsoft to be more inclusive and help reduce the digital divide (Support in EN)",
-   "url": "https://inclusive.microsoft.design/",
-   "theme": "Web design",
-   "domaine": "Back-end",
-   "type": "Infographic",
-   "profil": "IT professional / Expert",
-   "cout": "",
-   "tags": [
-    "Design",
-    "Inclusion"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "dinum-sustainable-it-toolbox",
    "nom": "DINUM sustainable IT toolbox",
    "description": "Deliberately short curated list from the French government digital directorate, presenting a classification alongside its recommended tools.",
@@ -5612,7 +5580,7 @@
    "id": "inclusive-design-toolkit",
    "nom": "Inclusive design toolkit",
    "description": "Toolkits available to identify reasons for inclusion / exclusion",
-   "url": "https://inclusive.microsoft.design/",
+   "url": "https://inclusive.microsoft.design/tools-and-guidance",
    "theme": "Web design",
    "domaine": "Back-end",
    "type": "Infographic",

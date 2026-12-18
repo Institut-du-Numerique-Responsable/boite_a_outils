@@ -732,23 +732,6 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "designing-for-guidance",
-   "nom": "Designing for guidance",
-   "description": "Outil proposé par Microsoft pour être plus inclusif et permettre de réduire la fracture numérique (Support en EN)",
-   "url": "https://inclusive.microsoft.design/",
-   "theme": "Conception web",
-   "domaine": "Back-End",
-   "type": "Infographie",
-   "profil": "Informaticien/Expert",
-   "cout": "",
-   "tags": [
-    "Design",
-    "Inclusion"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "ecodit",
    "nom": "Ecodit",
    "description": "Outils réalisé par Keleo sur la base du GR491 et du Référentiel général d'écoconception de services numériques (RGESN) dans le but d'évaluer l'impact environnemental d'une solution numérique.",
@@ -782,7 +765,7 @@
    "id": "inclusive-design-toolkit",
    "nom": "Inclusive design toolkit",
    "description": "Toolkits disponibles pour identifier les motifs d'inclusion/exclusion",
-   "url": "https://inclusive.microsoft.design/",
+   "url": "https://inclusive.microsoft.design/tools-and-guidance",
    "theme": "Conception web",
    "domaine": "Back-End",
    "type": "Infographie",
@@ -4363,7 +4346,7 @@
   {
    "id": "pisser-sous-la-douche-ne-suffira-pas",
    "nom": "Pisser sous la douche ne suffira pas",
-   "description": "Série d'interviews proposée par Time for the Planet",
+   "description": "Série d'interviews proposée par Team for the Planet",
    "url": "https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1",
    "theme": "Sensibilisation et formation",
    "domaine": "sans objet",
@@ -4534,21 +4517,6 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "videos-team-for-the-planet",
-   "nom": "Videos Team for the Planet",
-   "description": "Série d'interviews proposée par Team for the Planet",
-   "url": "https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1",
-   "theme": "Sensibilisation et formation",
-   "domaine": "sans objet",
-   "type": "Vidéo",
-   "profil": "Tout public/débutant",
-   "cout": "Gratuit",
-   "tags": [],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15",
-   "ajoute_le": "2024"
   },
   {
    "id": "wiki-nr",

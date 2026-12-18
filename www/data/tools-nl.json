@@ -997,7 +997,7 @@
   {
    "id": "small-gestures-will-not-be-enough",
    "nom": "Small gestures will not be enough",
-   "description": "Interviewreeks van Time for the Planet over de reden waarom individuele ecogebaren geen vervanging zijn voor structurele verandering.",
+   "description": "Interviewreeks van Team for the Planet over de reden waarom individuele ecogebaren geen vervanging zijn voor structurele verandering.",
    "url": "https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1",
    "theme": "Bewustmaking & opleiding",
    "domaine": "",
@@ -1117,21 +1117,6 @@
    "lien_ok": "ok",
    "verifie_le": "2026-08-15",
    "ajoute_le": "2026"
-  },
-  {
-   "id": "team-for-the-planet-videos",
-   "nom": "Team for the Planet videos",
-   "description": "Interviewreeks van Team for the Planet over klimaatoplossingen en de bedrijven die ze proberen waar te maken.",
-   "url": "https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1",
-   "theme": "Bewustmaking & opleiding",
-   "domaine": "",
-   "type": "Video",
-   "profil": "Algemeen publiek / Beginner",
-   "cout": "Gratis",
-   "tags": [],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15",
-   "ajoute_le": "2024"
   },
   {
    "id": "the-gdpr-workshop",
@@ -6134,23 +6119,6 @@
    "ajoute_le": "2024"
   },
   {
-   "id": "designing-for-guidance",
-   "nom": "Designing for guidance",
-   "description": "Hulpmiddel van Microsoft om inclusiever te werken en de digitale kloof te helpen verkleinen (documentatie in het Engels).",
-   "url": "https://inclusive.microsoft.design/",
-   "theme": "Webdesign",
-   "domaine": "Back-end",
-   "type": "Infografiek",
-   "profil": "IT-professional / Expert",
-   "cout": "",
-   "tags": [
-    "Design",
-    "Inclusie"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "dinum-sustainable-it-toolbox",
    "nom": "DINUM sustainable IT toolbox",
    "description": "Bewust korte, geselecteerde lijst van het Franse directoraat voor digitale zaken, met een indeling en de aanbevolen hulpmiddelen.",
@@ -6201,7 +6169,7 @@
    "id": "inclusive-design-toolkit",
    "nom": "Inclusive design toolkit",
    "description": "Toolkits om redenen voor inclusie en uitsluiting in kaart te brengen.",
-   "url": "https://inclusive.microsoft.design/",
+   "url": "https://inclusive.microsoft.design/tools-and-guidance",
    "theme": "Webdesign",
    "domaine": "Back-end",
    "type": "Infografiek",
