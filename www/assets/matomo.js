@@ -7,6 +7,48 @@
 (function () {
   "use strict";
 
+  // Refus de la mesure : un drapeau en stockage local, posé depuis les mentions
+  // légales. Le stockage d'un refus est strictement nécessaire : il ne demande
+  // pas de consentement.
+  var CLE_REFUS = "inr-mesure-refusee";
+  function refusee() {
+    try { return window.localStorage.getItem(CLE_REFUS) === "1"; } catch (e) { return false; }
+  }
+
+  // Bouton des mentions légales : il n'existe que sur cette page.
+  var bouton = document.getElementById("bascule-mesure");
+  var etat = document.getElementById("etat-mesure");
+  if (bouton && etat) {
+    var afficher = function () {
+      var oui = refusee();
+      etat.textContent = oui
+        ? "Vous avez refusé la mesure d'audience : aucune donnée n'est envoyée depuis ce navigateur."
+        : "La mesure d'audience est active sur ce navigateur.";
+      bouton.textContent = oui ? "Accepter la mesure d'audience" : "Refuser la mesure d'audience";
+    };
+    bouton.hidden = false;
+    afficher();
+    bouton.addEventListener("click", function () {
+      try {
+        if (refusee()) window.localStorage.removeItem(CLE_REFUS);
+        else window.localStorage.setItem(CLE_REFUS, "1");
+      } catch (e) { /* stockage indisponible : rien à mémoriser */ }
+      if (refusee()) {
+        // Les trackers du conteneur Tag Manager (clics, défilement) ne passent
+        // pas par _paq : rien ne permet de les arrêter sur la page ouverte.
+        // On bloque d'abord le tracker principal, puis on recharge : au
+        // rechargement, ce script s'arrête avant de charger quoi que ce soit.
+        if (window._paq) window._paq.push(["requireConsent"]);
+        window.location.replace(window.location.pathname + "#refuser-la-mesure");
+        window.location.reload();
+        return;
+      }
+      afficher();
+    });
+  }
+
+  if (refusee()) return;
+
   var _paq = (window._paq = window._paq || []);
 
   // Aucun cookie déposé : ni identifiant de visiteur, ni cookie de session.

@@ -361,8 +361,8 @@ publication casse les liens.
   `green-ai`, `principles-of-green-software`, `sustainable-development-goals`.
   La description anglaise est aussi incohérente sur `ethereum-energy-consumption`,
   `lowtus`, `software-management-plans` et `futur-eco`. Ces fiches suivent le
-  néerlandais ; la source anglaise est à corriger.
+  néerlandais ; il faut corriger la source anglaise.
 - **Profil `Content-Ersteller / Fortgeschrittene`** : masculin générique, à
   confirmer selon la politique d'écriture inclusive de l'ISIT.
-- **Mentions légales et À propos** restent en français ; les pages allemandes y
-  renvoient avec `lang="fr"`.
+- **Mentions légales et À propos** existent en français seulement ; les pages
+  allemandes y renvoient avec `lang="fr"`.
