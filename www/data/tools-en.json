@@ -135,6 +135,26 @@
    "ajoute_le": "2026"
   },
   {
+   "id": "cleer-dashboard-cleerdash",
+   "nom": "CLEER Dashboard (Cleerdash)",
+   "description": "Public dashboard from the Sustainable AI Group (SAIG) that estimates the energy use and CO₂ emissions of AI model inference — including closed models (GPT, Claude, Gemini) whose providers do not publish these figures. Based on the CLEER methodology (Closed-model Latent Energy Estimation Range), it compares models on representative use cases (chat, agents), accounting for the energy of accelerators, servers, cooling and hardware manufacturing, plus the carbon intensity of the electricity mix, adjustable by region. Data and code are partly open (CC BY 4.0, Apache-2.0); commercial use requires authorisation from SAIG.",
+   "url": "https://cleerdash.sustainableaigroup.com/",
+   "theme": "AI",
+   "domaine": "Back-end",
+   "type": "Tool",
+   "profil": "IT professional / Expert",
+   "cout": "Free",
+   "tags": [
+    "AI",
+    "Measurement",
+    "Carbon footprint",
+    "Energy"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-17",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "ecologits",
    "nom": "EcoLogits",
    "description": "Open source Python library estimating the energy consumption and environmental footprint of calls to generative AI models (OpenAI, Anthropic, Mistral, Google, Hugging Face). Drops into existing code and surfaces the impact of every request, whether text, image or video. Maintained by GenAI Impact.",
@@ -696,6 +716,26 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "colorpairlab",
+   "nom": "ColorPairLab",
+   "description": "Free online contrast checker, no account needed. It compares two opaque sRGB colours, computes the contrast ratio and shows the WCAG 2.2 AA and AAA thresholds for normal and large text. It also suggests adjustments that keep one of the two colours. Runs in the browser, with a public methodology. A passing result does not replace a full accessibility audit.",
+   "url": "https://colorpairlab.online/tools/contrast-checker/",
+   "theme": "Accessibility & inclusion",
+   "domaine": "Front-end",
+   "type": "Tool",
+   "profil": "Content creator / Intermediate",
+   "cout": "Free",
+   "tags": [
+    "Accessibility",
+    "Contrast",
+    "Colour",
+    "WCAG"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
   },
   {
    "id": "contrast-advisor-facil-iti",
@@ -1422,6 +1462,26 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "numericotest",
+   "nom": "Le Numéricotest (OICN)",
+   "description": "Playful questionnaire from the French Observatory of information overload (OICN), online or as a PDF. Nine work situations with four possible answers each lead to one of four profiles describing your relationship with digital tools at work. The test makes no diagnosis: it helps colleagues and managers start talking about information overload. French only.",
+   "url": "https://www.infobesite.org/outils/numericotest",
+   "theme": "Awareness & training",
+   "domaine": "",
+   "type": "Tool",
+   "profil": "General public / Beginner",
+   "cout": "Free",
+   "tags": [
+    "Information overload",
+    "Awareness",
+    "Usage",
+    "Workplace wellbeing"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
   },
   {
    "id": "learn-accessibility",
@@ -4520,6 +4580,26 @@
    "verifie_le": "2026-08-15"
   },
   {
+   "id": "oicn-mesure-infobesite",
+   "nom": "Measuring information overload in organisations (OICN / Mailoop)",
+   "description": "Measurement service from the French Observatory of information overload (OICN), run by the company Mailoop. It computes the reference indicators for your organisation (email volume, meeting time, evening and weekend reconnections, responsiveness, multitasking) and compares them with a national benchmark of over 31,000 people. It collects message metadata only and hosts data in France. Paid service, by appointment. French only.",
+   "url": "https://www.infobesite.org/mesurer",
+   "theme": "Organisational roadmap",
+   "domaine": "Strategy",
+   "type": "Tool",
+   "profil": "Content creator / Intermediate",
+   "cout": "Paid",
+   "tags": [
+    "Information overload",
+    "Measurement",
+    "Email",
+    "Workplace wellbeing"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-16",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "offering-sustainable-it-support-anct",
    "nom": "Offering sustainable IT support (ANCT)",
    "description": "ANCT guide for pooling structures — joint authorities and territorial operators — that want to support several local authorities in their sustainable IT approach.",
@@ -4805,6 +4885,25 @@
    "ajoute_le": "2024"
   },
   {
+   "id": "suppression-de-comptes-unlock-my-data",
+   "nom": "Account deletion Unlock My Data",
+   "description": "Prepares GDPR-compliant erasure requests (article 17) for the services you want to leave: pre-drafted emails to send from your own mailbox. The site collects nothing, you stay in control of sending. Access to account deletion procedures.",
+   "url": "https://unlock-my-data.com/supprimer-mes-donnees/",
+   "theme": "Privacy, transparency & ethics",
+   "domaine": "",
+   "type": "Tool",
+   "profil": "General public / Beginner",
+   "cout": "Free",
+   "tags": [
+    "Personal data",
+    "GDPR",
+    "Right to erasure"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-17",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "captology-matrix",
    "nom": "Captology matrix",
    "description": "Analysis of the capture and persuasion of the service",
@@ -4823,6 +4922,25 @@
    "verifie_le": "2026-08-15"
   },
   {
+   "id": "catalogue-unlock-my-data",
+   "nom": "Catalogue Unlock My Data",
+   "description": "Directory of online services analysed by Unlock My Data: for each app, a privacy score, the permissions it requests, its trackers, the country of processing and tips on exercising your rights. Search and browse the records of digital services.",
+   "url": "https://unlock-my-data.com/liste-applications/",
+   "theme": "Privacy, transparency & ethics",
+   "domaine": "",
+   "type": "Tool",
+   "profil": "General public / Beginner",
+   "cout": "Free",
+   "tags": [
+    "Personal data",
+    "Privacy",
+    "Directory"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-17",
+   "ajoute_le": "2026"
+  },
+  {
    "id": "data-design",
    "nom": "Data & design",
    "description": "Co-construct user journeys that respect GDPR and privacy",
@@ -4839,6 +4957,26 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "alerte-fuite-de-donnees-unlock-my-data",
+   "nom": "Data breach alert Unlock My Data",
+   "description": "Step-by-step interactive guide for reacting to a data breach alert: check whether the alert is real, tell phishing apart from a genuine incident, change the affected passwords, enable two-factor authentication and secure critical accounts.",
+   "url": "https://unlock-my-data.com/ateliers/urgence-fuite/",
+   "theme": "Privacy, transparency & ethics",
+   "domaine": "",
+   "type": "Tool",
+   "profil": "General public / Beginner",
+   "cout": "Free",
+   "tags": [
+    "Personal data",
+    "Security",
+    "Data breach",
+    "Phishing"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-17",
+   "ajoute_le": "2026"
   },
   {
    "id": "data-science-ethics-checklist",
@@ -5051,6 +5189,44 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "parcours-guide-unlock-my-data",
+   "nom": "Unlock My Data guided tour",
+   "description": "Unlock My Data homepage and guided tour to identify an app, understand what it knows about you and collects, then learn how to clean up your personal data.",
+   "url": "https://unlock-my-data.com/",
+   "theme": "Privacy, transparency & ethics",
+   "domaine": "",
+   "type": "Tool",
+   "profil": "General public / Beginner",
+   "cout": "Free",
+   "tags": [
+    "Personal data",
+    "Privacy",
+    "Guided tour"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-17",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "comparateur-de-services-unlock-my-data",
+   "nom": "Unlock My Data service comparator",
+   "description": "Personalised comparison of up to three online apps or services: permissions, trackers, data export and drawbacks shown side by side, to assess their personal-data practices and choose with full knowledge.",
+   "url": "https://unlock-my-data.com/comparer/",
+   "theme": "Privacy, transparency & ethics",
+   "domaine": "",
+   "type": "Tool",
+   "profil": "General public / Beginner",
+   "cout": "Free",
+   "tags": [
+    "Personal data",
+    "Privacy",
+    "Comparison"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-17",
+   "ajoute_le": "2026"
   },
   {
    "id": "amazon-codeguru",
@@ -6222,66 +6398,6 @@
    "lien_ok": "ok",
    "verifie_le": "2026-08-15",
    "ajoute_le": "2024"
-  },
-  {
-   "id": "numericotest",
-   "nom": "Le Numéricotest (OICN)",
-   "description": "Playful questionnaire from the French Observatory of information overload (OICN), online or as a PDF. Nine work situations with four possible answers each lead to one of four profiles describing your relationship with digital tools at work. The test makes no diagnosis: it helps colleagues and managers start talking about information overload. French only.",
-   "url": "https://www.infobesite.org/outils/numericotest",
-   "theme": "Awareness & training",
-   "domaine": "",
-   "type": "Tool",
-   "profil": "General public / Beginner",
-   "cout": "Free",
-   "tags": [
-    "Information overload",
-    "Awareness",
-    "Usage",
-    "Workplace wellbeing"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-12-16",
-   "ajoute_le": "2026"
-  },
-  {
-   "id": "oicn-mesure-infobesite",
-   "nom": "Measuring information overload in organisations (OICN / Mailoop)",
-   "description": "Measurement service from the French Observatory of information overload (OICN), run by the company Mailoop. It computes the reference indicators for your organisation (email volume, meeting time, evening and weekend reconnections, responsiveness, multitasking) and compares them with a national benchmark of over 31,000 people. It collects message metadata only and hosts data in France. Paid service, by appointment. French only.",
-   "url": "https://www.infobesite.org/mesurer",
-   "theme": "Organisational roadmap",
-   "domaine": "Strategy",
-   "type": "Tool",
-   "profil": "Content creator / Intermediate",
-   "cout": "Paid",
-   "tags": [
-    "Information overload",
-    "Measurement",
-    "Email",
-    "Workplace wellbeing"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-12-16",
-   "ajoute_le": "2026"
-  },
-  {
-   "id": "colorpairlab",
-   "nom": "ColorPairLab",
-   "description": "Free online contrast checker, no account needed. It compares two opaque sRGB colours, computes the contrast ratio and shows the WCAG 2.2 AA and AAA thresholds for normal and large text. It also suggests adjustments that keep one of the two colours. Runs in the browser, with a public methodology. A passing result does not replace a full accessibility audit.",
-   "url": "https://colorpairlab.online/tools/contrast-checker/",
-   "theme": "Accessibility & inclusion",
-   "domaine": "Front-end",
-   "type": "Tool",
-   "profil": "Content creator / Intermediate",
-   "cout": "Free",
-   "tags": [
-    "Accessibility",
-    "Contrast",
-    "Colour",
-    "WCAG"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-12-16",
-   "ajoute_le": "2026"
   }
  ]
 }

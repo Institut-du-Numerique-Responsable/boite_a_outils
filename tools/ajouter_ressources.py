@@ -666,6 +666,95 @@ NOUVELLES = [
         "cout": "Gratuit",
         "tags": ["Energie", "Sobriété", "Tempo", "EDF", "Consommation électrique"],
     },
+    # --- Transparence de l'empreinte de l'inférence IA ----------------------
+    {
+        "nom": "CLEER Dashboard (Cleerdash)",
+        "description": "Tableau de bord public du Sustainable AI Group (SAIG) qui estime la "
+                       "consommation d'énergie et les émissions de CO₂ de l'inférence des "
+                       "modèles d'IA — y compris les modèles fermés (GPT, Claude, Gemini) "
+                       "dont les fournisseurs ne communiquent pas ces chiffres. Fondé sur la "
+                       "méthodologie CLEER (Closed-model Latent Energy Estimation Range), il "
+                       "compare les modèles sur des cas d'usage représentatifs (chat, agents) "
+                       "en intégrant l'énergie des accélérateurs, des serveurs, du "
+                       "refroidissement et la fabrication du matériel, ainsi que l'intensité "
+                       "carbone du mix électrique, ajustable selon la région. Données et code "
+                       "partiellement ouverts (CC BY 4.0, Apache-2.0) ; l'usage commercial "
+                       "requiert une autorisation de SAIG.",
+        "url": "https://cleerdash.sustainableaigroup.com/",
+        "theme": "IA",
+        "domaine": "Back-End",
+        "type": "Outil",
+        "profil": "Informaticien/Expert",
+        "cout": "Gratuit",
+        "tags": ["IA", "Mesure", "Empreinte Carbone", "Energie"],
+    },
+    # --- Unlock My Data (Les Enovateurs) : données personnelles ------------
+    {
+        "nom": "Catalogue Unlock My Data",
+        "description": "Annuaire des services en ligne analysés par Unlock My Data : pour "
+                       "chaque application, un score de confidentialité, les permissions "
+                       "demandées, les trackers, le pays de traitement et des conseils pour "
+                       "exercer vos droits. Recherche et consultation des fiches de "
+                       "services numériques.",
+        "url": "https://unlock-my-data.com/liste-applications/",
+        "theme": "Respect de la vie privée, transparence et éthique",
+        "type": "Outil",
+        "profil": "Tout public/débutant",
+        "cout": "Gratuit",
+        "tags": ["Données personnelles", "Vie privée", "Catalogue"],
+    },
+    {
+        "nom": "Comparateur de services Unlock My Data",
+        "description": "Comparatif personnalisé de jusqu'à trois applications ou services en "
+                       "ligne : permissions, trackers, export de données et points négatifs "
+                       "présentés côte à côte, pour évaluer leurs pratiques en matière de "
+                       "données personnelles et choisir en connaissance de cause.",
+        "url": "https://unlock-my-data.com/comparer/",
+        "theme": "Respect de la vie privée, transparence et éthique",
+        "type": "Outil",
+        "profil": "Tout public/débutant",
+        "cout": "Gratuit",
+        "tags": ["Données personnelles", "Vie privée", "Comparaison"],
+    },
+    {
+        "nom": "Suppression de comptes Unlock My Data",
+        "description": "Prépare des demandes d'effacement conformes au RGPD (article 17) pour "
+                       "les services que vous voulez quitter : e-mails pré-rédigés à envoyer "
+                       "depuis votre propre messagerie. Le site ne collecte rien, vous restez "
+                       "maître de l'envoi. Accède aux procédures de suppression de comptes.",
+        "url": "https://unlock-my-data.com/supprimer-mes-donnees/",
+        "theme": "Respect de la vie privée, transparence et éthique",
+        "type": "Outil",
+        "profil": "Tout public/débutant",
+        "cout": "Gratuit",
+        "tags": ["Données personnelles", "RGPD", "Droit à l'effacement"],
+    },
+    {
+        "nom": "Parcours guidé Unlock My Data",
+        "description": "Page d'accueil et parcours guidé d'Unlock My Data pour identifier une "
+                       "application, comprendre ce qu'elle sait de vous et ce qu'elle "
+                       "collecte, puis savoir comment faire le ménage dans vos données "
+                       "personnelles.",
+        "url": "https://unlock-my-data.com/",
+        "theme": "Respect de la vie privée, transparence et éthique",
+        "type": "Outil",
+        "profil": "Tout public/débutant",
+        "cout": "Gratuit",
+        "tags": ["Données personnelles", "Vie privée", "Parcours guidé"],
+    },
+    {
+        "nom": "Alerte fuite de données Unlock My Data",
+        "description": "Guide interactif pas à pas pour réagir après une alerte de fuite de "
+                       "données : vérifier si l'alerte est réelle, distinguer un phishing "
+                       "d'un incident avéré, changer les mots de passe concernés, activer la "
+                       "double authentification et sécuriser les comptes critiques.",
+        "url": "https://unlock-my-data.com/ateliers/urgence-fuite/",
+        "theme": "Respect de la vie privée, transparence et éthique",
+        "type": "Outil",
+        "profil": "Tout public/débutant",
+        "cout": "Gratuit",
+        "tags": ["Données personnelles", "Sécurité", "Fuite de données", "Phishing"],
+    },
 ]
 
 
