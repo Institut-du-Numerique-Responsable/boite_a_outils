@@ -188,7 +188,7 @@ sortants, pages de thème, accessibilité de base.
   contenu vivait dans `precision_1` à `precision_4`. Ils s'ouvrent en fiche, sans page
   dédiée, et restent partageables par l'URL `?fiche=<id>`.
 - **Aucune police téléchargée** : Inter si installée, pile système sinon.
-- **Mesure d'audience sans cookie** : Matomo auto-hébergé (`analytic.institutnr.org:8443`,
+- **Mesure d'audience sans cookie** : Matomo auto-hébergé (`analytic.institutnr.org`,
   site 16), configuré avec `disableCookies` et `setDoNotTrack`. Cette configuration relève
   de l'exemption de consentement CNIL, d'où l'absence de bandeau. Réactiver les cookies
   imposerait de rétablir un bandeau **et** de corriger les mentions légales.

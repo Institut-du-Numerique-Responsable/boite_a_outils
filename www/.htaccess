@@ -135,6 +135,50 @@ RewriteRule ^de/tools/mlco2\.html$ https://sustainableit-tools.isit-europe.org/d
 RewriteRule ^de/tools/aequitas-framework\.html$ https://sustainableit-tools.isit-europe.org/de/tools/aequitas.html [L,R=301]
 RewriteRule ^de/tools/axis\.html$ https://sustainableit-tools.isit-europe.org/de/tools/axe-devtools.html [L,R=301]
 RewriteRule ^de/tools/data-centre-recommendations-green-it-switzerland\.html$ https://sustainableit-tools.isit-europe.org/de/tools/data-centre-measures-catalogue-green-it-switzerland.html [L,R=301]
+RewriteRule ^outils/videos-team-for-the-planet\.html$ https://sustainableit-tools.isit-europe.org/outils/pisser-sous-la-douche-ne-suffira-pas.html [L,R=301]
+RewriteRule ^outils/designing-for-guidance\.html$ https://sustainableit-tools.isit-europe.org/outils/inclusive-design-toolkit.html [L,R=301]
+RewriteRule ^en/tools/team-for-the-planet-videos\.html$ https://sustainableit-tools.isit-europe.org/en/tools/small-gestures-will-not-be-enough.html [L,R=301]
+RewriteRule ^en/tools/designing-for-guidance\.html$ https://sustainableit-tools.isit-europe.org/en/tools/inclusive-design-toolkit.html [L,R=301]
+RewriteRule ^nl/tools/team-for-the-planet-videos\.html$ https://sustainableit-tools.isit-europe.org/nl/tools/small-gestures-will-not-be-enough.html [L,R=301]
+RewriteRule ^nl/tools/designing-for-guidance\.html$ https://sustainableit-tools.isit-europe.org/nl/tools/inclusive-design-toolkit.html [L,R=301]
+RewriteRule ^de/tools/team-for-the-planet-videos\.html$ https://sustainableit-tools.isit-europe.org/de/tools/small-gestures-will-not-be-enough.html [L,R=301]
+RewriteRule ^de/tools/designing-for-guidance\.html$ https://sustainableit-tools.isit-europe.org/de/tools/inclusive-design-toolkit.html [L,R=301]
+
+# ------------------------------------------------ fiches d'outils : liens morts
+# Fiches retirées le 2026-12-18 : la ressource n'existe plus (404, domaine
+# parqué ou redirigé vers un autre site). L'ancienne fiche renvoie vers son thème.
+RewriteRule ^outils/ecodit\.html$ https://sustainableit-tools.isit-europe.org/themes/conception-web.html [L,R=301]
+RewriteRule ^outils/code-du-travail-numerique\.html$ https://sustainableit-tools.isit-europe.org/themes/references-et-guides.html [L,R=301]
+RewriteRule ^outils/etalab\.html$ https://sustainableit-tools.isit-europe.org/themes/references-et-guides.html [L,R=301]
+RewriteRule ^outils/lowtus\.html$ https://sustainableit-tools.isit-europe.org/themes/sensibilisation-et-formation.html [L,R=301]
+RewriteRule ^outils/arneo\.html$ https://sustainableit-tools.isit-europe.org/themes/evaluation-et-mesure.html [L,R=301]
+RewriteRule ^outils/carbonviz-equiwatt\.html$ https://sustainableit-tools.isit-europe.org/themes/evaluation-et-mesure.html [L,R=301]
+RewriteRule ^outils/design-system-de-l-etat\.html$ https://sustainableit-tools.isit-europe.org/themes/evaluation-et-mesure.html [L,R=301]
+RewriteRule ^outils/ecoindex-cypress\.html$ https://sustainableit-tools.isit-europe.org/themes/evaluation-et-mesure.html [L,R=301]
+RewriteRule ^en/tools/lowtus\.html$ https://sustainableit-tools.isit-europe.org/en/topics/awareness-training.html [L,R=301]
+RewriteRule ^en/tools/arneo\.html$ https://sustainableit-tools.isit-europe.org/en/topics/measurement-assessment.html [L,R=301]
+RewriteRule ^en/tools/carbonviz-equiwatt\.html$ https://sustainableit-tools.isit-europe.org/en/topics/measurement-assessment.html [L,R=301]
+RewriteRule ^en/tools/ecoindex-cypress\.html$ https://sustainableit-tools.isit-europe.org/en/topics/measurement-assessment.html [L,R=301]
+RewriteRule ^en/tools/state-design-system\.html$ https://sustainableit-tools.isit-europe.org/en/topics/measurement-assessment.html [L,R=301]
+RewriteRule ^en/tools/digital-labor-code\.html$ https://sustainableit-tools.isit-europe.org/en/topics/references-guides.html [L,R=301]
+RewriteRule ^en/tools/etalab\.html$ https://sustainableit-tools.isit-europe.org/en/topics/references-guides.html [L,R=301]
+RewriteRule ^en/tools/ecodit\.html$ https://sustainableit-tools.isit-europe.org/en/topics/web-design.html [L,R=301]
+RewriteRule ^nl/tools/lowtus\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/bewustmaking-opleiding.html [L,R=301]
+RewriteRule ^nl/tools/arneo\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/meting-beoordeling.html [L,R=301]
+RewriteRule ^nl/tools/carbonviz-equiwatt\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/meting-beoordeling.html [L,R=301]
+RewriteRule ^nl/tools/ecoindex-cypress\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/meting-beoordeling.html [L,R=301]
+RewriteRule ^nl/tools/state-design-system\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/meting-beoordeling.html [L,R=301]
+RewriteRule ^nl/tools/digital-labor-code\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/referenties-gidsen.html [L,R=301]
+RewriteRule ^nl/tools/etalab\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/referenties-gidsen.html [L,R=301]
+RewriteRule ^nl/tools/ecodit\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/webdesign.html [L,R=301]
+RewriteRule ^de/tools/lowtus\.html$ https://sustainableit-tools.isit-europe.org/de/topics/sensibilisierung-schulung.html [L,R=301]
+RewriteRule ^de/tools/arneo\.html$ https://sustainableit-tools.isit-europe.org/de/topics/messung-bewertung.html [L,R=301]
+RewriteRule ^de/tools/carbonviz-equiwatt\.html$ https://sustainableit-tools.isit-europe.org/de/topics/messung-bewertung.html [L,R=301]
+RewriteRule ^de/tools/ecoindex-cypress\.html$ https://sustainableit-tools.isit-europe.org/de/topics/messung-bewertung.html [L,R=301]
+RewriteRule ^de/tools/state-design-system\.html$ https://sustainableit-tools.isit-europe.org/de/topics/messung-bewertung.html [L,R=301]
+RewriteRule ^de/tools/digital-labor-code\.html$ https://sustainableit-tools.isit-europe.org/de/topics/referenzen-leitfaden.html [L,R=301]
+RewriteRule ^de/tools/etalab\.html$ https://sustainableit-tools.isit-europe.org/de/topics/referenzen-leitfaden.html [L,R=301]
+RewriteRule ^de/tools/ecodit\.html$ https://sustainableit-tools.isit-europe.org/de/topics/webdesign.html [L,R=301]
 
 # ---------------------------------------------------- compression statique
 # Les .br et .gz sont produits une fois par tools/precompresser.py, au niveau
@@ -232,9 +276,11 @@ Options -Indexes
   Header set Permissions-Policy "accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=()"
   Header set Cross-Origin-Opener-Policy "same-origin"
   Header set Cross-Origin-Resource-Policy "same-site"
-  # analytic.institutnr.org:8443 = Matomo auto-hébergé par l'INR. Le port doit
-  # figurer explicitement, sinon le navigateur bloque le chargement du tracker.
-  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data: https://analytic.institutnr.org:8443; style-src 'self'; script-src 'self' https://analytic.institutnr.org:8443; connect-src 'self' https://analytic.institutnr.org:8443; font-src 'self'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
+  # analytic.institutnr.org = Matomo auto-hébergé par l'INR, sur le port 443.
+  # Beaucoup de réseaux d'entreprise bloquent le port 8443. On garde :8443 tant
+  # que le conteneur Tag Manager y envoie ses événements : un administrateur
+  # Matomo règle cette URL dans Tag Manager, hors de ce dépôt.
+  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data: https://analytic.institutnr.org https://analytic.institutnr.org:8443; style-src 'self'; script-src 'self' https://analytic.institutnr.org https://analytic.institutnr.org:8443; connect-src 'self' https://analytic.institutnr.org https://analytic.institutnr.org:8443; font-src 'self'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"
 </IfModule>
 
 # Le JSON doit être servi avec le bon type pour être compressé et mis en cache.

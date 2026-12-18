@@ -70,7 +70,7 @@
   // Compte les clics sortants : sur un annuaire, c'est la mesure qui compte.
   _paq.push(["enableLinkTracking"]);
 
-  var hote = "https://analytic.institutnr.org:8443/";
+  var hote = "https://analytic.institutnr.org/";
   _paq.push(["setTrackerUrl", hote + "matomo.php"]);
   _paq.push(["setSiteId", "16"]);
 
@@ -86,7 +86,7 @@
     var _mtm = window._mtm = window._mtm || [];
     _mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
     var d = document, g = d.createElement('script'), s = d.getElementsByTagName('script')[0];
-    g.async = true; g.src = 'https://analytic.institutnr.org:8443/js/container_6cIda3yV.js';
+    g.async = true; g.src = 'https://analytic.institutnr.org/js/container_6cIda3yV.js';
     s.parentNode.insertBefore(g, s);
   })();
 })();

@@ -69,7 +69,7 @@
   {
    "id": "carbontracker",
    "nom": "Carbontracker",
-   "description": "Carbontracker is a tool for monitoring and predicting the energy consumption and carbon footprint of learning models (AI)",
+   "description": "Carbontracker is an open source tool (MIT license) that tracks and predicts the energy consumption and carbon footprint of training deep learning models. It monitors the power use of Intel CPUs and NVIDIA GPUs and runs from the command line or embedded in Python code. It is described by Anthony et al. (2020).",
    "url": "https://github.com/saintslab/carbontracker",
    "theme": "AI",
    "domaine": "Back-end",
@@ -87,7 +87,7 @@
   {
    "id": "case-studies-on-ai-in-europe",
    "nom": "Case studies on AI in Europe",
-   "description": "Report on the environmental impacts of digital technology in Europe, with case studies covering AI, IoT and cloud services.",
+   "description": "Study \"Digital Technologies in Europe\" published on 7 December 2021 by the Greens/EFA group in the European Parliament. It uses life-cycle analysis to assess the environmental footprint of digital technologies and the ICT sector, and calls for environmental standards covering the full life cycle and for better data. It addresses EU policymakers and the wider public.",
    "url": "https://www.greens-efa.eu/fr/article/document/digital-technologies-in-europe-9542",
    "theme": "AI",
    "domaine": "",
@@ -162,7 +162,7 @@
   {
    "id": "ethics-guidelines-for-trustworthy-ai",
    "nom": "Ethics guidelines for trustworthy ai",
-   "description": "Ethical guidelines for trustworthy AI",
+   "description": "The Ethics Guidelines for Trustworthy AI are a report published on 8 April 2019 by the European Commission's High-Level Expert Group on AI. Trustworthy AI is lawful, ethical and robust. Seven requirements are set out, including human oversight, transparency and environmental well-being. The text is aimed at AI developers and deployers.",
    "url": "https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai",
    "theme": "AI",
    "domaine": "Reference",
@@ -263,7 +263,7 @@
   {
    "id": "green-ai",
    "nom": "Green-ai",
-   "description": "The Green AI Standard aims to develop a standard and raise awareness of best environmental practices in AI research and development",
+   "description": "Green AI is a public GitHub repository under the MIT license that aims to develop a standard and raise awareness of best environmental practices in AI. Its text recalls that training models is energy-intensive, citing Strubell et al. (2019). It recommends reporting training costs, sharing local compute, offsetting emissions and displaying repository badges.",
    "url": "https://github.com/daviddao/green-ai",
    "theme": "AI",
    "domaine": "Reference",
@@ -321,7 +321,7 @@
   {
    "id": "interpretable-machine-learning",
    "nom": "Interpretable machine learning",
-   "description": "A guide to understanding black box models.",
+   "description": "Interpretable Machine Learning is an online guide by Christoph Molnar on explaining machine learning models. It covers simple interpretable models such as decision trees, model-agnostic methods (LIME, Shapley values) and techniques for deep neural networks. Licensed CC BY-NC-SA 4.0, it is written for practitioners, data scientists, students and researchers.",
    "url": "https://christophm.github.io/interpretable-ml-book/",
    "theme": "AI",
    "domaine": "Back-end",
@@ -337,7 +337,7 @@
   {
    "id": "ml-co2-impact",
    "nom": "Ml co2 impact",
-   "description": "Calculation of the carbon impact, only for the specific use case of machine learning.",
+   "description": "ML CO2 Impact is an online calculator that estimates the carbon emissions of machine learning compute. Users enter hardware type, hours used, cloud provider, region, carbon efficiency and share of offsets bought. It returns emissions in kg CO2eq and a LaTeX template for reporting results in publications. It was created by Schmidt, Luccioni, Lacoste and Dandres.",
    "url": "https://mlco2.github.io/impact/",
    "theme": "AI",
    "domaine": "Back-end",
@@ -353,7 +353,7 @@
   {
    "id": "responsible-ai-course-academie-nr",
    "nom": "Responsible AI course (Académie NR)",
-   "description": "One-hour course on the ethical, environmental and governance stakes of artificial intelligence, from the INR's training academy.",
+   "description": "Free MOOC \"Responsible AI\" offered by Académie NR, an initiative of the Institut du Numérique Responsable (INR), on the ethical, environmental and governance challenges of artificial intelligence. It has six modules (M0 to M5): introduction, three thematic chapters, conclusion and a quiz leading to a certificate. It takes about one hour and is open to all, in French, English and Dutch.",
    "url": "https://www.academie-nr.org/mooc-ia/fr/index.html",
    "theme": "AI",
    "domaine": "",
@@ -443,7 +443,7 @@
   {
    "id": "access-score",
    "nom": "Access-Score",
-   "description": "Gives users of public digital spaces a simple, immediate reading of how accessible that space is, rather than a raw conformance percentage.",
+   "description": "Independent indicator of the accessibility quality of a digital space, scored out of 100: 60 points come from the average rate of an RGAA audit and up to 40 bonus points reward key criteria, mapped to an A to E scale. It applies to a whole digital space, not to a single page. Free to use.",
    "url": "https://access-score.org",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -458,7 +458,7 @@
   {
    "id": "accessconfig-a11y",
    "nom": "AccessConfig A11Y",
-   "description": "Lightweight open source style switcher that lets disabled visitors adapt a website to some of their own needs.",
+   "description": "Lightweight JavaScript component, published by Access42 under the MIT licence, that lets website visitors adjust how content is displayed: stronger or inverted contrast, line spacing, a dyslexia-friendly font, removal of text justification, and replacement of text images with plain text. It suits site owners who want to offer these settings. The licence requires crediting Access42.",
    "url": "https://accessconfig.a11y.fr",
    "theme": "Accessibility & inclusion",
    "domaine": "",
@@ -473,7 +473,7 @@
   {
    "id": "accessibility-checker",
    "nom": "Accessibility Checker",
-   "description": "Free website scan that identifies accessibility problems and returns precise instructions on how to fix each one. Enter a URL to start.",
+   "description": "Online website accessibility scanner published by AccessibilityChecker.org. It checks a site against WCAG 2.2 and related rules (ADA, EAA, Section 508, AODA) and returns instructions for fixing each issue. An optional AI-agent readiness check is available. The basic scan is free; the full platform starts with a 7-day free trial.",
    "url": "https://www.accessibilitychecker.org/",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -488,7 +488,7 @@
   {
    "id": "accessible-design-website",
    "nom": "Accessible Design website",
-   "description": "Resources for designing services that are useful and usable by everyone, including a practical checklist.",
+   "description": "French-language resource site for designing accessible, inclusive websites and apps. It offers an introduction to accessibility, a checklist for designers, a curated selection of articles and videos, and a monthly newsletter. It is aimed at designers and anyone building digital services meant to be usable by everyone.",
    "url": "https://design-accessible.fr/",
    "theme": "Accessibility & inclusion",
    "domaine": "",
@@ -526,7 +526,7 @@
   {
    "id": "accessible-dfa-font",
    "nom": "Accessible-DfA font",
-   "description": "Typeface designed for maximum legibility for everyone: high contrast, restrained shapes, wide letterforms and unambiguous characters.",
+   "description": "Accessible-DfA typeface, published by Orange under the SIL OFL licence and designed under Denis Chêne at Orange Labs in Grenoble. It aims for maximum legibility: high contrast, wide letterforms, clearly differentiated similar glyphs, reduced letter inversion, and reinforced punctuation and accents. TTF, WOFF and WOFF2 files. Useful for low-vision and dyslexic readers.",
    "url": "https://github.com/Orange-OpenSource/font-accessible-dfa",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -541,7 +541,7 @@
   {
    "id": "assistant-rgaa",
    "nom": "Assistant RGAA",
-   "description": "Browser extension for Firefox and Chrome exposing the full list of criteria and tests of the French RGAA accessibility framework, versions 3.0 through 4.1.",
+   "description": "Browser extension for Firefox and Chrome, maintained by Boscop and originally built for DINUM. It presents the complete list of criteria and tests of RGAA 3 and 4, with evaluation instructions for each test, highlighting of the elements concerned and a list of page changes. It is aimed at auditors and developers. MIT licence.",
    "url": "https://github.com/boscop-fr/assistant-rgaa/blob/main/README.md",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -560,7 +560,7 @@
   {
    "id": "axe-auditor",
    "nom": "axe Auditor",
-   "description": "Manual accessibility testing solution for accessibility specialists, with step-by-step guidance, tracking and report generation.",
+   "description": "Manual accessibility testing solution from Deque Systems, with guided steps, prioritised results, remediation libraries, audit trails, ACR/VPAT report creation and Jira sync. It also tests native mobile apps, desktop apps and PDFs. It is aimed at accessibility practitioners in agencies, companies and consultancies. Commercial product, demonstration on request.",
    "url": "https://www.deque.com/axe/auditor/",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -580,7 +580,7 @@
   {
    "id": "axe-devtools",
    "nom": "axe DevTools",
-   "description": "Automated and guided accessibility testing for component developers, front-end developers, native mobile developers and test engineers.",
+   "description": "Automated and guided accessibility testing suite for web and mobile, published by Deque Systems. It integrates with the IDE, the browser and CI/CD pipelines, and offers AI-driven guided tests and deduplicated reports. It is aimed at development teams and test engineers. Commercial product with free trials; axe-core and the Chrome extension are free.",
    "url": "https://www.deque.com/axe/devtools/",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -599,7 +599,7 @@
   {
    "id": "axe-monitor",
    "nom": "axe Monitor",
-   "description": "Enterprise-level analysis and reporting tool that assesses the accessibility of entire websites, including password-protected areas.",
+   "description": "Analysis and reporting tool from Deque Systems that assesses the accessibility of entire websites and PDFs, including password-protected areas. It offers cross-program visibility, prioritised fixes, Jira integration, WCAG or Section 508 reports and scheduled monitoring. It targets product leaders, agencies and development and QA teams. An API version is available.",
    "url": "https://www.deque.com/axe/monitor/",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -621,7 +621,7 @@
   {
    "id": "chrome-devtools-accessibility-tree",
    "nom": "Chrome DevTools — Accessibility tree",
-   "description": "Full accessibility tree inspection built into Chrome developer tools.",
+   "description": "Blog post from Chrome for Developers, written by Johan Bay, introducing the full accessibility tree view in Chrome DevTools. It explains how Chromium derives the tree from the DOM and how DevTools builds it lazily, keeps it live and hides ignored nodes. It is aimed at web developers who want to see their pages the way assistive technologies do.",
    "url": "https://developer.chrome.com/blog/full-accessibility-tree/",
    "theme": "Accessibility & inclusion",
    "domaine": "",
@@ -655,7 +655,7 @@
   {
    "id": "color-contrast-analyzer-cca",
    "nom": "Color contrast analyzer (cca)",
-   "description": "Color contrast checker",
+   "description": "Free, open source desktop application from Vispero (the company behind Freedom Scientific and TPGi) that checks colour contrast against WCAG 2.0, 2.1 and 2.2. It offers a screen eyedropper, AA and AAA pass or fail results, a colour blindness simulator, several colour input formats and copyable reports. Available for Windows and Mac, no account required.",
    "url": "https://vispero.com/lp/color-contrast-checker/",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -743,7 +743,7 @@
   {
    "id": "designgouv-toolkit",
    "nom": "DesignGouv toolkit",
-   "description": "Toolkit published by the French government design team: methods, templates and checklists for designing public digital services, including accessibility and eco-design guidance.",
+   "description": "The \"Outils\" page of DesignGouv, the French government design team, gathering in-house tools for the accessibility and design of websites and apps: a Diagnostic Flash, checklists for forms and PDFs, memos for developers and designers, the Ara audit tool, RGAA audit templates and testing with disabled users. It is aimed at designers, developers and public administration teams.",
    "url": "https://design.numerique.gouv.fr/outils/",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -761,7 +761,7 @@
   {
    "id": "digital-accessibility-awareness-posters-uk-government",
    "nom": "Digital accessibility awareness posters (UK Government)",
-   "description": "Do's and don'ts posters on designing for accessibility, published by the UK government and translated into more than a dozen languages.",
+   "description": "Posters from the UK Home Office, hosted on GitHub, giving general guidance on designing accessible services by access need: autism, deafness, dyslexia, motor impairment, low vision, screen reader use and anxiety. SVG and HTML formats, in British English and many translations. CC BY-NC-SA licence: non-commercial reuse with attribution.",
    "url": "https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts",
    "theme": "Accessibility & inclusion",
    "domaine": "",
@@ -776,7 +776,7 @@
   {
    "id": "european-accessibility-act",
    "nom": "European Accessibility Act",
-   "description": "Reference material on Directive (EU) 2019/882 covering digital accessibility requirements across the European Union.",
+   "description": "European Commission page on Directive (EU) 2019/882, the European Accessibility Act. It aims to improve the internal market for accessible products and services by removing barriers caused by differing national rules. It covers computers, smartphones, ATMs, banking services, e-books, e-commerce and passenger transport services. Member States had to transpose it into national law by June 2022.",
    "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en",
    "theme": "Accessibility & inclusion",
    "domaine": "",
@@ -791,7 +791,7 @@
   {
    "id": "experte-com-accessibility-test",
    "nom": "EXPERTE.com Accessibility Test",
-   "description": "Crawls a website and checks whether each subpage can be rendered correctly by screen readers, then reports what needs fixing.",
+   "description": "Online accessibility test from EXPERTE.com (EXPERTE.de GmbH, Freiburg). It crawls a website and checks whether each subpage renders correctly for screen readers, with 41 checks in 8 categories including navigation, ARIA, contrast and tables. It returns a technical score from 0 to 100 based on the open source Lighthouse tool.",
    "url": "https://www.experte.com/fr/accessibilite",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -806,7 +806,7 @@
   {
    "id": "mobile-accessibility",
    "nom": "Mobile accessibility",
-   "description": "Checklist for mobile accessibility",
+   "description": "Concise checklist from MDN Web Docs, translated into French by community contributors, on the accessibility of mobile apps. It covers colour contrast (WCAG 2.2 AA), visibility, touch selection, text alternatives, ARIA states, screen orientation, headings, landmarks and touch target size. It is aimed at mobile app developers.",
    "url": "https://developer.mozilla.org/fr/docs/Web/Accessibility/Guides/Mobile_accessibility_checklist",
    "theme": "Accessibility & inclusion",
    "domaine": "Reference",
@@ -824,7 +824,7 @@
   {
    "id": "one-click-accessibility",
    "nom": "One click accessibility",
-   "description": "WordPress Accessibility Plugin",
+   "description": "Ally, a free WordPress accessibility plugin published by Elementor. It includes a page scanner that detects WCAG 2.1 AA issues with guided fixes, a visitor-facing usability widget and an accessibility statement generator. Paid plans add advanced widget features and AI fixes that run on credits.",
    "url": "https://fr.wordpress.org/plugins/pojo-accessibility/",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -840,7 +840,7 @@
   {
    "id": "opendyslexic",
    "nom": "OpenDyslexic",
-   "description": "Typeface designed to counter common symptoms of dyslexia, with weighted letter bottoms that help keep characters from rotating.",
+   "description": "Typeface designed to counter some common symptoms of dyslexia, with weighted letter bottoms that help keep characters from appearing to rotate. Free to download from Itch.io. The SIL-OFL licence allows personal, professional, educational and commercial use, including books, e-readers, apps and websites.",
    "url": "https://opendyslexic.org",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -874,7 +874,7 @@
   {
    "id": "randoma11y-accessible-colour-pairs",
    "nom": "RandomA11y — accessible colour pairs",
-   "description": "Real-time colour playground offering millions of accessible colour combinations, each rated against contrast requirements.",
+   "description": "Real-time colour playground offering millions of accessible colour combinations, each rated against contrast requirements. RandomA11y presents itself as an endless collection of accessible colour pairs. It helps designers and developers choose readable text and background colours for interfaces and brand palettes that respect accessibility.",
    "url": "https://randoma11y.com/",
    "theme": "Accessibility & inclusion",
    "domaine": "",
@@ -889,7 +889,7 @@
   {
    "id": "rgaa",
    "nom": "Rgaa",
-   "description": "General framework for improving accessibility",
+   "description": "General framework for improving accessibility (RGAA), published by DINUM, the French interministerial digital directorate. It aims to make online services understandable and usable by people with disabilities. The presentation page comes with resources and tools to assess and improve the compliance of websites and digital services.",
    "url": "https://www.numerique.gouv.fr/offre-accompagnement/reference-accessibilite-rgaa/",
    "theme": "Accessibility & inclusion",
    "domaine": "",
@@ -941,7 +941,7 @@
   {
    "id": "the-a11y-project",
    "nom": "The A11Y Project",
-   "description": "Community-run collection of accessibility resources: checklists, articles and tooling, maintained in English.",
+   "description": "Resources page of The A11Y Project, listing software, books, blogs and online tools about digital accessibility. Entries are organised by media, tools, education, subject matter and groups, and include browser extensions, screen readers, courses and podcasts. It is aimed at designers, developers, testers and learners. Content is in English.",
    "url": "https://www.a11yproject.com/resources/",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -956,7 +956,7 @@
   {
    "id": "the-oaa-accessibility-game",
    "nom": "The OAA accessibility game",
-   "description": "Guided game that walks a team through making a digital service accessible, step by step.",
+   "description": "Online game from DesignGouv, the French government design team, that guides a team through making its digital service accessible in nine steps, from awareness and training to audits, corrections and ongoing maintenance. Each step gives an estimated time. It is aimed at public-sector teams: managers, designers and developers. Self-paced, in the browser.",
    "url": "https://design.numerique.gouv.fr/outils/jeu-de-oaa/",
    "theme": "Accessibility & inclusion",
    "domaine": "",
@@ -1010,7 +1010,7 @@
   {
    "id": "wah",
    "nom": "Wah",
-   "description": "WP Accessibility Helper: WordPress plugin that adds an accessibility toolbar (font size, contrast, readable fonts) and fixes common accessibility issues.",
+   "description": "WP Accessibility Helper, a free WordPress plugin published by Alex Volkov. It adds an accessibility toolbar with font resizing, contrast modes and a Lights Off mode, skip links and alt-text management for images, and fixes common accessibility issues. A free version and a paid PRO version exist.",
    "url": "https://fr.wordpress.org/plugins/wp-accessibility-helper/",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -1027,7 +1027,7 @@
   {
    "id": "wave-webaim",
    "nom": "Wave webaim",
-   "description": "Website accessibility assessment tool.",
+   "description": "WAVE is a suite of web accessibility evaluation tools published by WebAIM at Utah State University. It helps authors find WCAG errors while supporting human evaluation, with an online checker, browser extensions, a testing engine and AIM reports. A subscription API exists for larger-scale use.",
    "url": "https://wave.webaim.org/",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -1045,7 +1045,7 @@
   {
    "id": "webaccessibility",
    "nom": "Webaccessibility",
-   "description": "Test and API to assess the accessibility of an external or internal website",
+   "description": "Tools page of WebAccessibility.com, operated by Level Access, for testing the accessibility of external or internal websites. It offers the Continuum continuous-testing libraries (Java, JavaScript, Python, Ruby, C#), the Continuum Explorer browser extension, the Access Assistant toolbar, which can be tried for free, and an Accessible Color Picker.",
    "url": "https://www.webaccessibility.com/tools/",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -1061,7 +1061,7 @@
   {
    "id": "wp-accessibility",
    "nom": "Wp accessibility",
-   "description": "WP Accessibility: WordPress plugin that fixes common accessibility issues in themes, such as skip links, missing alt text and language attributes.",
+   "description": "WP Accessibility, a WordPress plugin published by Joe Dolson and active on more than 60,000 sites. It addresses common accessibility issues in themes and core: skip links, form labels, focus outlines, enforced alt text, colour contrast testing and long image descriptions.",
    "url": "https://fr.wordpress.org/plugins/wp-accessibility/",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -1078,7 +1078,7 @@
   {
    "id": "accessibility",
    "nom": "Accessibility",
-   "description": "A 1pm Mooc to help you promote access to the digital world for people with disabilities",
+   "description": "Free introductory MOOC on digital accessibility, published by Inria on FUN MOOC. It runs five weeks for about 13 hours of work and covers disability situations, accessibility standards for websites and software, and the design of inclusive digital systems. It is aimed at developers, designers, students, people with disabilities, carers and the general public, with no prerequisites.",
    "url": "https://www.fun-mooc.fr/fr/cours/accessibilite-numerique/",
    "theme": "Awareness & training",
    "domaine": "MOOC",
@@ -1116,7 +1116,7 @@
    "id": "apply-the-principles-of-green-it",
    "nom": "Apply the principles of green it",
    "description": "It is common to hear that digital technology is “green”, that is to say that it has little or no ecological impact, or even that it reduces the ecological impacts of the rest of our economy. . In this MOOC, these two ideas will be questioned. Indeed, digital technology has on the contrary real and growing ecological impacts: greenhouse gas emissions, pollution, production of toxic waste, etc. In addition, its ability to reduce the ecological impacts of the rest of our economy is questionable (rebound effect, planned obsolescence, etc.).",
-   "url": "https://openclassrooms.com/fr/courses/6227476-appliquez-les-principes-du-green-it-dans-votre-entreprise",
+   "url": "https://openclassrooms.edu/fr/courses/6227476-appliquez-les-principes-du-green-it-dans-votre-entreprise",
    "theme": "Awareness & training",
    "domaine": "MOOC",
    "type": "Documentation",
@@ -1132,7 +1132,7 @@
   {
    "id": "bon-pote",
    "nom": "Bon Pote",
-   "description": "French media outlet dedicated to dismantling the most common misconceptions about climate change, with sourced, referenced articles.",
+   "description": "Independent French media outlet, 100% funded by its readers, with no ads and no shareholders. It publishes investigations and articles on ecology, democracy and digital issues, plus tools (a Graphothèque of data and charts, Villes futures), printable infographics, thematic learning paths and a free weekly newsletter.",
    "url": "https://bonpote.com/",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1198,7 +1198,7 @@
   {
    "id": "denton-declaration",
    "nom": "Denton declaration",
-   "description": "Manifesto for open data",
+   "description": "The Denton Declaration is an open data manifesto drafted at a meeting held at the University of North Texas on 22 May 2012 by technologists, librarians, researchers and administrators. It sets out 13 principles favouring open access to research data, covering preservation, funding, metadata and the confidentiality of research subjects.",
    "url": "https://openaccess.unt.edu/denton-declaration",
    "theme": "Awareness & training",
    "domaine": "Reference",
@@ -1247,7 +1247,7 @@
   {
    "id": "digital-impacts",
    "nom": "Digital impacts",
-   "description": "Inria offers us a series of educational sheets to understand the impacts generated by digital technology",
+   "description": "Resource portal of the MOOC on the environmental impacts of digital technology, co-produced by ClassCode and Inria in 2021 for educators and the general public. It gathers 34 concept sheets in four parts: infrastructure and data centres, indicators, smartphone life cycles, sobriety and ecodesign, 5G. Content is released under CC-BY.",
    "url": "https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/index.html",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1366,7 +1366,7 @@
   {
    "id": "green-web-foundation",
    "nom": "Green web foundation",
-   "description": "This service informs you if the hosting of the DataCenter used for your website uses green energy",
+   "description": "Independent non-profit foundation based in Amsterdam and Berlin that tracks how much of the internet runs on green energy, aiming for a fossil-free internet by 2030. Its green web check shows whether a website runs on green hosting. It also publishes the Green Web Dataset with an API, CO2.js, carbon.txt and a hosting directory.",
    "url": "https://www.thegreenwebfoundation.org/",
    "theme": "Awareness & training",
    "domaine": "Back-end",
@@ -1384,7 +1384,7 @@
   {
    "id": "inclusive",
    "nom": "Inclusive",
-   "description": "Web application allowing you to search for gendered words so as to allow you to introduce gendered words within your editorial content",
+   "description": "Online French dictionary of inclusive writing referencing about 78,000 words. It suggests inclusive, non-gendered, non-binary or neutral alternatives, with settings for binary or non-binary forms, singular or plural, and the separator (middle dot, period or hyphen). A translation tool completes the service.",
    "url": "https://eninclusif.fr/",
    "theme": "Awareness & training",
    "domaine": "Contents",
@@ -1453,7 +1453,7 @@
   {
    "id": "learn-accessibility",
    "nom": "Learn accessibility",
-   "description": "To learn to understand the challenges and problems of accessibility",
+   "description": "English-language site titled \"Accessibility for everyone\" for learning about digital accessibility. The main menu covers visual accessibility, low vision and colour, physical and audio accessibility, and cognitive accessibility, plus a section on selling accessibility to others. The home page does not name the publisher.",
    "url": "https://www.learn-accessibility.org/index.html",
    "theme": "Awareness & training",
    "domaine": "Front-end",
@@ -1462,22 +1462,6 @@
    "cout": "Free",
    "tags": [
     "Accessibility"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "lowtus",
-   "nom": "Lowtus",
-   "description": "This tool / this site offers site rankings according to criteria of performance, SEO, security and good practices. Lowtus does not try to say which site is better than another; who has a good site and who has a bad site. Lowtus tests web pages, but does not present fine indicators that would allow a one-off quality improvement process to be initiated. Lowtus does not have a business model or profitability objective. Its objective is above all to present a different approach to control the quality of web pages. Lowtus is not versed in free, not necessarily out of discretion, but because the code remains very specific for the moment. We need to sit down the architecture to see how to eventually free some bricks from it.",
-   "url": "https://lowtus.fr/",
-   "theme": "Awareness & training",
-   "domaine": "Front-end",
-   "type": "Tool",
-   "profil": "Content creator / Intermediate",
-   "cout": "Free",
-   "tags": [
-    "SEO"
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
@@ -1500,7 +1484,7 @@
   {
    "id": "manifesto-for-an-ecological-awakening",
    "nom": "Manifesto for an ecological awakening",
-   "description": "Student initiative launched in 2018, gathering young graduates who commit to working only for employers compatible with ecological limits.",
+   "description": "Manifesto written by students and young graduates of the collective Pour un réveil écologique, launched in 2018. It argues that growth-based systems lead to environmental and human catastrophe, calls on companies, public authorities and associations to act, and invites signatories to change their lifestyle and career choices.",
    "url": "https://manifeste.pour-un-reveil-ecologique.org/fr",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1517,7 +1501,7 @@
   {
    "id": "master-class-green-it",
    "nom": "Master class green it",
-   "description": "Masterclass offered by Société Générale on its approaches to GreenIT",
+   "description": "Société Générale page presenting its Green IT training programme: a MOOC on responsible digital created with ISIT, in a full version (4.5 hours) or a short one (30 minutes), and four masterclasses on digital impacts, digital accessibility, Green IT architecture and ecodesign. Certification costs 20 euros for students and 50 euros for job seekers.",
    "url": "https://careers.societegenerale.com/green-it-program",
    "theme": "Awareness & training",
    "domaine": "MOOC",
@@ -1534,7 +1518,7 @@
   {
    "id": "periodic-table-of-scarcity",
    "nom": "Periodic table of scarcity",
-   "description": "Accessible rendering of the ninety elements that make up our world, how much of each is left, and which ones sit inside a smartphone.",
+   "description": "Periodic table from EuChemS, the European Chemical Society, in 2019, 2021, 2022 and 2023 editions, with free PDFs, notes, teacher materials and community translations. A colour code flags supply risk, elements from conflict zones and disrupted biogeochemical cycles. A smartphone contains about 30 elements, over half of which may give cause for concern.",
    "url": "https://www.euchems.eu/euchems-periodic-table/",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1552,7 +1536,7 @@
   {
    "id": "political-ecology-challenge-of-sustainability-for-democracies",
    "nom": "Political ecology: challenge of sustainability for democracies",
-   "description": "Course offered by the University of Lausane presented by Dominique Bourg and Grabriel Salerno",
+   "description": "French-language course from the University of Lausanne on Coursera, taught by Dominique Bourg and Gabriel Salerno. Four modules, about 11 hours, for beginners: history of political ecology, main schools of thought, links with sustainable development and degrowth, then how democracies struggle with long-term problems. A paid certificate gives access to graded materials.",
    "url": "https://www.coursera.org/learn/ecologie-politique",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1569,7 +1553,7 @@
   {
    "id": "principles-of-green-software",
    "nom": "Principles of green software",
-   "description": "The Green Software Principles are a set of basic (manifesto) principles needed to define, build and run sustainable software applications.",
+   "description": "Principles of Green Software Engineering site, gathering core principles to define, build and run sustainable software applications. Articles cover the carbon intensity of software, clean electricity for computing, the energy efficiency of microservices, building N-tier applications responsibly and measuring environmental impact. It targets software engineers and architects.",
    "url": "https://principles.green/",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1586,7 +1570,7 @@
   {
    "id": "principles-of-sustainable-software-engineering",
    "nom": "Principles of sustainable software engineering",
-   "description": "The principles of sustainable software engineering in the list of courses offered by Microsoft",
+   "description": "Introductory Microsoft Learn module in ten units for beginners (developers, architects, DevOps, data and AI engineers). It presents the six principles of sustainable software engineering: carbon efficiency, energy efficiency, carbon awareness, hardware efficiency, measurement and climate commitments. It ends with a knowledge check; general IT knowledge is required.",
    "url": "https://learn.microsoft.com/fr-fr/learn/modules/sustainable-software-engineering-overview/",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1655,7 +1639,7 @@
   {
    "id": "small-gestures-will-not-be-enough",
    "nom": "Small gestures will not be enough",
-   "description": "Interview series from Time for the Planet on why individual eco-gestures cannot substitute for structural change.",
+   "description": "Interview series from Team for the Planet on why individual eco-gestures cannot substitute for structural change.",
    "url": "https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1707,7 +1691,7 @@
   {
    "id": "sustainable-development-challenges-and-trajectories",
    "nom": "Sustainable development: challenges and trajectories",
-   "description": "This MOOC offers a reflection on sustainable development and awareness of its challenges from historical, environmental and socio-economic perspectives.",
+   "description": "MOOC from Université Laval, with the Institut EDS, on sustainable development from historical, environmental and socio-economic angles. The 2027 session runs eight weeks (3 to 4 hours a week) with seven modules in French: awareness of the concept, the nine planetary boundaries and paths to the future. Registered participants receive the digital textbook at no cost.",
    "url": "https://www.ulaval.ca/etudes/mooc-formation-en-ligne-ouverte-a-tous/developpement-durable-enjeux-et-trajectoires",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1724,7 +1708,7 @@
   {
    "id": "sustainable-it-academy",
    "nom": "Sustainable it academy",
-   "description": "The Sustainable Digital Awareness MOOC is a sustainable digital training program for everyone.",
+   "description": "Online learning platform of ISIT with four free MOOCs on the environmental, social and ethical impacts of digital technology: awareness (30 minutes), full course (4.5 hours, 14 modules), responsible design of a digital service (1.5 hours, French only) and responsible AI (1 hour). Content is released under CC BY-NC-ND 4.0.",
    "url": "https://www.academie-nr.org/",
    "theme": "Awareness & training",
    "domaine": "MOOC",
@@ -1761,7 +1745,7 @@
   {
    "id": "sustainable-it-course-full-programme-academie-nr",
    "nom": "Sustainable IT course — full programme (Académie NR)",
-   "description": "Eleven modules covering the fundamentals of sustainable IT: environmental, social, economic and geopolitical impacts, then concrete solutions. The INR academy's reference programme.",
+   "description": "Reference course of the ISIT academy (Académie NR): 14 modules, about 4.5 hours, open to everyone and free. It covers the environmental, social, economic and geopolitical impacts of digital technology, how to measure them, then concrete actions and service design. A knowledge certificate is available through a separate paid exam. CC BY-NC-ND 4.0; French, English and Dutch versions.",
    "url": "https://www.academie-nr.org/mooc-nr/fr/index.html",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1776,21 +1760,6 @@
    "lien_ok": "ok",
    "verifie_le": "2026-08-15",
    "ajoute_le": "2026"
-  },
-  {
-   "id": "team-for-the-planet-videos",
-   "nom": "Team for the Planet videos",
-   "description": "Interview series produced by Team for the Planet on climate solutions and the companies attempting them.",
-   "url": "https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1",
-   "theme": "Awareness & training",
-   "domaine": "",
-   "type": "Video",
-   "profil": "General public / Beginner",
-   "cout": "Free",
-   "tags": [],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15",
-   "ajoute_le": "2024"
   },
   {
    "id": "the-gdpr-workshop",
@@ -1830,7 +1799,7 @@
   {
    "id": "the-shift-project-decarbonising-the-french-economy",
    "nom": "The Shift Project: decarbonising the French economy",
-   "description": "The French Economy Transformation Plan, initiated by Jean-Marc Jancovici, proposing pragmatic decarbonisation paths sector by sector.",
+   "description": "Site of the French Economy Transformation Plan (PTEF) by The Shift Project, a French think tank working to free the economy from carbon constraints. The plan aims to cut emissions by 5% a year and covers 15 sectors. Each sector presents the current situation, proposed measures and an after-transformation scenario, with reports, summaries and infographics.",
    "url": "https://ilnousfautunplan.fr/",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1848,7 +1817,7 @@
   {
    "id": "thinkerview",
    "nom": "Thinkerview",
-   "description": "Long-form interview channel that stress-tests arguments and gives airtime to under-represented viewpoints, including on energy and resource limits.",
+   "description": "Independent group born on the internet that publishes long-form video interviews sorted by theme: geopolitics, finance, media, society and technology. It aims to test arguments, give airtime to less-covered viewpoints and explore the complexity of current issues. Run by volunteers and supported by viewer donations.",
    "url": "https://www.thinkerview.com/",
    "theme": "Awareness & training",
    "domaine": "",
@@ -1867,7 +1836,7 @@
   {
    "id": "alldup",
    "nom": "AllDup",
-   "description": "Software that locates and removes duplicate files across hard drives, matching on several properties rather than filename alone.",
+   "description": "Free Windows software (32 and 64-bit, Windows 7 to Windows 11 and Server) published by MTSD that locates and removes duplicate files on drives. Matching relies on name, extension, size or content, and it detects similar images and identical media files. A file manager lets users delete, copy, move or rename the duplicates.",
    "url": "https://alldup.de/en/alldup/download.php",
    "theme": "Data sobriety",
    "domaine": "",
@@ -1920,7 +1889,7 @@
   {
    "id": "handbrake-video-conversion-and-compression",
    "nom": "HandBrake — video conversion and compression",
-   "description": "Open source, GPL-licensed, multiplatform video transcoder for reducing the weight of video files before publication.",
+   "description": "HandBrake is a free and open source video transcoder developed by volunteers for Windows, macOS and Linux. It converts video from nearly any input format to modern, widely supported codecs, which reduces file weight before publication. The software is GPL-licensed, multiplatform and multithreaded.",
    "url": "https://handbrake.fr/",
    "theme": "Data sobriety",
    "domaine": "",
@@ -2102,7 +2071,7 @@
   {
    "id": "energy-assessment-questionnaire-green-it-switzerland",
    "nom": "Energy assessment questionnaire (Green IT Switzerland)",
-   "description": "Self-assessment questionnaire measuring how far a data centre meets energy efficiency best practice, and where the remaining gaps are.",
+   "description": "Online questionnaire published by Green IT Switzerland, a Swiss platform for exchange, tools and knowledge on green IT. It lets data center operators determine to what extent their facility meets best practices in energy efficiency and identify where room for improvement lies. ISIT lists it among assessment tools for data centers.",
    "url": "https://greenit-switzerland.ch/de/evaluation-cc/?lang=fr",
    "theme": "Energy & resource management",
    "domaine": "",
@@ -2123,7 +2092,7 @@
   {
    "id": "energy-languages",
    "nom": "Energy languages",
-   "description": "Used to assess energy consumption according to programming languages.",
+   "description": "GitHub repository of the GreenSoftwareLab to compare the energy consumption of programming languages. It contains 10 benchmarks implemented in 28 languages, taken from the Computer Language Benchmarks Game, with tools to compile, run and measure. Energy is measured through RAPL (PKG, CPU, GPU, DRAM) in joules, along with execution time and peak memory. It accompanies a scientific paper.",
    "url": "https://github.com/greensoftwarelab/Energy-Languages",
    "theme": "Energy & resource management",
    "domaine": "Back-end",
@@ -2160,7 +2129,7 @@
   {
    "id": "energy-meter-logger",
    "nom": "Energy meter logger",
-   "description": "Records energy data on a Raspberry Pi and allows you to plot graphs of your energy consumption.",
+   "description": "Open-source project under the MIT licence that records energy meter data on a Raspberry Pi and plots graphs of consumption. The hardware is a Raspberry Pi 3 with an RS485 converter, connected to a Modbus meter such as the Eastron SDM120 or SDM630. Python and Minimalmodbus read the measurements, InfluxDB stores them and Grafana displays them.",
    "url": "https://github.com/samuelphy/energy-meter-logger",
    "theme": "Energy & resource management",
    "domaine": "Back-end",
@@ -2176,7 +2145,7 @@
   {
    "id": "energy-smells-for-android",
    "nom": "Energy smells for android",
-   "description": "Catalog of code smells dedicated to energy for Android apps",
+   "description": "Catalogue of 42 energy code smells specific to Android apps, written by Olivier Le Goaer and hosted at the University of Pau. These defects can be detected by static analysis and, where possible, corrected automatically. They are grouped into categories such as leakage, bottlenecks, sobriety, idleness and power. Each entry gives a Java-based technical description and the optimised practice to adopt.",
    "url": "https://olegoaer.perso.univ-pau.fr/android-energy-smells/",
    "theme": "Energy & resource management",
    "domaine": "Front-end",
@@ -2192,7 +2161,7 @@
   {
    "id": "energy-use-calculator",
    "nom": "Energy Use Calculator",
-   "description": "Estimates the electricity consumption of everyday electronic equipment, from a laptop to a fridge, and converts it into a running cost.",
+   "description": "Calculator from EnergyUseCalculator.com that estimates the electricity use and running cost of equipment, here a Wi-Fi router. It asks for hours of use per day, average power in watts and the price per kilowatt-hour. It shows the cost per hour, day, month and year, along with the kWh used per day.",
    "url": "https://energyusecalculator.com/electricity_wifirouter.htm",
    "theme": "Energy & resource management",
    "domaine": "Front-end",
@@ -2257,7 +2226,7 @@
   {
    "id": "greenspector",
    "nom": "Greenspector",
-   "description": "GreenSpector offers a tool for evaluating the effectiveness of a website on a mobile device; speed and impact on battery are taken into account",
+   "description": "Greenspector offers Greenspector Studio, a SaaS platform that tests Android, iOS and web apps on real devices under chosen conditions such as device age or network. It measures battery consumption, performance, an eco-score and environmental impact. Aimed at development and QA teams, with API and CI/CD integration. The company also offers eco-design consulting.",
    "url": "https://greenspector.com/",
    "theme": "Energy & resource management",
    "domaine": "Front-end",
@@ -2275,7 +2244,7 @@
   {
    "id": "imageresizer",
    "nom": "ImageResizer",
-   "description": "Bulk image resizer: pick a target size and process a whole batch at once before publishing.",
+   "description": "ImageResizer is a free online service for resizing images, with no installation, no sign-up and no watermark. It lets users pick a target size and process a batch of images at once before publishing. Files travel over an encrypted SSL connection and are deleted automatically within 6 hours.",
    "url": "https://imageresizer.com/fr",
    "theme": "Energy & resource management",
    "domaine": "Front-end",
@@ -2342,7 +2311,7 @@
   {
    "id": "low-web",
    "nom": "Low web",
-   "description": "Extension that helps you reduce energy consumption and the carbon footprint of your internet browsing.",
+   "description": "Low-web is an extension for Chromium-based browsers and Firefox, under the GNU GPLv3 licence, that reduces the energy use and emissions of browsing by limiting transferred data. It lowers video quality, replaces embedded videos with previews that play on click, freezes animated GIFs, blocks avatars and social embeds and sends the Save-data header. Fonts and CSS animations can optionally be blocked.",
    "url": "https://github.com/vicocotea/low-web-extension",
    "theme": "Energy & resource management",
    "domaine": "Front-end",
@@ -2373,7 +2342,7 @@
   {
    "id": "open-sustainable-technology",
    "nom": "Open sustainable technology",
-   "description": "List of open technology projects supporting a stable climate, energy supply and vital natural resources",
+   "description": "Open Sustainable Technology is an online directory of open source projects on climate, sustainable energy, biodiversity and natural resources. Published by the protontypes project on GitHub, it sorts projects into categories with links to their repositories and adds analytics, educational resources and a blog. It is a verified Digital Public Good for developers, researchers and practitioners.",
    "url": "https://opensustain.tech",
    "theme": "Energy & resource management",
    "domaine": "Reference",
@@ -2390,7 +2359,7 @@
   {
    "id": "photographs-the-lithium-industry",
    "nom": "Photographs: the lithium industry",
-   "description": "Aerial photographs of the Salar de Atacama and the SQM and Albemarle lithium evaporation ponds, showing the physical footprint of battery supply.",
+   "description": "The Lithium Series I is a series of 14 aerial photographs taken in Chile in 2021 by Tom Hegen and offered as fine art prints. It shows the Salar de Atacama salt flats, where mining of lithium for batteries and electric vehicles is reshaping the landscape. The world's largest lithium evaporation production site is visible from space.",
    "url": "https://www.tomhegen.com/collections/the-lithium-series-i",
    "theme": "Energy & resource management",
    "domaine": "",
@@ -2405,7 +2374,7 @@
   {
    "id": "send",
    "nom": "Send",
-   "description": "Tools for calculating energy savings.",
+   "description": "OpenDSM, formerly OpenEEmeter (the eemeter package), is an open-source Python library under the Apache 2.0 licence that measures the impact of demand-side energy programs. It fits models to historical consumption, then builds a counterfactual prediction compared with observed usage after the intervention: daily, billing, hourly and demand response models.",
    "url": "https://github.com/opendsm/opendsm",
    "theme": "Energy & resource management",
    "domaine": "Back-end",
@@ -2421,7 +2390,7 @@
   {
    "id": "shortpixel",
    "nom": "ShortPixel",
-   "description": "Compresses images, up to twenty at a time, and analyses a website for oversized assets.",
+   "description": "ShortPixel is an image compression service offered as online tools and WordPress plugins. It reduces the size of JPG, PNG, GIF and PDF files, converts them to WebP and AVIF and accepts HEIC uploads. It aims to speed up websites and targets site owners, WordPress users, online sellers, photographers and developers.",
    "url": "https://shortpixel.com/",
    "theme": "Energy & resource management",
    "domaine": "Front-end",
@@ -2436,7 +2405,7 @@
   {
    "id": "swiss-transfer",
    "nom": "Swiss transfer",
-   "description": "SwissTransfer is a secure and simple way to share files, up to 50GB, securely in the world and without registration.",
+   "description": "SwissTransfer is a free Infomaniak service for sending files of up to 50 GB per transfer, with no account required. Free transfers stay available for up to 30 days, after which files are deleted automatically. Data is stored exclusively in Infomaniak data centers in Switzerland. A 60-day retention is available in the paid Enterprise offer.",
    "url": "https://www.swisstransfer.com/fr",
    "theme": "Energy & resource management",
    "domaine": "",
@@ -2504,7 +2473,7 @@
   {
    "id": "opidor",
    "nom": "Opidor",
-   "description": "OPIDoR supports you through the development and implementation of data and software management plans",
+   "description": "DMP OPIDoR is an online service, with support, for drafting and putting into practice data, software and other management plans. Users create a plan and organize data management in line with the practices of their community. Technical support is provided. The service is intended for research teams.",
    "url": "https://dmp.opidor.fr",
    "theme": "Innovation & research",
    "domaine": "",
@@ -2523,7 +2492,7 @@
   {
    "id": "rgaa-audit-kit",
    "nom": "RGAA audit kit",
-   "description": "Starter kit for running an audit against the French RGAA accessibility framework.",
+   "description": "The RGAA (general accessibility improvement framework), published by the French DINUM, is the French digital accessibility standard. Version 4.1.2 covers the legal obligations and a technical method of 106 criteria with their tests, downloadable as ODT and PDF. Version 5 is being drafted, with publication planned for the end of 2026.",
    "url": "https://accessibilite.numerique.gouv.fr",
    "theme": "Innovation & research",
    "domaine": "Front-end",
@@ -2553,7 +2522,7 @@
   {
    "id": "editorial-sobriety-framework",
    "nom": "Editorial sobriety framework",
-   "description": "Explains editorial sobriety through its four pillars, and what writing less and better brings to both audiences and the organisation.",
+   "description": "Page from Cyclop Éditorial presenting editorial sobriety, a communication approach that aims for fewer, better targeted contents in the face of information overload. It rests on four pillars, including authenticity and sincerity, useful contents and clarity. The site also offers a guide, a compliance framework, an audit and training.",
    "url": "https://www.sobriete-editoriale.fr/ressources-sobriete-editoriale/comprendre-la-sobriete-editoriale/",
    "theme": "Marketing & communication",
    "domaine": "",
@@ -2568,7 +2537,7 @@
   {
    "id": "how-reliable-are-the-numbers",
    "nom": "How reliable are the numbers?",
-   "description": "Module from the INRIA course examining how much confidence to place in published environmental figures for digital technology.",
+   "description": "Concept sheet 1.3.4 \"How reliable are the numbers?\" from the MOOC on environmental impacts of digital technology, produced in 2021 by Françoise Berthoud (GRICAD, CNRS), a ClassCode and Inria coproduction under CC BY. It explains how to judge the reliability of impact figures: methodology, uncertainties, transparency, with three examples and the notion of orders of magnitude.",
    "url": "https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/Partie1/FichesConcept/FC1.3.4-FiabiliteResulatsChiffres-MoocImpactNum.html",
    "theme": "Marketing & communication",
    "domaine": "",
@@ -2598,7 +2567,7 @@
   {
    "id": "responsible-digital-marketing-framework",
    "nom": "Responsible digital marketing framework",
-   "description": "Manifesto and framework for embedding responsible practice in marketing teams, setting standards that respect users and their attention.",
+   "description": "Responsible Digital Marketing project: a framework of more than 200 digital marketing best practices, grouped by lever families and published in beta since June 2023, plus a values manifesto that can be signed personally. It aims to embed sober, inclusive and ethical practices in marketing teams and to prevent greenwashing.",
    "url": "https://marketingdigitalresponsable.org/",
    "theme": "Marketing & communication",
    "domaine": "",
@@ -2613,7 +2582,7 @@
   {
    "id": "responsible-influencer-certificate",
    "nom": "Responsible influencer certificate",
-   "description": "Certification for influencers, content creators and brand ambassadors who want to protect their communities, covering advertising transparency and responsible promotion.",
+   "description": "Responsible Commercial Influence Certificate from the ARPP, for influencers, content creators and ambassadors who want to practice ethical communication. Version 2.0, launched on 14 April 2025, includes a \"Good influence\" section on greenwashing, climate change and inclusion. It is obtained after an eligibility review and a final exam, with a fee schedule.",
    "url": "https://www.arpp.org/influence-responsable/",
    "theme": "Marketing & communication",
    "domaine": "",
@@ -2628,7 +2597,7 @@
   {
    "id": "sustainable-it-kit-communicating-your-approach-anct",
    "nom": "Sustainable IT kit — communicating your approach (ANCT)",
-   "description": "Communication kit for local authorities that want to publicise their sustainable IT approach, internally and to residents, without slipping into greenwashing.",
+   "description": "Communication kit from the ANCT, in PPT and PDF formats, to help local authorities publicize their responsible digital approach. It contains a methodological kit and examples of communications from the authorities supported in the first wave. Published on 21 March 2024 and updated on 18 July 2024, it is freely available under the Etalab 2.0 licence.",
    "url": "https://lesbases.anct.gouv.fr/ressources/kit-nr-communiquer-autour-de-sa-demarche-numerique-responsable",
    "theme": "Marketing & communication",
    "domaine": "",
@@ -2647,7 +2616,7 @@
   {
    "id": "white-papers-on-responsible-communication",
    "nom": "White papers on responsible communication",
-   "description": "Barometer of communication professions, running since 2013, tracking how responsible practices are actually adopted by communication teams.",
+   "description": "Page of the publisher Sup' de com on Les Livres Blancs, listing six white papers in PDF. Three of them, \"Pour une communication plus responsable\" (volumes 1, 2 and 3, 25 to 38 pages), deal with responsible communication. The others cover the communication professions barometer, shared values in companies and sponsorship.",
    "url": "https://leslivresblancs.fr/editeur/sup-de-com",
    "theme": "Marketing & communication",
    "domaine": "",
@@ -2662,7 +2631,7 @@
   {
    "id": "42u",
    "nom": "42u",
-   "description": "Data Center Performance Measurement",
+   "description": "2009 article published by 42U, a data center equipment vendor, on measuring data center performance. It covers Power Usage Effectiveness (PUE) and Datacenter Efficiency (DCiE), equipment uptime targets, Uptime Institute and Syska Hennessy facility classifications, and environmental monitoring. It is written for IT managers and data center managers.",
    "url": "https://www.42u.com/measuring-datacenter-performance.htm",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -2679,7 +2648,7 @@
   {
    "id": "agaro",
    "nom": "Agaro",
-   "description": "Agaro is a solution running on ServiceNow to help you measure and reduce your carbon impact and your electronic waste",
+   "description": "Aguaro is a sustainable IT and responsible AI module built natively on ServiceNow. It measures the environmental footprint of IT assets, cloud services, AI tools, data centers, networks, buildings and transport, and links those impacts to cost savings. It targets CIOs, sustainability managers, IT project and application managers, and ServiceNow partners.",
    "url": "https://www.aguaro.io/fr/",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -2697,7 +2666,7 @@
   {
    "id": "air-e-lca",
    "nom": "Air.e lca",
-   "description": "Air.e is an LCA tool (paid software)",
+   "description": "Air.e LCA is professional life cycle assessment (LCA) software published by Solid Forest. It calculates and reports the environmental impacts of products, services and organisations using international methodologies and reference databases such as ecoinvent. It runs locally or in the cloud and supports ISO 14040, ISO 14044, EN 15804 and ISO 14067 reporting.",
    "url": "https://www.solidforest.com/",
    "theme": "Measurement & assessment",
    "domaine": "",
@@ -2729,27 +2698,9 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "arneo",
-   "nom": "Arneo",
-   "description": "Offers an environmental scan of your website.",
-   "url": "https://arneo.io/fr/ecoconception-allier-performance-frugalite",
-   "theme": "Measurement & assessment",
-   "domaine": "Front-end",
-   "type": "Tool",
-   "profil": "IT professional / Expert",
-   "cout": "",
-   "tags": [
-    "Footprint",
-    "Measurement",
-    "Web"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "aro",
    "nom": "Aro",
-   "description": "Application Resource Optimizer (ARO) is a diagnostic tool for analyzing the performance of mobile web applications, developed by AT&T.",
+   "description": "ARO (Application Resource Optimizer) is AT&T's open source diagnostic tool for mobile application performance. Its Data Collector captures device traffic into trace files, and its Data Analyzer evaluates them against best practices to reduce resource use, battery drain and network impact. Licensed under Apache 2.0; the repository says the code lives on as Video Optimizer.",
    "url": "https://github.com/attdevsupport/ARO",
    "theme": "Measurement & assessment",
    "domaine": "Front-end",
@@ -2823,7 +2774,7 @@
   {
    "id": "boavizta-environmental-footprint-dataset",
    "nom": "Boavizta environmental footprint dataset",
-   "description": "Open dataset for measuring the environmental impacts of digital technology, covering manufacturing as well as the electricity consumed in delivering a service.",
+   "description": "Open dataset by Boavizta on the environmental footprint of IT equipment (workplace devices, data centre equipment), published on GitHub as CSV files in French and English versions. It comes mainly from manufacturers' product carbon footprint reports and Boavizta analyses. It gives orders of magnitude, not precise assessments. Licences ODbL 1.0 and DbCL 1.0.",
    "url": "https://github.com/Boavizta/environmental-footprint-data",
    "theme": "Measurement & assessment",
    "domaine": "Référence",
@@ -2840,7 +2791,7 @@
   {
    "id": "boavizta-server-manufacturing-footprint",
    "nom": "Boavizta — server manufacturing footprint",
-   "description": "Study proposing how to assess the footprint of manufacturing a server, going beyond greenhouse gas emissions alone.",
+   "description": "Blog post from Boavizta, a French non-profit association, published on 5 May 2022 to present its open source REST API for assessing the impacts of digital equipment, first for AWS. It estimates global warming potential, abiotic resource depletion and primary energy for server manufacturing and use, going beyond greenhouse gases alone.",
    "url": "https://boavizta.org/blog/boavizta-api-automated-evaluation-of-ict-impacts-on-the-environment",
    "theme": "Measurement & assessment",
    "domaine": "",
@@ -2877,7 +2828,7 @@
   {
    "id": "carbon-footprint-web-page",
    "nom": "Carbon footprint web page",
-   "description": "Estimate the carbon footprint of your web page",
+   "description": "Website Carbon badge, an embeddable widget published by Wholegrain Digital as part of the Website Carbon Calculator. It estimates and displays the CO2 emissions of each page of a website, directly in its footer. Installation takes two lines of HTML, with a dark theme option. The source code is open and hosted on GitLab. Results are cached for up to a day.",
    "url": "https://www.websitecarbon.com/badge/",
    "theme": "Measurement & assessment",
    "domaine": "Front-end",
@@ -2895,7 +2846,7 @@
   {
    "id": "carbonalyser",
    "nom": "Carbonalyser",
-   "description": "Browser extension visualising the electricity consumption and greenhouse gas emissions associated with your own web browsing, to make an abstract impact concrete.",
+   "description": "Carbonalyser is a Firefox browser extension published by The Shift Project, with a companion Android app developed by Orange Labs. It estimates the electricity consumption and greenhouse gas emissions linked to web browsing, based on the data transferred. It is an awareness tool, not an audit; the source code is public on GitHub.",
    "url": "https://theshiftproject.org/publications/carbonalyser/",
    "theme": "Measurement & assessment",
    "domaine": "",
@@ -2910,7 +2861,7 @@
   {
    "id": "carbone-4-doing-your-part",
    "nom": "Carbone 4: Doing your part",
-   "description": "Publication from Carbone 4, a consultancy supporting decarbonisation and climate adaptation, quantifying the real impact individual action can and cannot achieve.",
+   "description": "Publication \"Faire sa part ?\" by the consultancy Carbone 4, released in June 2019 and written by Alexia Soyeux with Jean-Marc Jancovici, Alain Grandjean and Alexandre Joly. It estimates the average French carbon footprint at 10.8 tCO2e per person in 2017 and assesses how much individual action can cut, the rest depending on the state and companies.",
    "url": "https://carbone4.com/fr/publication-faire-sa-part",
    "theme": "Measurement & assessment",
    "domaine": "Urgence Climatique",
@@ -2940,21 +2891,6 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "carbonviz-equiwatt",
-   "nom": "CarbonViz / Equiwatt",
-   "description": "Explores the hidden side of online activity in real time. Built by Equiwatt, Lausanne.",
-   "url": "https://www.equiwatt-lausanne.ch/challenge-numerique-inscription/?",
-   "theme": "Measurement & assessment",
-   "domaine": "",
-   "type": "Tool",
-   "profil": "General public / Beginner",
-   "cout": "Free",
-   "tags": [],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15",
-   "ajoute_le": "2024"
   },
   {
    "id": "cloud-carbon-footprint",
@@ -3000,7 +2936,7 @@
    "id": "cloud-jewels",
    "nom": "Cloud jewels",
    "description": "Methodology for carrying out the estimate in KWh in the Cloud",
-   "url": "https://codeascraft.com/2020/04/23/cloud-jewels-estimating-kwh-in-the-cloud/",
+   "url": "https://www.etsy.com/codeascraft/cloud-jewels-estimating-kwh-in-the-cloud/",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
    "type": "Guide / Framework",
@@ -3017,7 +2953,7 @@
   {
    "id": "co2-digital-calculator",
    "nom": "CO2 Digital Calculator",
-   "description": "Calculator built by Decathlon to make professional digital impact easy to estimate, and to shed light on the effects of digital overconsumption at work.",
+   "description": "Web calculator (HTML, CSS, JavaScript) created by Decathlon to estimate the CO2 impact of a person's professional digital use. It applies emission factors from ADEME and GreenIT.fr and compares the results with everyday activities such as commuting and air travel. Source code under the Apache 2.0 licence on GitHub.",
    "url": "https://github.com/julienGONTIER/CO2DigitalDalculator",
    "theme": "Measurement & assessment",
    "domaine": "",
@@ -3055,7 +2991,7 @@
   {
    "id": "co2scope",
    "nom": "CO2Scope",
-   "description": "Monitors the CO₂ emissions of IT services in real time, based on the actual consumption of virtual machines and servers.",
+   "description": "CO2 Scope is a platform published by EasyVirt, a company based in Nantes, that measures the environmental impact of hybrid virtualised and physical IT infrastructures, on-premise and in the cloud. It provides real-time measurement, footprint analysis, optimisation and reporting under a FinOps/GreenOps approach, with dashboards for technical teams and managers.",
    "url": "https://www.easyvirt.com/",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3070,7 +3006,7 @@
   {
    "id": "code-carbon",
    "nom": "Code carbon",
-   "description": "Estimate and monitor carbon emissions from the calculation, quantify and analyze their impact.Allows you to calculate and reduce CO2 emissions from your IT",
+   "description": "CodeCarbon is an open source Python package, usable from code or the command line, that estimates the emissions of local computing. It estimates the electricity used by the CPU, GPU and RAM and applies the carbon intensity of the region where the work runs. It does not model disk I/O, networking, displays or cooling. MIT licence, maintained by mlco2.",
    "url": "https://github.com/mlco2/codecarbon",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3086,7 +3022,7 @@
   {
    "id": "cookieviz",
    "nom": "Cookieviz",
-   "description": "Cookieviz is a dataviz tool offered by the CNIL which allows you to monitor in real time the tracking of your navigation",
+   "description": "Cookieviz is a free, open source data visualisation tool developed since 2013 by the CNIL's digital innovation lab (LINC) for Windows, Linux and Mac. It shows in real time how cookies and other trackers are used during your own browsing and identifies each actor with access to the data, as histograms, Voronoi diagrams or graphs. The project is no longer maintained since version 2.3 of June 2022.",
    "url": "https://linc.cnil.fr/cookieviz-une-dataviz-en-temps-reel-du-tracking-de-votre-navigation",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3104,7 +3040,7 @@
   {
    "id": "data-centre-kpis",
    "nom": "Data centre KPIs",
-   "description": "Energy and environmental performance indicators for data centres, and how to interpret them.",
+   "description": "White paper by Alliance Green IT, written with France Datacenter and Gimélec, on energy and environmental performance indicators for data centres. It is organised in chapters (energy, water, end of life, greenhouse gases, resources, life cycle) and proposes a method for building a data centre's environmental health record. A PDF is available for download.",
    "url": "https://alliancegreenit.org/les-kpi-des-datacenters",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3139,7 +3075,7 @@
   {
    "id": "diff-jjoules",
    "nom": "Diff-JJoules",
-   "description": "Open source tool from Davidson Consulting measuring the impact of individual commits on a program's energy consumption, and failing the build when consumption regresses.",
+   "description": "Diff-JJoules is a continuous integration tool from Davidson Consulting, open source under GPL-3.0, that measures how each commit affects a program's energy consumption and breaks the build when it detects an energy regression. Written in Java (Java 8 and Maven 3), it runs as a Maven plugin with TLPC-sensor.",
    "url": "https://github.com/davidson-consulting/diff-jjoules",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3156,7 +3092,7 @@
   {
    "id": "digital-carbon-footprint",
    "nom": "Digital Carbon Footprint",
-   "description": "Simple, playful and customisable digital footprint calculator: click each element to set the usage parameters that match your own situation.",
+   "description": "Digital carbon footprint calculator by Jens Gröger, a private project based on his work at the Öko-Institut. Users select or drag products and services (average or intensive digital use, video streaming, home office) and get the resulting CO2 footprint. Data come from the Öko-Institut's 2020 study and the Umweltbundesamt's 2021 Green Cloud Computing study.",
    "url": "https://www.digitalcarbonfootprint.eu/",
    "theme": "Measurement & assessment",
    "domaine": "",
@@ -3187,7 +3123,7 @@
   {
    "id": "ecocode-javascript",
    "nom": "ecoCode JavaScript",
-   "description": "Static analysis rules for reducing the environmental footprint of JavaScript and TypeScript programs, from the Green Code Initiative.",
+   "description": "Creedengo JavaScript (formerly EcoCode JavaScript) is a static analyser from the Green Code Initiative that flags JavaScript and TypeScript code structures with potential ecological impact. Rules cover JavaScript, TypeScript, NestJS, React, React Native/Expo and Vue. It comes as a SonarQube plugin and as a standalone ESLint plugin on npm, under GPL-3.0.",
    "url": "https://github.com/green-code-initiative/creedengo-javascript",
    "theme": "Measurement & assessment",
    "domaine": "",
@@ -3255,21 +3191,6 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "ecoindex-cypress",
-   "nom": "EcoIndex Cypress",
-   "description": "Cypress plugin measuring a page's EcoIndex during automated tests, so the environmental score becomes an acceptance criterion like any functional test.",
-   "url": "https://github.com/EmmanuelDemey/eco-index-audit",
-   "theme": "Measurement & assessment",
-   "domaine": "",
-   "type": "Tool",
-   "profil": "",
-   "cout": "Free",
-   "tags": [],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15",
-   "ajoute_le": "2024"
-  },
-  {
    "id": "ecosonar",
    "nom": "EcoSonar",
    "description": "SonarQube plugin adding eco-design and accessibility to existing code quality analysis: EcoIndex, Lighthouse and green rules appear in the same dashboard as technical debt. Maintained by the Green Code Initiative.",
@@ -3307,7 +3228,7 @@
   {
    "id": "energy-efficiency-across-programming-languages",
    "nom": "Energy efficiency across programming languages",
-   "description": "Reference document presenting the potential impact of the choice of language on the environmental footprints of a digital service",
+   "description": "Research paper by Rui Pereira and colleagues from HASLab/INESC TEC (Universidade do Minho), NOVA LINCS and the University of Coimbra. It studies the runtime, memory usage and energy consumption of twenty-seven programming languages, using ten programming problems. It relates speed, memory and energy, and supports the choice of a language when energy efficiency matters.",
    "url": "https://greenlab.di.uminho.pt/wp-content/uploads/2017/09/paperSLE.pdf",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3325,7 +3246,7 @@
   {
    "id": "energy-profiler",
    "nom": "Energy profiler",
-   "description": "Energy Profiler helps you find where your application is using more energy than needed",
+   "description": "Power Profiler in Android Studio, published by Google, which shows a device's power consumption per subsystem (CPU, GPU, display, Wi-Fi, cellular, GPS, memory). It reads data from the ODPM monitor, available on Pixel 6 and later running Android 10 or higher. Developers use it to compare the consumption of different implementations of a feature in their app.",
    "url": "https://developer.android.com/studio/profile/power-profiler",
    "theme": "Measurement & assessment",
    "domaine": "Front-end",
@@ -3358,7 +3279,7 @@
   {
    "id": "ethereum-nft-activity",
    "nom": "Ethereum-nft-activity",
-   "description": "How much energy does it take to power popular CryptoArt platforms backed by Ethereum? And what emissions are associated with this energy consumption?",
+   "description": "GitHub repository by Kyle McDonald, under MIT licence, that estimates the energy use and emissions of Ethereum-based CryptoArt platforms (Art Blocks, Foundation, OpenSea, Rarible, SuperRare, Zora and others). Scripts pull transaction fees from Etherscan and relate them to the network's daily emissions. Results are published as CSV, JSON and TSV files.",
    "url": "https://github.com/kylemcdonald/ethereum-nft-activity",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3448,7 +3369,7 @@
   {
    "id": "google-cloud-carbon-footprint",
    "nom": "Google Cloud Carbon Footprint",
-   "description": "Google Cloud customers get an environmental impact category in Active Assist Recommender, to measure and help reduce the IT impact of their workloads.",
+   "description": "Google Cloud blog post (October 2021) presenting Carbon Footprint, a free Cloud Console tool that reports emissions from the electricity used, by project, product and region. It also introduces a sustainability category in Active Assist Recommender, which estimates carbon savings from deleting unused projects. It targets IT teams and sustainability reporting teams.",
    "url": "https://cloud.google.com/blog/topics/sustainability/new-tools-to-measure-and-reduce-your-environmental-impact?utm_source=twitter&utm_medium=unpaidsoc&utm_campaign=fy21q4-googlecloud-blog-other-infeed-no-brand-global&utm_content=next-blog-day1&utm_term=-",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3485,7 +3406,7 @@
   {
    "id": "green-algorithms",
    "nom": "Green algorithms",
-   "description": "Small online tool allowing you to identify how green are your calculations?",
+   "description": "Green Algorithms, an initiative of the Cambridge Sustainable Computing Lab (University of Cambridge, led by Loïc Lannelongue). Its online calculator estimates the carbon footprint of a computation. The site also lists a dashboard that monitors the energy use and carbon footprint of HPC usage, and GA4HPC, its simpler single-user version. Site content is under CC BY 4.0.",
    "url": "http://www.green-algorithms.org/",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3505,7 +3426,7 @@
   {
    "id": "green-it-switzerland-tools-catalogue",
    "nom": "Green IT Switzerland tools catalogue",
-   "description": "List of tools published by Green IT Switzerland, in German, English and French, for assessing green IT good practice in a data centre.",
+   "description": "Tools page of Green IT Switzerland, a Swiss platform for sharing Green IT experience, initiated by the Green IT division of the Swiss Informatics Society and the Swiss Telecommunications Association (asut). It offers an assessment for data centres, a catalogue of measures for data centres and a general catalogue of Green IT measures for organisations.",
    "url": "https://greenit-switzerland.ch/en/tools-2/",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3542,7 +3463,7 @@
   {
    "id": "greenframe",
    "nom": "Greenframe",
-   "description": "Free calculator to help you assess your website's impact on the planet.",
+   "description": "GreenFrame, an open-source tool by Marmelab that measures the CO2 emissions of a website. It runs user scenarios, collects metrics from the browser, network, server and database, then converts them into energy (Wh) and emissions (g eq. CO2). The free plan includes the command line and CI runs; a paid Enterprise plan adds a web interface.",
    "url": "https://greenframe.io/",
    "theme": "Measurement & assessment",
    "domaine": "Front-end",
@@ -3559,7 +3480,7 @@
   {
    "id": "greenframe-cli",
    "nom": "GreenFrame CLI",
-   "description": "Estimates the carbon footprint of a user scenario on a web application, from the command line so it can run in continuous integration. Built by Marmelab.",
+   "description": "GreenFrame CLI, a command-line tool by Marmelab that estimates the carbon footprint of a user scenario on a web application. It runs the scenario with Playwright, records CPU, memory, network and disk of Docker containers, then applies a model converting them into energy and CO2. A threshold can fail a CI build. Elastic License v2.",
    "url": "https://github.com/marmelab/greenframe-cli",
    "theme": "Measurement & assessment",
    "domaine": "",
@@ -3592,7 +3513,7 @@
   {
    "id": "greenoco",
    "nom": "Greenoco",
-   "description": "Online measurement and optimisation tool for websites: yearly carbon emissions for the site, plus the emissions of each individual page.",
+   "description": "Greenoco, an online platform by Resilio that audits the carbon footprint of a website: up to 75 pages in under five minutes, weighted by audience. It quantifies emissions per page, suggests file-by-file optimisations with the reduction potential, and issues an embeddable eco-score. It targets agencies, developers, consultants and training bodies. A free account is available.",
    "url": "https://greenoco.io/",
    "theme": "Measurement & assessment",
    "domaine": "Front-end",
@@ -3644,7 +3565,7 @@
   {
    "id": "inr-calculator",
    "nom": "Inr calculator",
-   "description": "Allows you to calculate your professional environmental footprint",
+   "description": "MyImpact is the digital carbon footprint calculator of ISIT, maintained with the Belgian and Swiss institutes. It estimates annual professional emissions in kg CO2e from equipment, online video and browsing, cloud storage, email and business travel. Emission factors come mainly from ADEME, ENERGY STAR and a German Federal Environmental Agency study.",
    "url": "https://myimpact.isit-europe.org/",
    "theme": "Measurement & assessment",
    "domaine": "",
@@ -3661,7 +3582,7 @@
   {
    "id": "intel-pcm-formerly-power-gadget",
    "nom": "Intel PCM (formerly Power Gadget)",
-   "description": "Measures energy consumption through a small desktop application running on both PC and Mac.",
+   "description": "Intel PCM (Performance Counter Monitor), an API and set of tools published by Intel under the BSD-3-Clause licence. They measure performance and energy of Intel Core, Xeon, Atom and Xeon Phi processors: instructions per cycle, frequency, memory bandwidth, cache misses and CPU and memory energy consumption. Runs on Linux, Windows, FreeBSD and ChromeOS.",
    "url": "https://github.com/intel/pcm",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3676,7 +3597,7 @@
   {
    "id": "joularjx",
    "nom": "JoularJX",
-   "description": "Measures the power consumption of Java application source code at fine granularity, down to the individual method.",
+   "description": "JoularJX, a Java agent for software power monitoring at the source code level, down to the individual method. It is published by the Joular project under GPL v3 or later. The GitLab repository is archived and read-only, as the project has moved to GitHub. It suits developers who want to identify the most power-hungry methods of a Java application.",
    "url": "https://gitlab.com/joular/joularjx",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3728,7 +3649,7 @@
   {
    "id": "leaf",
    "nom": "LEAF",
-   "description": "Simulator for the analytical modelling of energy consumption in cloud, fog and edge computing environments.",
+   "description": "LEAF, an open-source Python simulator (MIT licence) for modelling energy consumption in cloud, fog and edge computing. It handles simple tasks on one node or application graphs on distributed, heterogeneous infrastructure, with dynamic networks and energy-aware placement algorithms. It builds on SimPy and NetworkX and installs with pip (leafsim).",
    "url": "https://github.com/dos-group/leaf",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3759,7 +3680,7 @@
   {
    "id": "lighthouse",
    "nom": "Lighthouse",
-   "description": "Measures web page performance first and foremost, and returns improvement guidance that also reduces the environmental impact of a digital service. Built by Google.",
+   "description": "Lighthouse, an automated open-source tool for auditing web page quality, developed by Google Chrome. It evaluates performance, accessibility, SEO and other criteria, and explains for each failed audit how to fix it. It runs in Chrome DevTools, on the command line, as a Node module for continuous integration, or through PageSpeed Insights. Plugins add audit categories.",
    "url": "https://developer.chrome.com/docs/lighthouse/overview/",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3774,7 +3695,7 @@
   {
    "id": "likwid",
    "nom": "Likwid",
-   "description": "Likwid is an easy-to-install and use command-line application tool suite for performance-oriented programmers. It works for Intel and AMD processors on Linux operating system.",
+   "description": "Likwid, a command-line suite for performance monitoring and benchmarking, published by RRZE-HPC (FAU) under GPL-3.0. It includes likwid-perfctr for hardware counters, likwid-powermeter for RAPL energy data, likwid-topology and likwid-pin. It runs on Linux with Intel, AMD, ARMv8 and POWER9 processors, with support for Nvidia and AMD GPUs.",
    "url": "https://github.com/RRZE-HPC/likwid",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -3806,7 +3727,7 @@
   {
    "id": "monconvertisseurco2",
    "nom": "Monconvertisseurco2",
-   "description": "Tool for transcribing eqCo2 into metrics that everyone can understand",
+   "description": "Carbon comparator on the Impact CO2 website, which converts a quantity of CO2 into everyday equivalents. Users enter a number of kg of CO2e, can add or regenerate equivalents, then share, embed or download the result. The site popularises ADEME environmental data (Base Empreinte). Source code is open on GitHub and a public API exists.",
    "url": "https://impactco2.fr/outils/comparateur",
    "theme": "Measurement & assessment",
    "domaine": "Transverse",
@@ -3823,7 +3744,7 @@
   {
    "id": "mx-power-gadget",
    "nom": "Mx Power Gadget",
-   "description": "Advanced Mac system monitor with temperature and fan plugins, reporting power draw from the menu bar.",
+   "description": "Mx Power Gadget, a system monitoring app for Apple Silicon Macs running macOS 14 or later, published by Seense (Fabrice Leyne). It tracks device performance in real time from the menu bar, with plugins for temperature and fans. It belongs to the MenuBar Stats family. Free download.",
    "url": "https://www.seense.com/menubarstats/mxpg/",
    "theme": "Measurement & assessment",
    "domaine": "",
@@ -3854,7 +3775,7 @@
   {
    "id": "node-js-ecoindex",
    "nom": "Node.js ecoindex",
-   "description": "a node.js code to calculate the ecoindex of your web page",
+   "description": "Node.js module under the MIT licence that calculates the ecoindex of a web page, the environmental score from ecoindex.fr. It takes three values: number of DOM elements, number of external requests and total page size in KB. It returns a score from 0 to 100, a grade from A to G and estimates of greenhouse gas emissions and water consumption.",
    "url": "https://github.com/cyve/ecoindex_node",
    "theme": "Measurement & assessment",
    "domaine": "Front-end",
@@ -3905,7 +3826,7 @@
   {
    "id": "numerik-ea",
    "nom": "Numerik ea",
-   "description": "Solidarity web development center for the employment of disabled workers",
+   "description": "Web agency founded in 2016 and approved as an \"entreprise adaptée\" (a French sheltered-employment company), specialising in digital accessibility. It offers accessibility audits, website creation and redesign, content management, and newsletter and SMS campaigns. In 2023 it had 22 employees, 90% of them with disabilities. It belongs to the ctrla group.",
    "url": "https://www.numerik-ea.fr/",
    "theme": "Measurement & assessment",
    "domaine": "Transverse",
@@ -4018,7 +3939,7 @@
   {
    "id": "pingdom",
    "nom": "Pingdom",
-   "description": "Pingdom offers website availability and performance analysis: monitoring website availability, performance, and interactions.",
+   "description": "Pingdom Website Speed Test, a SolarWinds tool that tests the load time of a page from a URL and finds bottlenecks. It details request timing (DNS, SSL, connect, wait, receive), groups requests by content type and flags HTTP 4XX and 5XX errors and redirects. Pingdom also sells paid monitoring services.",
    "url": "https://tools.pingdom.com/",
    "theme": "Measurement & assessment",
    "domaine": "Front-end",
@@ -4053,7 +3974,7 @@
   {
    "id": "power-supply-calculator",
    "nom": "Power Supply Calculator",
-   "description": "Simulates the power supply required for a workstation configuration, and therefore its energy consumption.",
+   "description": "PowerSupplyCalculator.net, a free online calculator that estimates the power consumption of a PC to choose a power supply. Users enter motherboard, processor, memory, graphics cards, drives, fans, peripherals and daily hours of use. The tool gives idle and full-load consumption and recommends a wattage rating. Monitors and printers are not included.",
    "url": "https://powersupplycalculator.net/",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -4153,7 +4074,7 @@
   {
    "id": "pyjoules",
    "nom": "Pyjoules",
-   "description": "A software toolkit for measuring the energy footprint of a host machine throughout the execution of a piece of Python code.",
+   "description": "pyJoules, a Python toolkit under the MIT licence that measures the energy consumed by the host machine while a piece of code runs. It supports Intel CPUs, RAM, Intel integrated GPUs (via RAPL) and NVIDIA GPUs. A @measure_energy decorator or an EnergyContext is enough. GNU/Linux only. Developed by Spirals (University of Lille, Inria) within PowerAPI.",
    "url": "https://github.com/powerapi-ng/pyJoules",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -4170,7 +4091,7 @@
   {
    "id": "simapro",
    "nom": "Simapro",
-   "description": "LCA software with wide use and age",
+   "description": "SimaPro, life cycle assessment (LCA) software published by SimaPro B.V., part of the One Click LCA group. It comes as a cloud edition and a desktop edition for advanced modelling, with pedigree matrices, Monte Carlo analysis and full traceability. The site cites over 250,000 datasets and about 40 impact assessment methods. Commercial, education and enterprise plans.",
    "url": "https://simapro.com/",
    "theme": "Measurement & assessment",
    "domaine": "Strategy",
@@ -4186,7 +4107,7 @@
   {
    "id": "speed-insights-page",
    "nom": "Speed insights page",
-   "description": "Allows you to improve the loading speed of your pages on all devices.",
+   "description": "PageSpeed Insights, a Google web tool that analyses the loading speed of a page. Users enter a URL and run the analysis, with no installation. The service builds on Lighthouse and aims to make pages fast on all devices. Faster loading also reduces the resources transferred and so the environmental impact of a digital service.",
    "url": "https://pagespeed.web.dev/?utm_source=psi&utm_medium=redirect",
    "theme": "Measurement & assessment",
    "domaine": "",
@@ -4197,23 +4118,6 @@
     "Footprint",
     "Measurement",
     "Web"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "state-design-system",
-   "nom": "State design system",
-   "description": "Referential of the French State in terms of design (https://systeme-de-design.gouv.fr/)",
-   "url": "https://gouvfr.atlassian.net/wiki/spaces/DB/overview",
-   "theme": "Measurement & assessment",
-   "domaine": "Transverse",
-   "type": "",
-   "profil": "",
-   "cout": "",
-   "tags": [
-    "Design",
-    "Referential"
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
@@ -4257,7 +4161,7 @@
   {
    "id": "tracarbon",
    "nom": "Tracarbon",
-   "description": "Python library tracking a device's energy consumption and computing the resulting carbon emissions, detecting location and hardware automatically.",
+   "description": "Tracarbon, a Python library and CLI under the Apache 2.0 licence that tracks a device's energy consumption and computes the resulting CO2 emissions. It detects the device and its location automatically, uses carbon intensity from Electricity Maps or bundled data, and exports to stdout, JSON, Prometheus or Datadog. It runs on Mac, Linux and Windows, and estimates AWS, GCP and Azure instances.",
    "url": "https://github.com/fvaleye/tracarbon",
    "theme": "Measurement & assessment",
    "domaine": "Back-end",
@@ -4272,7 +4176,7 @@
   {
    "id": "umberto-lca",
    "nom": "Umberto lca +",
-   "description": "Umberto is one of the leading lifecycle analysis (LCA) software tools and is recommended by experts in industry, consulting, research and education.",
+   "description": "Umberto, life cycle assessment (LCA) modelling software from IPOINT, now offered by Assent. It builds material and energy flow models, with yields, recycling loops and energy use at each step, and produces Sankey diagrams. It traces each result back to the process step driving it. It is aimed at LCA practitioners and expert teams.",
    "url": "https://www.ipoint-systems.com/software/umberto/",
    "theme": "Measurement & assessment",
    "domaine": "Strategy",
@@ -4378,7 +4282,7 @@
   {
    "id": "data-centre-measures-catalogue-green-it-switzerland",
    "nom": "Data centre measures catalogue (Green IT Switzerland)",
-   "description": "Catalogue of data centre recommendations and good practices, sorted by effect achieved and by associated cost.",
+   "description": "Measures catalogue for data centres from Green IT Switzerland, a Swiss platform for exchange and tools on green IT initiated by the Swiss Informatics Society and the association asut. It gathers recommendations and good practices for data centres, sorted by the effect achieved and the associated cost. It helps choose which actions to start with.",
    "url": "https://greenit-switzerland.ch/de/cc-mesures/?lang=fr",
    "theme": "Organisational roadmap",
    "domaine": "Back-end",
@@ -4393,7 +4297,7 @@
   {
    "id": "deploying-digital-sobriety-the-shift-project",
    "nom": "Deploying digital sobriety (The Shift Project)",
-   "description": "Report setting out operational frameworks for digital sobriety: in public strategy and policy, inside companies, and in private usage patterns.",
+   "description": "Shift Project report, a French think tank, published on 14 October 2020: the third part of its work on the environmental impact of digital technology. It offers methodological frameworks for digital sobriety in public policy, organisations and private usage. It includes a 120-page full report, a 4-page summary, annexes and the STERM model.",
    "url": "https://theshiftproject.org/publications/deployer-sobriete-numerique/",
    "theme": "Organisational roadmap",
    "domaine": "",
@@ -4408,7 +4312,7 @@
   {
    "id": "digital-solidarity",
    "nom": "Digital solidarity",
-   "description": "To support you on your daily digital needs",
+   "description": "Solidarité numérique is a platform created in 2020 during the Covid-19 lockdown that offers practical resources to help people struggling with digital tools. Its 86 resources form six collections covering devices, everyday tasks, health, communication, administrative procedures and education. It targets people who can learn on their own and digital mediators. It is hosted by ANCT.",
    "url": "https://lesbases.anct.gouv.fr/bases/solidarite-numerique",
    "theme": "Organisational roadmap",
    "domaine": "",
@@ -4424,7 +4328,7 @@
   {
    "id": "ganr",
    "nom": "Ganr",
-   "description": "Sustainable digital purchasing guide",
+   "description": "Practical guide to responsible digital purchasing, published by the French interministerial mission for eco-responsible digital technology, steered by the interministerial digital directorate and the ministry of ecological transition. It offers sheets for six purchasing categories: office equipment, printing, networks and telecoms, infrastructure and cloud, intellectual services and software. Etalab 2.0 licence, aimed mainly at State buyers.",
    "url": "https://ecoresponsable.numerique.gouv.fr/publications/guide-pratique-achats-numeriques-responsables/",
    "theme": "Organisational roadmap",
    "domaine": "",
@@ -4442,7 +4346,7 @@
   {
    "id": "green-it-switzerland-measures-catalogue",
    "nom": "Green IT Switzerland measures catalogue",
-   "description": "Catalogue of green IT recommendations and good practices, with each measure rated by environmental benefit and by implementation cost.",
+   "description": "Measures catalogue from Green IT Switzerland, a Swiss platform for exchange and tools on green IT, initiated by the Green IT specialist group of the Swiss Informatics Society and the telecommunications association asut. The catalogue lists good practices and rates each measure by its environmental benefit and its implementation cost.",
    "url": "https://greenit-switzerland.ch/de/catalogue-de-mesures/?lang=fr",
    "theme": "Organisational roadmap",
    "domaine": "",
@@ -4478,7 +4382,7 @@
   {
    "id": "les-bons-clics",
    "nom": "Les Bons Clics",
-   "description": "French platform of ready-to-use materials for digital inclusion trainers: lesson plans, exercises and assessment grids to support people with limited digital skills.",
+   "description": "Les bons clics is a free platform against the digital divide, created by WeTechCare with partners including Google.org. It offers educational content, playful exercises, skill assessment tools, a map and a forum. Aimed at digital helpers and support organisations; some content requires registration.",
    "url": "https://www.lesbonsclics.fr/fr/",
    "theme": "Organisational roadmap",
    "domaine": "",
@@ -4514,7 +4418,7 @@
   {
    "id": "offering-sustainable-it-support-anct",
    "nom": "Offering sustainable IT support (ANCT)",
-   "description": "ANCT guide for pooling structures — joint authorities and territorial operators — that want to support several local authorities in their sustainable IT approach.",
+   "description": "ANCT guide for pooling bodies, such as joint authorities, that support several local authorities towards sustainable IT. It contains a methodological guide, feedback from pooling bodies of the first wave and links to approaches suited to authorities with more or fewer than 3,500 inhabitants. PPT and PDF files, published in March 2024.",
    "url": "https://lesbases.anct.gouv.fr/ressources/proposer-un-accompagnement-numerique-responsable",
    "theme": "Organisational roadmap",
    "domaine": "",
@@ -4533,7 +4437,7 @@
   {
    "id": "planet-centric-toolkit",
    "nom": "Planet centric toolkit",
-   "description": "Methods and tools for developing sustainable products and services.",
+   "description": "Planet Centric Design Toolkit: a set of canvases for creating products and services that do not harm the planet, putting the planet at the centre of the design process. Created by sustainability, IT and design experts at Vincit (Finland), it targets multidisciplinary teams and is used in workshops with a facilitator. CC BY 4.0 licence.",
    "url": "https://6362597.fs1.hubspotusercontent-eu1.net/hubfs/6362597/Oppaat%20EN/Planet%20Centric%20Design%20toolkit%20-%2025.11.2019.pdf",
    "theme": "Organisational roadmap",
    "domaine": "Back-end",
@@ -4549,7 +4453,7 @@
   {
    "id": "pop",
    "nom": "Pop",
-   "description": "Referencing of tools intended for HPC centers with a view to deploying performance and productivity.",
+   "description": "Tools page of POP (Performance Optimisation and Productivity), a European Centre of Excellence in high-performance computing. It lists open-source tools from its partners, including Extrae, Paraver, Score-P, Scalasca, MAQAO and MUST, as well as commercial tools. They analyse how applications behave in order to improve performance. The project is funded by EuroHPC JU.",
    "url": "https://pop-coe.eu/partners/tools",
    "theme": "Organisational roadmap",
    "domaine": "Back-end",
@@ -4567,7 +4471,7 @@
   {
    "id": "presoft",
    "nom": "Presoft",
-   "description": "Research Software Management Plan Template",
+   "description": "Research software management plan template, produced in the PRESOFT project (preservation of research software) by T. Gomez-Diaz (CNRS/LIGM) and G. Romier (CNRS/CC-IN2P3). Bilingual French-English document, version 3.2 of April 2018, under a CC BY-SA 4.0 licence. It helps describe the current and future state of a piece of software and improve its preservation.",
    "url": "https://www.france-grilles.fr/wp-content/uploads/2018/04/ModeleSMP_PRESOFTV3.2.pdf",
    "theme": "Organisational roadmap",
    "domaine": "Transverse",
@@ -4619,7 +4523,7 @@
   {
    "id": "sustainable-business-canvas",
    "nom": "Sustainable business canvas",
-   "description": "Tool to set up workshops and to assess environmental costs and benefits",
+   "description": "Sustainable Business Model Canvas: a variant of the Business Model Canvas, supplied as an image to print for workshops. The nine classic blocks (partners, activities, resources, value propositions, relationships, channels, segments, costs, revenues) are joined by two more: eco-social costs and eco-social benefits. It assesses the environmental costs and benefits of a business model. CC BY-SA 3.0 licence.",
    "url": "https://www.case-ka.eu/wp/wp-content/uploads/2017/05/SustainableBusinessModelCanvas_highresolution.jpg",
    "theme": "Organisational roadmap",
    "domaine": "",
@@ -4656,7 +4560,7 @@
   {
    "id": "sustainable-it-kit-from-the-administration-to-the-territory-anct",
    "nom": "Sustainable IT kit — from the administration to the territory (ANCT)",
-   "description": "Kit for extending an internal sustainable IT approach to a whole territory: stakeholders to involve, levers, and ready-made materials.",
+   "description": "ANCT kit for extending an internal sustainable IT approach to a whole territory. It comes as PowerPoint and PDF files and stems from the experimental phase and wave 1 (November 2022 and September 2023), which supported 24 local authorities. Aimed at local authorities and released under the Etalab 2.0 licence, so it can be reused and modified.",
    "url": "https://lesbases.anct.gouv.fr/ressources/kit-nr-passer-de-l-echelle-de-l-administration-a-celle-du-territoire",
    "theme": "Organisational roadmap",
    "domaine": "",
@@ -4715,7 +4619,7 @@
   {
    "id": "sustainable-it-roadmap-short-version-anct",
    "nom": "Sustainable IT roadmap, short version (ANCT)",
-   "description": "Lighter version of the ANCT method for local authorities below 3,500 inhabitants with no dedicated digital department: same stages, less effort.",
+   "description": "Lighter version of the ANCT sustainable IT approach for local authorities below 3,500 inhabitants with no digital department. It follows five stages: securing prerequisites, officially launching the approach, diagnosing digital maturity, drafting a roadmap and validating it. Guides in PPT and PDF, Excel tools and slide templates under an open licence.",
    "url": "https://lesbases.anct.gouv.fr/ressources/demarche-numerique-responsable-flash",
    "theme": "Organisational roadmap",
    "domaine": "",
@@ -4749,7 +4653,7 @@
   {
    "id": "systemic-design-method-and-toolkit",
    "nom": "Systemic design method and toolkit",
-   "description": "Method and dedicated tools for grasping organisational and societal complexity when designing a service.",
+   "description": "Systemic Design Toolkit: a toolkit that helps people co-create interventions for complex organisational and societal challenges. It gathers 30 templates from the book \"Design Journeys through Complex Systems\", with detailed instructions, supplied as a PDF to download after filling in a form. It is used to design a service or an intervention within a complex system.",
    "url": "https://www.systemicdesigntoolkit.org/download",
    "theme": "Organisational roadmap",
    "domaine": "",
@@ -4766,7 +4670,7 @@
   {
    "id": "treebal",
    "nom": "Treebal",
-   "description": "Sustainable messaging that plants trees and protects data.",
+   "description": "Treebal is a French instant messaging app. Its Pro version targets secure internal communication for companies, local authorities, works councils, schools, hospitals and associations: group discussions, polls, a management dashboard, scheduled communications and anonymous reporting. It is hosted in Europe and messages are encrypted. The personal version is free with no ads; the Pro version is a paid subscription.",
    "url": "https://www.treebal.green/",
    "theme": "Organisational roadmap",
    "domaine": "",
@@ -4784,7 +4688,7 @@
   {
    "id": "why-it-s-time-for-a-green-revolution-for-your-organization-s-it",
    "nom": "Why it's time for a Green revolution for your organization's IT",
-   "description": "Capgemini report on sustainable IT practices inside organisations.",
+   "description": "Capgemini report on sustainable IT in enterprises, based on a survey of 1,000 organisations with annual revenues above USD 1 billion. It assesses the environmental impact of enterprise IT, how aware organisations are and how far they prioritise it, then sets out use cases and a roadmap. Only 18% of organisations have a comprehensive sustainable IT strategy.",
    "url": "https://www.capgemini.com/wp-content/uploads/2021/05/Sustainable-IT_Report.pdf",
    "theme": "Organisational roadmap",
    "domaine": "",
@@ -4855,7 +4759,7 @@
   {
    "id": "data-design",
    "nom": "Data & design",
-   "description": "Co-construct user journeys that respect GDPR and privacy",
+   "description": "Données & Design is a platform from LINC (CNIL) for co-building user journeys that respect the GDPR and privacy. It presents GDPR concepts that designers can act on, case studies co-built with the community, toolkits and design methods. These resources complement those of the CNIL and are not turnkey solutions.",
    "url": "https://design.cnil.fr/",
    "theme": "Privacy, transparency & ethics",
    "domaine": "",
@@ -4893,7 +4797,7 @@
   {
    "id": "data-science-ethics-checklist",
    "nom": "Data science ethics checklist",
-   "description": "Data Science Ethics Checklist",
+   "description": "Deon is a command line tool, installable with pip, that adds an ethics checklist to a data science project. It writes a standalone checklist or appends it to an existing analysis in many formats, with a default list, real-world examples and support for custom checklists. It aims to provoke discussion among team members.",
    "url": "https://deon.drivendata.org/#data-science-ethics-checklist",
    "theme": "Privacy, transparency & ethics",
    "domaine": "Back-end",
@@ -4942,7 +4846,7 @@
   {
    "id": "ethics-algorithms-toolkit",
    "nom": "Ethics & algorithms toolkit",
-   "description": "Practical toolkit to help cities and territories understand the implications of using an algorithm, clearly articulate potential risks and identify ways to mitigate them.",
+   "description": "Ethics & Algorithms Toolkit is a risk management framework, in beta, for public administrations. Built by GovEx, the City and County of San Francisco, Harvard DataSmart and Data Community DC, it helps teams understand the implications of using an algorithm, articulate potential risks and identify ways to mitigate them.",
    "url": "http://ethicstoolkit.ai",
    "theme": "Privacy, transparency & ethics",
    "domaine": "Back-end",
@@ -4975,7 +4879,7 @@
   {
    "id": "https-everywhere",
    "nom": "Https everywhere",
-   "description": "HTTPS Everywhere is a Firefox, Chrome and Opera extension that encrypts communications with many websites making browsing more secure.",
+   "description": "HTTPS Everywhere is a browser extension from the EFF that switched sites to HTTPS instead of the less secure HTTP. The project has been retired: major browsers now offer a native HTTPS-only mode, and about 90% of page visits used HTTPS in 2021. The page explains how to turn that mode on.",
    "url": "https://www.eff.org/https-everywhere",
    "theme": "Privacy, transparency & ethics",
    "domaine": "Front-end",
@@ -5050,7 +4954,7 @@
   {
    "id": "privacy-bager",
    "nom": "Privacy bager",
-   "description": "Privacy Badger allows you to automatically block invisible trackers.",
+   "description": "Privacy Badger is a free browser extension made by the EFF, a digital rights nonprofit, to block hidden trackers. It is available for Chrome, Firefox, Safari, Edge, Opera and Brave. It handles social media widgets and the Global Privacy Control signal, and the page details how it works in a FAQ.",
    "url": "https://privacybadger.org/",
    "theme": "Privacy, transparency & ethics",
    "domaine": "Front-end",
@@ -5087,7 +4991,7 @@
   {
    "id": "ublock-origin",
    "nom": "Ublock origin",
-   "description": "Free and open-source ad blocker",
+   "description": "Unofficial presentation site for uBlock Origin, a free browser extension under the GPL-3.0 licence developed by Raymond Hill. It blocks ads, trackers and malicious domains using community-maintained filter lists. The full version runs on Firefox (desktop and Android); uBlock Origin Lite covers Chrome, Edge, Firefox and Safari.",
    "url": "https://ublockorigin.com/fr",
    "theme": "Privacy, transparency & ethics",
    "domaine": "Front-end",
@@ -5178,7 +5082,7 @@
   {
    "id": "click-connect",
    "nom": "Click connect",
-   "description": "To support you in the digitalization of your activity",
+   "description": "Clic Connect is a website of practical guides and accessible analyses on digital topics: web development, artificial intelligence, search engine optimization (SEO), social media and digital tools. It publishes articles by theme, such as cybersecurity, no-code tools and digital marketing, to help readers understand and master these subjects.",
    "url": "https://www.clic-connect.fr/",
    "theme": "References & guides",
    "domaine": "Contents",
@@ -5192,26 +5096,9 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "digital-labor-code",
-   "nom": "Digital labor code",
-   "description": "Implementation project (build) for a digital labor code",
-   "url": "https://github.com/SocialGouv/code-du-travail-numerique",
-   "theme": "References & guides",
-   "domaine": "Reference",
-   "type": "",
-   "profil": "",
-   "cout": "",
-   "tags": [
-    "Code",
-    "Lex"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "ecogine",
    "nom": "Ecogine",
-   "description": "Search engine (Green)",
+   "description": "Ecogine is a French search engine, presented as ecological and run by volunteers. The home page offers web search and shortcuts to Wikipedia, images, maps and news. The site also runs a public vote to distribute a grant of 10,000 euros among associations.",
    "url": "https://ecogine.org/",
    "theme": "References & guides",
    "domaine": "",
@@ -5228,7 +5115,7 @@
    "id": "egapro",
    "nom": "Egapro",
    "description": "Calculation of gender equality index in companies",
-   "url": "https://github.com/SocialGouv/egapro",
+   "url": "https://egapro.travail.gouv.fr/",
    "theme": "References & guides",
    "domaine": "Strategy",
    "type": "",
@@ -5236,23 +5123,6 @@
    "cout": "",
    "tags": [
     "Equality Male Female Index"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "etalab",
-   "nom": "Etalab",
-   "description": "Guide to public algorithms",
-   "url": "https://etalab.github.io/algorithmes-publics/guide.html",
-   "theme": "References & guides",
-   "domaine": "Reference",
-   "type": "",
-   "profil": "",
-   "cout": "",
-   "tags": [
-    "Etalab",
-    "Referential"
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
@@ -5276,7 +5146,7 @@
   {
    "id": "green-cost-explorer",
    "nom": "Green cost explorer",
-   "description": "Analyze the environmental footprint for Amazon architectures (AWS)",
+   "description": "Command-line tool from The Green Web Foundation that combines AWS region sustainability data with AWS Cost Explorer figures. It estimates the share of cloud spend going to regions powered by fossil fuels and shows green and grey costs as percentages and dollar amounts, month by month. Apache-2.0 licence; the repository was archived in September 2023.",
    "url": "https://github.com/thegreenwebfoundation/green-cost-explorer",
    "theme": "References & guides",
    "domaine": "Hosting",
@@ -5326,7 +5196,7 @@
   {
    "id": "regis",
    "nom": "Regis",
-   "description": "REGIS makes it possible to measure, control and communicate environmental performance. (paid software)",
+   "description": "REGIS, software by sinum AG (St. Gallen, Switzerland) for eco-balancing and CO2 accounting of organisations, products and services across their life cycle. It covers corporate carbon footprints, product footprints, environmental product declarations and life cycle assessments, with a review workflow, dashboard and support for ISO 14040/14044, ISO 14064 and the GHG Protocol. Aimed at environmental managers.",
    "url": "https://sinum.com/regis",
    "theme": "References & guides",
    "domaine": "Strategy",
@@ -5342,7 +5212,7 @@
   {
    "id": "sustainable-it-wiki",
    "nom": "Sustainable it wiki",
-   "description": "Sustainable digital wiki. Beta version. Work in progress. Release scheduled for September 2021",
+   "description": "Sustainable digital wiki published by ISIT within the ISIT Europe network. It holds 199 articles on ecodesign, digital sobriety, accessibility and responsible AI, with thematic paths (measurement, frameworks, regulation, equipment life cycle, data centres) and an alphabetical index. Free access without an account, content under CC0; sister wikis exist in English, German, Dutch and Spanish.",
    "url": "https://fr.wiki.isit-europe.org/nr/Accueil",
    "theme": "References & guides",
    "domaine": "Reference",
@@ -5376,7 +5246,7 @@
   {
    "id": "amnesty-international-report-this-is-what-we-die-for",
    "nom": "Amnesty International report: This is what we die for",
-   "description": "Investigation into human rights abuses in the Democratic Republic of Congo linked to the cobalt supply chain that feeds consumer electronics.",
+   "description": "Amnesty International report published in January 2016, \"This is what we die for\". It documents human rights abuses in artisanal cobalt mining in the Democratic Republic of the Congo, including child labour from the age of seven. It examines the lack of due diligence along the supply chain that feeds the rechargeable batteries of consumer electronics.",
    "url": "https://www.amnesty.org/en/wp-content/uploads/2021/05/AFR6231832016ENGLISH.pdf",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5421,7 +5291,7 @@
   {
    "id": "epeat-label",
    "nom": "EPEAT label",
-   "description": "Global ecolabel for IT products, covering climate impact, sustainable use of resources, chemicals of concern and supply chain conditions.",
+   "description": "EPEAT is a global ecolabel for electronics, created in 2006 and run by the nonprofit Global Electronics Council. Independent third-party experts verify products before they enter the registry. The criteria cover climate change mitigation, sustainable use of resources, chemicals of concern and responsible supply chains. Purchasers, investors, policy makers and manufacturers use it in more than 50 countries.",
    "url": "https://www.epeat.net/",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5436,7 +5306,7 @@
   {
    "id": "global-e-waste-monitor-united-nations",
    "nom": "Global E-waste Monitor (United Nations)",
-   "description": "Reference reports on worldwide volumes of electrical and electronic waste, their flows and their fate.",
+   "description": "Website of the Global E-waste Monitor, published by the UNITAR SCYCLE programme in Bonn. It hosts global, regional and national reports called Monitors, along with special reports and news on e-waste volumes, recycling and transboundary flows. It is aimed at policymakers, researchers and professionals in the electronic waste sector.",
    "url": "https://ewastemonitor.info/",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5451,7 +5321,7 @@
   {
    "id": "ifixit-repair-manuals",
    "nom": "iFixit — repair manuals",
-   "description": "Worldwide community helping each other repair the objects around them, with free teardown guides, spare parts and an answers forum.",
+   "description": "iFixit is an online repair manual platform fed by an international community. It offers about 63,800 step-by-step repair tutorials, free to access, and an answers forum where users can also write their own guides. A shop sells precision tools and spare parts. It is aimed at individuals who want to repair their own devices.",
    "url": "https://fr.ifixit.com/",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5481,7 +5351,7 @@
   {
    "id": "right-to-repair-europe",
    "nom": "Right to Repair Europe",
-   "description": "European coalition campaigning for the right to repair, with position papers and country-level policy tracking.",
+   "description": "Right to Repair Europe is a coalition of European organisations pushing for system change around repair. Its website publishes news and resources, submits policy feedback on EU rules, for example ecodesign for dishwashers and washing machines, and runs campaigns, including a petition on the Circular Economy Act. It addresses citizens, repair actors and policy makers.",
    "url": "https://repair.eu/",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5516,7 +5386,7 @@
   {
    "id": "tco-certified",
    "nom": "TCO Certified",
-   "description": "Global sustainability certification for IT products, addressing climate, hazardous substances, circularity and supply chain responsibility.",
+   "description": "TCO Certified is a global sustainability certification for IT products. It addresses four areas: climate, hazardous substances, circularity and supply chain responsibility. It lets buyers of IT products, such as displays and computers, compare devices against these environmental and social criteria.",
    "url": "https://tcocertified.com/",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5531,7 +5401,7 @@
   {
    "id": "tv-size-to-distance-calculator",
    "nom": "TV Size to Distance Calculator",
-   "description": "Works out the right ratio between screen size, resolution and viewing distance, so a larger or higher-definition screen is not bought needlessly.",
+   "description": "Calculator from RTINGS.com, a TV review site, titled \"TV Size To Distance Calculator (And The Science Behind It)\". It relates screen size, resolution and viewing distance to find the size that suits a room. Useful for avoiding the purchase of a larger or higher-definition screen than needed.",
    "url": "https://www.rtings.com/tv/reviews/by-size/size-to-distance-relationship",
    "theme": "WEEE & hardware",
    "domaine": "",
@@ -5544,26 +5414,9 @@
    "ajoute_le": "2024"
   },
   {
-   "id": "designing-for-guidance",
-   "nom": "Designing for guidance",
-   "description": "Tool proposed by Microsoft to be more inclusive and help reduce the digital divide (Support in EN)",
-   "url": "https://inclusive.microsoft.design/",
-   "theme": "Web design",
-   "domaine": "Back-end",
-   "type": "Infographic",
-   "profil": "IT professional / Expert",
-   "cout": "",
-   "tags": [
-    "Design",
-    "Inclusion"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15"
-  },
-  {
    "id": "dinum-sustainable-it-toolbox",
    "nom": "DINUM sustainable IT toolbox",
-   "description": "Deliberately short curated list from the French government digital directorate, presenting a classification alongside its recommended tools.",
+   "description": "Short selection of free, open source tools for measuring digital environmental impact, published by DINUM and the French Ministry of Ecological Transition (MiNumEco), updated 18 July 2023. Tools are classified as Web, Cloud, AI, Software, Organisation and Server. The list does not vouch for the reliability of the methods. For public administrations, local authorities and IT professionals.",
    "url": "https://ecoresponsable.numerique.gouv.fr/publications/boite-outils/",
    "theme": "Web design",
    "domaine": "",
@@ -5579,24 +5432,9 @@
    "verifie_le": "2026-08-15"
   },
   {
-   "id": "ecodit",
-   "nom": "Ecodit",
-   "description": "Assessment tool built by Keleo on top of the GR491 and the French RGESN eco-design framework, to estimate the environmental impact of a digital service.",
-   "url": "https://ecodit.keleo.fr/",
-   "theme": "Web design",
-   "domaine": "Front-end",
-   "type": "Tool",
-   "profil": "Content creator / Intermediate",
-   "cout": "Free",
-   "tags": [],
-   "lien_ok": "ok",
-   "verifie_le": "2026-08-15",
-   "ajoute_le": "2024"
-  },
-  {
    "id": "eleventy-dsfr",
    "nom": "eleventy-dsfr",
-   "description": "Template for building a site with the French State design system using Eleventy. Static generation keeps server resource use to a minimum.",
+   "description": "Site template using the French State design system (DSFR) with Eleventy, published by codegouvfr under the MIT licence. Eleventy generates static pages, which limits server resource use and speeds up loading. The demo site includes articles, a documentation blog, an RSS feed, a sitemap, FR/EN versions and light or dark themes.",
    "url": "https://codegouvfr.github.io/eleventy-dsfr/",
    "theme": "Web design",
    "domaine": "Back-end",
@@ -5611,8 +5449,8 @@
   {
    "id": "inclusive-design-toolkit",
    "nom": "Inclusive design toolkit",
-   "description": "Toolkits available to identify reasons for inclusion / exclusion",
-   "url": "https://inclusive.microsoft.design/",
+   "description": "Microsoft Design's \"Tools and guidance\" page on inclusive design. It gives access to an Inclusive 101 guidebook, activity cards and a primer on AI bias, with topics such as physical accessibility, mental health and neurodiversity. These toolkits help identify reasons for inclusion and exclusion. For design and product teams.",
+   "url": "https://inclusive.microsoft.design/tools-and-guidance",
    "theme": "Web design",
    "domaine": "Back-end",
    "type": "Infographic",
@@ -5628,7 +5466,7 @@
   {
    "id": "lisio",
    "nom": "Lisio",
-   "description": "Dynamic site reader, accessibility, carbon impact ...",
+   "description": "French B2B software publisher that makes websites more inclusive, accessible and eco-friendly. Its offer includes Lisio Humanity (a personalised inclusion plugin), Lisio Welcome (translation into more than 30 languages) and Lisio Conformity (accessibility audits and training). Commercial solution, by quote or demonstration, for organisations and their website visitors.",
    "url": "https://lisio.fr/",
    "theme": "Web design",
    "domaine": "Back-end",
@@ -5644,7 +5482,7 @@
   {
    "id": "tinypng",
    "nom": "TinyPNG",
-   "description": "Compresses images so they weigh less before being published on a website.",
+   "description": "Online image compressor and converter published by Tinify. It handles AVIF, JPEG XL, WebP, PNG and JPEG, plus SVG, APNG and GIF, to make images lighter before publishing. The web version is free, limited to 20 images of 5 MB each per batch. A Developer API and an Image CDN are offered.",
    "url": "https://tinypng.com/",
    "theme": "Web design",
    "domaine": "Front-end",
@@ -5662,7 +5500,7 @@
   {
    "id": "unused-css",
    "nom": "Unused CSS",
-   "description": "Identifies stylesheet rules that are never applied, so they can be removed from what visitors download.",
+   "description": "Web service from Unused CSS, based in London, that removes unnecessary CSS. It examines a site's HTML and JavaScript to find rules that are never applied, then lets users download cleaned CSS files, with visual diffs and change checks. Pricing for the main service is on a separate page.",
    "url": "https://unused-css.com",
    "theme": "Web design",
    "domaine": "Front-end",
@@ -5695,7 +5533,7 @@
   {
    "id": "aequitas",
    "nom": "Aequitas",
-   "description": "Open source bias audit and fair machine learning toolkit for data scientists, ML researchers and policymakers.",
+   "description": "Aequitas is an open source bias auditing and fair ML toolkit (MIT license) published by dssg. This Python package offers confusion-matrix-based fairness metrics, plotting, fair ML methods and datasets. It is used through the Audit and DefaultExperiment classes. It targets data scientists, machine learning researchers and policymakers.",
    "url": "https://github.com/dssg/aequitas",
    "theme": "AI",
    "domaine": "Back-end",
@@ -5709,7 +5547,7 @@
   {
    "id": "avolin",
    "nom": "Avolin",
-   "description": "Energy management of IT parks",
+   "description": "Verdiem, PC fleet energy management software published by IgniteTech. It applies automated power policies, remotely wakes computers (Wake-On-WAN) for security updates and then powers them down, and provides an energy analytics dashboard. It integrates with SCCM and other management platforms. It is aimed at IT departments.",
    "url": "https://ignitetech.ai:443/software-library/verdiem/",
    "theme": "Web eco-design",
    "domaine": "Back-end",
@@ -5725,7 +5563,7 @@
   {
    "id": "carbon-emissions-tracker",
    "nom": "Carbon emissions tracker",
-   "description": "Calculates carbon emissions based on battery usage, car travel, and other factors. The information is displayed to the user, promoting environmental awareness.",
+   "description": "Open source application under the MIT licence that calculates carbon emissions from battery usage, car travel and other factors, then displays the result to the user to raise environmental awareness. The GitHub repository contains an application project built with Gradle.",
    "url": "https://github.com/yang573/carbon-footprint",
    "theme": "Web eco-design",
    "domaine": "Back-end",
@@ -5760,7 +5598,7 @@
   {
    "id": "checklist-115-good-practices",
    "nom": "Checklist 115 good practices",
-   "description": "Checklist of 115 good web ecodesign practices to point out their implementation (or not) and assess your maturity score.",
+   "description": "Page from the Collectif Conception responsable de service numérique listing the 115 good practices of web ecodesign in one numbered table, with category and description. Practices fall under specification (4), design (25), implementation (39), production (28), use (15) and support, maintenance and end of life (4). A newer edition exists at rweb.greenit.fr.",
    "url": "https://collectif.greenit.fr/ecoconception-web/115-bonnes-pratiques-eco-conception_web.html",
    "theme": "Web eco-design",
    "domaine": "",
@@ -5795,7 +5633,7 @@
   {
    "id": "dareboost",
    "nom": "Dareboost",
-   "description": "Test, analyze and optimize your website",
+   "description": "Dareboost is a website speed test and quality analysis tool published by Dareboost, part of Contentsquare. It detects loading-time and quality problems, suggests fixes, offers ongoing monitoring and compares pages side by side. The page states that the service has been discontinued and replaced by Contentsquare's Speed Analysis.",
    "url": "https://www.dareboost.com/en",
    "theme": "Web eco-design",
    "domaine": "Front-end",
@@ -5811,7 +5649,7 @@
   {
    "id": "dark-patterns-study-cnil-linc",
    "nom": "Dark Patterns study (CNIL LINC)",
-   "description": "Reading grid published by the CNIL's digital innovation lab to characterise deceptive design. The study programmatically analysed 53,000 pages across some 11,000 sites.",
+   "description": "Dark patterns is a study by the CNIL's digital innovation lab (LINC) offering a reading grid for deceptive design. Programmatic analysis of 53,000 pages from about 11,000 e-commerce sites identified 1,841 uses, split into 15 types and 7 categories: sneaking, urgency, misdirection, social proof, scarcity, obstruction and forced action.",
    "url": "https://www.calameo.com/read/007567583e85a4130362c",
    "theme": "Web eco-design",
    "domaine": "Front-end",
@@ -5863,7 +5701,7 @@
   {
    "id": "ecodesign-web-compliance-checklist",
    "nom": "Ecodesign web compliance checklist",
-   "description": "Compliance repository checklist to help you assess in a consistent and objective way the implementation of good ecodesign practices for a website",
+   "description": "Web ecodesign compliance repository (RCEW) 3.0, a spreadsheet published by GreenIT.fr under Frédéric Bordage, based on the book Écoconception web: les 115 bonnes pratiques (Eyrolles, 3rd edition, 2019). Each row gives front or back tier, life cycle stage, category, test rule and threshold value, to compute a maturity level. CC BY-NC-ND 4.0 licence.",
    "url": "https://collectif.greenit.fr/ecoconception-web/2019-05-Ref-eco_web-conformite.v3.xls",
    "theme": "Web eco-design",
    "domaine": "Reference",
@@ -5880,7 +5718,7 @@
   {
    "id": "ecoindex-simulator",
    "nom": "Ecoindex simulator",
-   "description": "Small simulator to determine the axes necessary for the eco-design of your websites.",
+   "description": "Open source simulator built and maintained by Rachel Pellin to identify priority optimisations and realistic eco-design targets for websites. The user enters the DOM size, the page weight in kilobytes and the number of requests, and the simulator returns the matching EcoIndex score. The source code is published on GitHub.",
    "url": "https://rachelwe.github.io/Simulateur-ecoindex/",
    "theme": "Web eco-design",
    "domaine": "Front-end",
@@ -5965,7 +5803,7 @@
   {
    "id": "gr491",
    "nom": "GR491",
-   "description": "The INR's reference guide for the responsible design of digital services, organised into families of recommendations and verifiable criteria.",
+   "description": "GR491 is the reference guide for responsible digital service design published by ISIT. It contains 61 recommendations and 516 criteria, grouped into 8 families that follow the design cycle from strategy to hosting. It is aimed at product, design, development, procurement and digital leadership teams, under the Etalab Open Licence 2.0.",
    "url": "https://gr491.isit-europe.org",
    "theme": "Web eco-design",
    "domaine": "",
@@ -6016,7 +5854,7 @@
   {
    "id": "ionos",
    "nom": "Ionos",
-   "description": "Website analysis that offers a first level assessment regarding compliance with security issues, page load speed and UX recommendations for display and visibility.",
+   "description": "Free website analysis tool offered by IONOS. It tests a site's performance and gives advice in four areas: display (mobile optimisation, favicon, title), visibility (SEO, sitemap, social media links), security (cookies, SSL encryption, server version) and loading time (CDN, site size, gzip compression).",
    "url": "https://www.ionos.fr/tools/analyse-site-web",
    "theme": "Web eco-design",
    "domaine": "Front-end",
@@ -6034,7 +5872,7 @@
   {
    "id": "linux-extended-bpf",
    "nom": "Linux extended bpf",
-   "description": "Kernel tracing and manipulation programs.",
+   "description": "Page by Brendan Gregg on Linux tracing tools built on eBPF (extended BPF) in the kernel. It covers eBPF concepts, the BCC, bpftrace and perf front-ends, installation notes, one-liners, sample tool output and programming guidance. It targets engineers who analyse the performance of Linux systems.",
    "url": "https://www.brendangregg.com/ebpf.html",
    "theme": "Web eco-design",
    "domaine": "Back-end",
@@ -6050,7 +5888,7 @@
   {
    "id": "opquast",
    "nom": "Opquast",
-   "description": "Good web quality practices.",
+   "description": "Opquast Digital Quality framework, published by Opquast, a French company offering web quality training and certification. It gathers 245 rules for digital services, grouped into 14 topics including content, personal data, e-commerce, forms, links, navigation, security and server performance. It serves as a checklist for web teams.",
    "url": "https://checklists.opquast.com/fr/qualite-numerique/",
    "theme": "Web eco-design",
    "domaine": "Front-end",
@@ -6099,7 +5937,7 @@
   {
    "id": "responsible-design-of-a-digital-service-academie-nr",
    "nom": "Responsible design of a digital service (Académie NR)",
-   "description": "Ten video modules covering the first keys of responsible design: method, tools, frameworks and professional practice. Aimed at teams that design digital services.",
+   "description": "Free MOOC from Académie NR, published by ISIT, made of ten video modules each with a PDF and a podcast. It presents the first keys of responsible design of a digital service: method, tools, frameworks and professional practice. It is aimed at students and at teams that design digital services.",
    "url": "https://www.academie-nr.org/mooc-conception/fr/index.html",
    "theme": "Web eco-design",
    "domaine": "",
@@ -6228,7 +6066,7 @@
   {
    "id": "uptrends",
    "nom": "Uptrends",
-   "description": "Tests the speed of an internet site.",
+   "description": "Free website speed test offered by Uptrends, part of ITRS. It loads the page in Chrome or Edge, on desktop or mobile, and measures Core Web Vitals, W3C navigation timings, a PageSpeed Insights score, a waterfall of page elements and a filmstrip of screenshots. It is free to use from 10 locations.",
    "url": "https://www.uptrends.fr/outils-gratuits/speed-test-site-web",
    "theme": "Web eco-design",
    "domaine": "Front-end",
@@ -6283,7 +6121,7 @@
   {
    "id": "yslow",
    "nom": "YSlow",
-   "description": "Open source project analysing web pages and suggesting improvements based on a set of rules for high-performance pages.",
+   "description": "YSlow is an open source project, maintained by marcelduran on GitHub, that grades web pages and suggests performance improvements based on Yahoo!'s rules for high-performance sites. It comes as extensions for Firefox, Chrome, Opera and Safari, a mobile bookmarklet, a command-line tool, PhantomJS and a Node.js server. It tests 23 of the 34 rules.",
    "url": "https://yslow.org",
    "theme": "Web eco-design",
    "domaine": "",

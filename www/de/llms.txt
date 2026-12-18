@@ -1,12 +1,12 @@
 # Sustainable IT Toolbox — Institute for Sustainable IT (ISIT)
 
-> Katalog mit 365 Werkzeugen, Leitfäden, Referenzrahmen und Kursen für nachhaltige IT, zusammengestellt vom Institute for Sustainable IT (ISIT). Jeder Link wird regelmäßig getestet; Werkzeuge, deren Adresse nicht mehr antwortet, werden entfernt, und das Datum der letzten Prüfung steht auf jedem Eintrag.
+> Katalog mit 355 Werkzeugen, Leitfäden, Referenzrahmen und Kursen für nachhaltige IT, zusammengestellt vom Institute for Sustainable IT (ISIT). Jeder Link wird regelmäßig getestet; Werkzeuge, deren Adresse nicht mehr antwortet, werden entfernt, und das Datum der letzten Prüfung steht auf jedem Eintrag.
 
 Das ISIT ist ein französischer gemeinnütziger Verein mit Sitz in La Rochelle und Teil eines europäischen Netzwerks von Instituten in Frankreich, Belgien und der Schweiz. Der Katalog umfasst Ökodesign digitaler Dienste, die Messung des ökologischen Fußabdrucks, Barrierefreiheit, digitale Suffizienz, die Auswirkungen generativer KI, französische und europäische Regulierung sowie Sensibilisierung.
 
 ## Daten
 
-- [Vollständiger Katalog, Deutsch (JSON)](https://sustainableit-tools.isit-europe.org/data/tools-de.json): 365 Ressourcen mit Name, Beschreibung, URL, Thema, Typ, Zielgruppe, Zugang, Schlagwörtern, Linkstatus und Prüfdatum.
+- [Vollständiger Katalog, Deutsch (JSON)](https://sustainableit-tools.isit-europe.org/data/tools-de.json): 355 Ressourcen mit Name, Beschreibung, URL, Thema, Typ, Zielgruppe, Zugang, Schlagwörtern, Linkstatus und Prüfdatum.
 - [Vollständiger Katalog, Französisch (JSON)](https://sustainableit-tools.isit-europe.org/data/tools-fr.json)
 - [Vollständige Textfassung dieses Katalogs](https://sustainableit-tools.isit-europe.org/de/llms-full.txt)
 
@@ -20,12 +20,12 @@ Das ISIT ist ein französischer gemeinnütziger Verein mit Sitz in La Rochelle u
 - [Innovation & Forschung](https://sustainableit-tools.isit-europe.org/de/topics/innovation-forschung.html): 3 Ressourcen
 - [KI](https://sustainableit-tools.isit-europe.org/de/topics/ki.html): 24 Ressourcen
 - [Marketing & Kommunikation](https://sustainableit-tools.isit-europe.org/de/topics/marketing-kommunikation.html): 8 Ressourcen
-- [Messung & Bewertung](https://sustainableit-tools.isit-europe.org/de/topics/messung-bewertung.html): 97 Ressourcen
+- [Messung & Bewertung](https://sustainableit-tools.isit-europe.org/de/topics/messung-bewertung.html): 93 Ressourcen
 - [Organisatorischer Fahrplan](https://sustainableit-tools.isit-europe.org/de/topics/organisatorischer-fahrplan.html): 26 Ressourcen
-- [Referenzen & Leitfäden](https://sustainableit-tools.isit-europe.org/de/topics/referenzen-leitfaden.html): 14 Ressourcen
-- [Sensibilisierung & Schulung](https://sustainableit-tools.isit-europe.org/de/topics/sensibilisierung-schulung.html): 46 Ressourcen
+- [Referenzen & Leitfäden](https://sustainableit-tools.isit-europe.org/de/topics/referenzen-leitfaden.html): 12 Ressourcen
+- [Sensibilisierung & Schulung](https://sustainableit-tools.isit-europe.org/de/topics/sensibilisierung-schulung.html): 44 Ressourcen
 - [Web-Ökodesign](https://sustainableit-tools.isit-europe.org/de/topics/web-okodesign.html): 33 Ressourcen
-- [Webdesign](https://sustainableit-tools.isit-europe.org/de/topics/webdesign.html): 9 Ressourcen
+- [Webdesign](https://sustainableit-tools.isit-europe.org/de/topics/webdesign.html): 7 Ressourcen
 
 ## Seiten
 
