@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-12-18. 368 ressources.
+Généré le 2026-12-18. 373 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -511,6 +511,14 @@ Site : https://github.com/gwittebolle/claude-carbon — Fiche : https://sustaina
 Tableau de bord public du Sustainable AI Group (SAIG) qui estime la consommation d'énergie et les émissions de CO₂ de l'inférence des modèles d'IA — y compris les modèles fermés (GPT, Claude, Gemini) dont les fournisseurs ne communiquent pas ces chiffres. Fondé sur la méthodologie CLEER (Closed-model Latent Energy Estimation Range), il compare les modèles sur des cas d'usage représentatifs (chat, agents) en intégrant l'énergie des accélérateurs, des serveurs, du refroidissement et la fabrication du matériel, ainsi que l'intensité carbone du mix électrique, ajustable selon la région. Données et code partiellement ouverts (CC BY 4.0, Apache-2.0) ; l'usage commercial requiert une autorisation de SAIG.
 Site : https://cleerdash.sustainableaigroup.com/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/cleer-dashboard-cleerdash.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Mesure, Empreinte Carbone, Energie
 
+### compar:IA
+Arène publique de l'État français : vous posez une question, deux modèles de langage anonymes répondent, puis vous votez pour la réponse préférée. Le catalogue des modèles affiche une estimation de la consommation d'énergie de chaque réponse, calculée avec EcoLogits quand les données techniques le permettent. Gratuit, sans compte, en français. Code sous licence Apache 2.0, jeux de données ouverts.
+Site : https://comparia.beta.gouv.fr/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/compar-ia.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : IA, LLM, Énergie, Sensibilisation, Open Source
+
+### Eco2AI
+Bibliothèque Python qui suit la consommation d'énergie des CPU et GPU pendant l'exécution d'un script, par exemple l'entraînement d'un modèle, et en déduit les émissions de CO2 selon le facteur d'émission de la région. Deux lignes de code suffisent, et chaque exécution s'ajoute à un fichier CSV local. Licence Apache 2.0, documentation en anglais.
+Site : https://github.com/sb-ai-lab/Eco2AI — Fiche : https://sustainableit-tools.isit-europe.org/outils/eco2ai.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Énergie, Empreinte Carbone, Python, Open Source
+
 ### EcoLogits
 Bibliothèque Python open source qui estime la consommation d'énergie et l'empreinte environnementale des appels aux modèles d'IA générative (OpenAI, Anthropic, Mistral, Google, Hugging Face…). S'ajoute au code existant et rend les impacts visibles à chaque requête, texte, image ou vidéo. Projet porté par GenAI Impact.
 Site : https://ecologits.ai/latest/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/ecologits.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Mesure, Empreinte Carbone, Open Source
@@ -563,6 +571,14 @@ Site : https://mlco2.github.io/impact/ — Fiche : https://sustainableit-tools.i
 MOOC gratuit « IA Responsable » proposé par l'Académie NR, initiative de l'INR, sur les enjeux éthiques, environnementaux et de gouvernance de l'intelligence artificielle. Il compte six modules (M0 à M5) : introduction, trois chapitres thématiques, conclusion et quiz menant à un certificat. Durée d'environ une heure, ouvert à tous, en français, anglais et néerlandais.
 Site : https://www.academie-nr.org/mooc-ia/fr/index.html — Fiche : https://sustainableit-tools.isit-europe.org/outils/mooc-ia-responsable-academie-nr.html — Type : MOOC — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Formation, IA, INR
 
+### Optimum-Benchmark (Hugging Face)
+Outil de Hugging Face qui compare des modèles d'IA en entraînement et en inférence : latence, débit, mémoire et énergie consommée. Il couvre Transformers, Diffusers, vLLM ou llama.cpp, et mesure l'effet d'une quantification ou d'un changement de matériel. Il fait tourner le classement LLM-Perf. Licence Apache 2.0. Ses auteurs le disent encore en développement. Documentation en anglais.
+Site : https://github.com/huggingface/optimum-benchmark — Fiche : https://sustainableit-tools.isit-europe.org/outils/optimum-benchmark-hugging-face.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Énergie, Benchmark, Open Source
+
+### perun
+Paquet Python du Helmholtz AI qui mesure l'énergie consommée par un script ou une fonction à partir des capteurs Intel, NVIDIA et AMD. Il suit aussi les applications MPI réparties sur des centaines de nœuds, ce qui convient aux entraînements sur supercalculateur. S'utilise en ligne de commande ou en décorateur Python. Licence BSD-3, documentation en anglais.
+Site : https://github.com/Helmholtz-AI-Energy/perun — Fiche : https://sustainableit-tools.isit-europe.org/outils/perun.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Énergie, HPC, Python, Open Source
+
 ### Skill NR
 Règles d'écoconception (RGESN, GR491, Opquast, RGAA) portées vers 11 assistants IA de code — Claude Code, Continue, Cursor, GitHub Copilot, Gemini CLI, OpenCode, Mistral Vibe, Kilo, Codex, Kimi, ChatGPT — et 13 langages. Traduit ces référentiels français en règles actionnables : suggestions en temps réel pendant l'écriture du code, et revue a posteriori par des agents spécialisés qui citent le critère de conformité concerné.
 Site : https://github.com/Institut-du-Numerique-Responsable/green-skill — Fiche : https://sustainableit-tools.isit-europe.org/outils/skill-nr.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Éco-conception, RGESN, Open Source
@@ -574,6 +590,10 @@ Site : https://github.com/tensorflow/tfjs-models — Fiche : https://sustainable
 ### The turing way
 he Turing Way est un manuel de Data Science reproductible, éthique et collaborative. Nous impliquons et soutenons une communauté diversifiée de contributeurs pour rendre la science des données accessible, compréhensible et efficace pour tous. Notre objectif est de fournir toutes les informations dont les chercheurs et les scientifiques des données dans les universités, l'industrie et le secteur public ont besoin au début de leurs projets pour s'assurer qu'ils sont faciles à reproduire par la suite.
 Site : https://github.com/the-turing-way/the-turing-way — Fiche : https://sustainableit-tools.isit-europe.org/outils/the-turing-way.html — Type : Documentation — Public : Informaticien/Expert — Mots-clés : Data, Data Science, HandBook, Manuel, OpenData
+
+### Zeus (ML.ENERGY)
+Bibliothèque Python qui mesure l'énergie consommée par l'entraînement et l'inférence de modèles d'apprentissage profond, sur GPU NVIDIA et AMD, CPU, mémoire, Apple Silicon et Jetson. Elle propose aussi des optimiseurs qui réduisent cette consommation, et exporte ses mesures vers Prometheus. Projet de l'écosystème PyTorch, licence Apache 2.0. Documentation en anglais.
+Site : https://ml.energy/zeus/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/zeus-ml-energy.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Énergie, GPU, Mesure, Open Source
 
 ## Innovation et recherche
 

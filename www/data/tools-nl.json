@@ -6100,6 +6100,110 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "compar-ia",
+   "nom": "compar:IA",
+   "description": "Een publieke arena van de Franse overheid: je stelt een vraag, twee anonieme taalmodellen antwoorden en je stemt op het antwoord dat je verkiest. De modelcatalogus toont een schatting van het energieverbruik per antwoord, berekend met EcoLogits als er genoeg technische gegevens zijn. Gratis, zonder account, interface in het Frans. Code onder Apache 2.0-licentie, open datasets.",
+   "url": "https://comparia.beta.gouv.fr/",
+   "theme": "AI",
+   "domaine": "Transversaal",
+   "type": "Hulpmiddel",
+   "profil": "Algemeen publiek / Beginner",
+   "cout": "Gratis",
+   "tags": [
+    "AI",
+    "LLM",
+    "Energie",
+    "Bewustmaking",
+    "Open source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "zeus-ml-energy",
+   "nom": "Zeus (ML.ENERGY)",
+   "description": "Een Python-bibliotheek die het energieverbruik meet van het trainen en draaien van deep-learningmodellen, op NVIDIA- en AMD-GPU's, CPU's, geheugen, Apple Silicon en Jetson. Ze biedt ook optimizers die dat verbruik verlagen, en exporteert de metingen naar Prometheus. Onderdeel van het PyTorch-ecosysteem, Apache 2.0-licentie. Documentatie in het Engels.",
+   "url": "https://ml.energy/zeus/",
+   "theme": "AI",
+   "domaine": "Back-end",
+   "type": "Hulpmiddel",
+   "profil": "IT-professional / Expert",
+   "cout": "Gratis",
+   "tags": [
+    "AI",
+    "Energie",
+    "GPU",
+    "Meting",
+    "Open source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "eco2ai",
+   "nom": "Eco2AI",
+   "description": "Een Python-bibliotheek die het energieverbruik van CPU's en GPU's volgt terwijl een script draait, bijvoorbeeld het trainen van een model, en daaruit de CO2-uitstoot afleidt met de emissiefactor van de regio. Twee regels code volstaan, en elke run komt in een lokaal CSV-bestand. Apache 2.0-licentie, documentatie in het Engels.",
+   "url": "https://github.com/sb-ai-lab/Eco2AI",
+   "theme": "AI",
+   "domaine": "Back-end",
+   "type": "Hulpmiddel",
+   "profil": "IT-professional / Expert",
+   "cout": "Gratis",
+   "tags": [
+    "AI",
+    "Energie",
+    "CO2-voetafdruk",
+    "Python",
+    "Open source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "perun",
+   "nom": "perun",
+   "description": "Een Python-pakket van Helmholtz AI dat het energieverbruik van een script of functie meet via sensoren van Intel, NVIDIA en AMD. Het volgt ook MPI-toepassingen verspreid over honderden nodes, wat past bij training op een supercomputer. Te gebruiken via de opdrachtregel of als Python-decorator. BSD-3-licentie, documentatie in het Engels.",
+   "url": "https://github.com/Helmholtz-AI-Energy/perun",
+   "theme": "AI",
+   "domaine": "Back-end",
+   "type": "Hulpmiddel",
+   "profil": "IT-professional / Expert",
+   "cout": "Gratis",
+   "tags": [
+    "AI",
+    "Energie",
+    "HPC",
+    "Python",
+    "Open source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "optimum-benchmark-hugging-face",
+   "nom": "Optimum-Benchmark (Hugging Face)",
+   "description": "Een tool van Hugging Face die AI-modellen vergelijkt bij training en inferentie: latentie, doorvoer, geheugen en energieverbruik. Hij ondersteunt Transformers, Diffusers, vLLM en llama.cpp, en meet het effect van kwantisatie of ander hardware. Hij draait het LLM-Perf-klassement. Apache 2.0-licentie. De auteurs noemen hem nog in ontwikkeling. Documentatie in het Engels.",
+   "url": "https://github.com/huggingface/optimum-benchmark",
+   "theme": "AI",
+   "domaine": "Back-end",
+   "type": "Hulpmiddel",
+   "profil": "IT-professional / Expert",
+   "cout": "Gratis",
+   "tags": [
+    "AI",
+    "Energie",
+    "Benchmark",
+    "Open source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
   }
  ]
 }

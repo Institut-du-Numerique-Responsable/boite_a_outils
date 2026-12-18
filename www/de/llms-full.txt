@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — vollständiger Katalog
 
 Quelle: https://sustainableit-tools.isit-europe.org/de/ — Institute for Sustainable IT (ISIT).
-Erstellt am 2026-12-18. 354 Ressourcen.
+Erstellt am 2026-12-18. 359 Ressourcen.
 
 ## Barrierefreiheit & Inklusion
 
@@ -481,6 +481,14 @@ Website: https://github.com/gwittebolle/claude-carbon — Eintrag: https://susta
 Öffentliches Dashboard der Sustainable AI Group (SAIG), das den Energieverbrauch und die CO2-Emissionen der Inferenz von KI-Modellen schätzt, auch für geschlossene Modelle (GPT, Claude, Gemini), deren Anbieter diese Zahlen nicht veröffentlichen. Auf Grundlage der CLEER-Methodik (Closed-model Latent Energy Estimation Range) vergleicht es Modelle anhand repräsentativer Anwendungsfälle (Chat, Agenten) und berücksichtigt die Energie von Beschleunigern, Servern, Kühlung und Hardwareherstellung sowie die CO2-Intensität des Strommixes, regional einstellbar. Daten und Code sind teilweise offen (CC BY 4.0, Apache-2.0); die kommerzielle Nutzung erfordert die Genehmigung der SAIG.
 Website: https://cleerdash.sustainableaigroup.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/cleer-dashboard-cleerdash.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: KI, Messung, CO2-Fußabdruck, Energie
 
+### compar:IA
+Eine öffentliche Arena des französischen Staates: Sie stellen eine Frage, zwei anonyme Sprachmodelle antworten, und Sie stimmen für die bessere Antwort. Der Modellkatalog zeigt eine Schätzung des Energieverbrauchs jeder Antwort, berechnet mit EcoLogits, sofern genug technische Daten vorliegen. Kostenlos, ohne Konto, Oberfläche auf Französisch. Code unter Apache-2.0-Lizenz, offene Datensätze.
+Website: https://comparia.beta.gouv.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/compar-ia.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: KI, LLM, Energie, Sensibilisierung, Open Source
+
+### Eco2AI
+Eine Python-Bibliothek, die den Energieverbrauch von CPUs und GPUs während eines Skriptlaufs verfolgt, etwa beim Training eines Modells, und daraus die CO2-Emissionen mit dem Emissionsfaktor der Region ableitet. Zwei Codezeilen genügen, und jeder Lauf landet in einer lokalen CSV-Datei. Apache-2.0-Lizenz, Dokumentation auf Englisch.
+Website: https://github.com/sb-ai-lab/Eco2AI — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/eco2ai.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: KI, Energie, CO2-Fußabdruck, Python, Open Source
+
 ### EcoLogits
 Open-Source-Python-Bibliothek zur Schätzung des Energieverbrauchs und des ökologischen Fußabdrucks von Aufrufen generativer KI-Modelle (OpenAI, Anthropic, Mistral, Google, Hugging Face). Lässt sich in bestehenden Code einbinden und zeigt die Auswirkungen jeder Anfrage, ob Text, Bild oder Video. Betreut von GenAI Impact.
 Website: https://ecologits.ai/latest/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ecologits.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: KI, Auswirkungen
@@ -525,6 +533,14 @@ Website: https://christophm.github.io/interpretable-ml-book/ — Eintrag: https:
 ML CO2 Impact ist ein Online-Rechner, der die CO2-Emissionen von Machine-Learning-Berechnungen schätzt. Eingegeben werden Hardwaretyp, Nutzungsdauer, Cloud-Anbieter, Region, Kohlenstoffeffizienz und der Anteil gekaufter Kompensationen. Das Werkzeug liefert die Emissionen in kg CO2eq und eine LaTeX-Vorlage für Publikationen. Entwickelt wurde es von Schmidt, Luccioni, Lacoste und Dandres.
 Website: https://mlco2.github.io/impact/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ml-co2-impact.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: KI, Maschinelles Lernen
 
+### Optimum-Benchmark (Hugging Face)
+Ein Werkzeug von Hugging Face, das KI-Modelle bei Training und Inferenz vergleicht: Latenz, Durchsatz, Speicher und Energieverbrauch. Es unterstützt Transformers, Diffusers, vLLM und llama.cpp und misst die Wirkung einer Quantisierung oder eines Hardwarewechsels. Es betreibt die LLM-Perf-Rangliste. Apache-2.0-Lizenz. Die Autoren bezeichnen es noch als in Entwicklung. Dokumentation auf Englisch.
+Website: https://github.com/huggingface/optimum-benchmark — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/optimum-benchmark-hugging-face.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: KI, Energie, Benchmark, Open Source
+
+### perun
+Ein Python-Paket von Helmholtz AI, das den Energieverbrauch eines Skripts oder einer Funktion über Sensoren von Intel, NVIDIA und AMD misst. Es verfolgt auch MPI-Anwendungen über Hunderte von Knoten, was zum Training auf einem Supercomputer passt. Nutzbar über die Kommandozeile oder als Python-Dekorator. BSD-3-Lizenz, Dokumentation auf Englisch.
+Website: https://github.com/Helmholtz-AI-Energy/perun — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/perun.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: KI, Energie, HPC, Python, Open Source
+
 ### Responsible AI course (Académie NR)
 Kostenloser MOOC "Verantwortungsvolle KI" der Académie NR, einer Initiative des Institut du Numérique Responsable (INR), zu den ethischen, ökologischen und Governance-Fragen der künstlichen Intelligenz. Sechs Module (M0 bis M5): Einführung, drei Themenkapitel, Fazit und ein Quiz mit Zertifikat. Dauer etwa eine Stunde, offen für alle, auf Französisch, Englisch und Niederländisch.
 Website: https://www.academie-nr.org/mooc-ia/fr/index.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/responsible-ai-course-academie-nr.html — Typ: MOOC — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Schulung, KI, ISIT
@@ -540,6 +556,10 @@ Website: https://github.com/tensorflow/tfjs-models — Eintrag: https://sustaina
 ### The Turing Way
 The Turing Way ist ein Handbuch für reproduzierbare, ethische und kollaborative Data Science. Das Projekt bindet eine vielfältige Gemeinschaft von Beitragenden ein und unterstützt sie, damit Data Science für alle zugänglich, verständlich und wirksam wird. Ziel ist es, Forschenden und Data Scientists aus Wissenschaft, Industrie und öffentlichem Sektor zu Projektbeginn alle Informationen zu geben, die nötig sind, damit sich ihre Arbeit später leicht wiederholen lässt.
 Website: https://github.com/the-turing-way/the-turing-way — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/the-turing-way.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Daten, Data Science, Handbuch, Open Data
+
+### Zeus (ML.ENERGY)
+Eine Python-Bibliothek, die den Energieverbrauch beim Training und bei der Inferenz von Deep-Learning-Modellen misst, auf NVIDIA- und AMD-GPUs, CPUs, Arbeitsspeicher, Apple Silicon und Jetson. Sie bietet auch Optimierer, die diesen Verbrauch senken, und exportiert ihre Messwerte nach Prometheus. Teil des PyTorch-Ökosystems, Apache-2.0-Lizenz. Dokumentation auf Englisch.
+Website: https://ml.energy/zeus/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/zeus-ml-energy.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: KI, Energie, GPU, Messung, Open Source
 
 ## Marketing & Kommunikation
 

@@ -6113,6 +6113,110 @@
    "lien_ok": "ok",
    "verifie_le": "2026-08-15",
    "ajoute_le": "2024"
+  },
+  {
+   "id": "compar-ia",
+   "nom": "compar:IA",
+   "description": "A public arena run by the French government: you ask a question, two anonymous language models answer, and you vote for the answer you prefer. The model catalogue shows an estimate of the energy each answer uses, computed with EcoLogits when enough technical data exists. Free, no account, interface in French. Code under the Apache 2.0 licence, open datasets.",
+   "url": "https://comparia.beta.gouv.fr/",
+   "theme": "AI",
+   "domaine": "Transverse",
+   "type": "Tool",
+   "profil": "General public / Beginner",
+   "cout": "Free",
+   "tags": [
+    "AI",
+    "LLM",
+    "Energy",
+    "Awareness",
+    "Open source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "zeus-ml-energy",
+   "nom": "Zeus (ML.ENERGY)",
+   "description": "A Python library that measures the energy used to train and run deep learning models, on NVIDIA and AMD GPUs, CPUs, memory, Apple Silicon and Jetson. It also offers optimisers that cut this consumption, and exports its measurements to Prometheus. Part of the PyTorch ecosystem, Apache 2.0 licence.",
+   "url": "https://ml.energy/zeus/",
+   "theme": "AI",
+   "domaine": "Back-end",
+   "type": "Tool",
+   "profil": "IT professional / Expert",
+   "cout": "Free",
+   "tags": [
+    "AI",
+    "Energy",
+    "GPU",
+    "Measurement",
+    "Open source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "eco2ai",
+   "nom": "Eco2AI",
+   "description": "A Python library that tracks the energy used by CPUs and GPUs while a script runs, such as a model training, and derives the CO2 emissions from the emission factor of the region. Two lines of code are enough, and each run is appended to a local CSV file. Apache 2.0 licence.",
+   "url": "https://github.com/sb-ai-lab/Eco2AI",
+   "theme": "AI",
+   "domaine": "Back-end",
+   "type": "Tool",
+   "profil": "IT professional / Expert",
+   "cout": "Free",
+   "tags": [
+    "AI",
+    "Energy",
+    "Carbon footprint",
+    "Python",
+    "Open source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "perun",
+   "nom": "perun",
+   "description": "A Python package from Helmholtz AI that measures the energy used by a script or function, from Intel, NVIDIA and AMD sensors. It also tracks MPI applications spread over hundreds of nodes, which suits training on a supercomputer. Use it from the command line or as a Python decorator. BSD-3 licence.",
+   "url": "https://github.com/Helmholtz-AI-Energy/perun",
+   "theme": "AI",
+   "domaine": "Back-end",
+   "type": "Tool",
+   "profil": "IT professional / Expert",
+   "cout": "Free",
+   "tags": [
+    "AI",
+    "Energy",
+    "HPC",
+    "Python",
+    "Open source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "optimum-benchmark-hugging-face",
+   "nom": "Optimum-Benchmark (Hugging Face)",
+   "description": "A Hugging Face tool that compares AI models in training and inference: latency, throughput, memory and energy used. It covers Transformers, Diffusers, vLLM and llama.cpp, and measures the effect of quantisation or a hardware change. It runs the LLM-Perf leaderboard. Apache 2.0 licence. Its authors still describe it as work in progress.",
+   "url": "https://github.com/huggingface/optimum-benchmark",
+   "theme": "AI",
+   "domaine": "Back-end",
+   "type": "Tool",
+   "profil": "IT professional / Expert",
+   "cout": "Free",
+   "tags": [
+    "AI",
+    "Energy",
+    "Benchmark",
+    "Open source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
   }
  ]
 }

@@ -747,6 +747,87 @@ NOUVELLES = [
         "cout": "Gratuit",
         "tags": ["Données personnelles", "Sécurité", "Fuite de données", "Phishing"],
     },
+    # --- Mesure de l'empreinte de l'IA, outils open source (décembre 2026) --
+    {
+        "nom": "compar:IA",
+        "description": "Arène publique de l'État français : vous posez une question, deux modèles "
+                       "de langage anonymes répondent, puis vous votez pour la réponse préférée. "
+                       "Le catalogue des modèles affiche une estimation de la consommation "
+                       "d'énergie de chaque réponse, calculée avec EcoLogits quand les données "
+                       "techniques le permettent. Gratuit, sans compte, en français. Code sous "
+                       "licence Apache 2.0, jeux de données ouverts.",
+        "url": "https://comparia.beta.gouv.fr/",
+        "theme": "IA",
+        "domaine": "Transverse",
+        "type": "Outil",
+        "profil": "Tout public/débutant",
+        "cout": "Gratuit",
+        "tags": ["IA", "LLM", "Énergie", "Sensibilisation", "Open Source"],
+    },
+    {
+        "nom": "Zeus (ML.ENERGY)",
+        "description": "Bibliothèque Python qui mesure l'énergie consommée par l'entraînement "
+                       "et l'inférence de modèles d'apprentissage profond, sur GPU NVIDIA et "
+                       "AMD, CPU, mémoire, Apple Silicon et Jetson. Elle propose aussi des "
+                       "optimiseurs qui réduisent cette consommation, et exporte ses mesures "
+                       "vers Prometheus. Projet de l'écosystème PyTorch, licence Apache 2.0. "
+                       "Documentation en anglais.",
+        "url": "https://ml.energy/zeus/",
+        "theme": "IA",
+        "domaine": "Back-end",
+        "type": "Outil",
+        "profil": "Informaticien/Expert",
+        "cout": "Gratuit",
+        "tags": ["IA", "Énergie", "GPU", "Mesure", "Open Source"],
+    },
+    {
+        "nom": "Eco2AI",
+        "description": "Bibliothèque Python qui suit la consommation d'énergie des CPU et GPU "
+                       "pendant l'exécution d'un script, par exemple l'entraînement d'un modèle, "
+                       "et en déduit les émissions de CO2 selon le facteur d'émission de la "
+                       "région. Deux lignes de code suffisent, et chaque exécution s'ajoute à "
+                       "un fichier CSV local. Licence Apache 2.0, documentation en anglais.",
+        "url": "https://github.com/sb-ai-lab/Eco2AI",
+        "theme": "IA",
+        "domaine": "Back-end",
+        "type": "Outil",
+        "profil": "Informaticien/Expert",
+        "cout": "Gratuit",
+        "tags": ["IA", "Énergie", "Empreinte Carbone", "Python", "Open Source"],
+    },
+    {
+        "nom": "perun",
+        "description": "Paquet Python du Helmholtz AI qui mesure l'énergie consommée par un "
+                       "script ou une fonction à partir des capteurs Intel, NVIDIA et AMD. Il "
+                       "suit aussi les applications MPI réparties sur des centaines de nœuds, "
+                       "ce qui convient aux entraînements sur supercalculateur. S'utilise en "
+                       "ligne de commande ou en décorateur Python. Licence BSD-3, documentation "
+                       "en anglais.",
+        "url": "https://github.com/Helmholtz-AI-Energy/perun",
+        "theme": "IA",
+        "domaine": "Back-end",
+        "type": "Outil",
+        "profil": "Informaticien/Expert",
+        "cout": "Gratuit",
+        "tags": ["IA", "Énergie", "HPC", "Python", "Open Source"],
+    },
+    {
+        "nom": "Optimum-Benchmark (Hugging Face)",
+        "description": "Outil de Hugging Face qui compare des modèles d'IA en entraînement et en "
+                       "inférence : latence, débit, mémoire et énergie consommée. Il couvre "
+                       "Transformers, Diffusers, vLLM ou llama.cpp, et mesure l'effet d'une "
+                       "quantification ou d'un changement de matériel. Il fait tourner le "
+                       "classement LLM-Perf. Licence Apache 2.0. Ses auteurs le disent encore "
+                       "en développement. Documentation en anglais.",
+        "url": "https://github.com/huggingface/optimum-benchmark",
+        "theme": "IA",
+        "domaine": "Back-end",
+        "type": "Outil",
+        "profil": "Informaticien/Expert",
+        "cout": "Gratuit",
+        "tags": ["IA", "Énergie", "Benchmark", "Open Source"],
+    },
+    # Scaphandre : déjà au catalogue (thème « Gestion de l'énergie et des ressources »).
 ]
 
 
