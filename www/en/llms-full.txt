@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — full catalogue
 
 Source: https://sustainableit-tools.isit-europe.org/en/ — Institute for Sustainable IT (ISIT).
-Generated on 2026-12-18. 365 resources.
+Generated on 2026-12-18. 363 resources.
 
 ## AI
 
@@ -394,7 +394,7 @@ This MOOC offers a vision of responsible management that can be relevant as much
 Website: https://www.ulaval.ca/etudes/mooc-formation-en-ligne-ouverte-a-tous/le-management-responsable — Entry: https://sustainableit-tools.isit-europe.org/en/tools/responsible-management.html — Audience: Content creator / Intermediate — Keywords: MOOC, Training
 
 ### Small gestures will not be enough
-Interview series from Time for the Planet on why individual eco-gestures cannot substitute for structural change.
+Interview series from Team for the Planet on why individual eco-gestures cannot substitute for structural change.
 Website: https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1 — Entry: https://sustainableit-tools.isit-europe.org/en/tools/small-gestures-will-not-be-enough.html — Type: Video — Audience: General public / Beginner — Access: Free — Keywords: Understand, Dérèglement climatique, Interviews
 
 ### Socially sustainable development
@@ -420,10 +420,6 @@ Website: https://www.academie-nr.org/mooc-sensibilisation/fr/index.html — Entr
 ### Sustainable IT course — full programme (Académie NR)
 Eleven modules covering the fundamentals of sustainable IT: environmental, social, economic and geopolitical impacts, then concrete solutions. The INR academy's reference programme.
 Website: https://www.academie-nr.org/mooc-nr/fr/index.html — Entry: https://sustainableit-tools.isit-europe.org/en/tools/sustainable-it-course-full-programme-academie-nr.html — Type: MOOC — Audience: General public / Beginner — Access: Free — Keywords: Training, Awareness, INR
-
-### Team for the Planet videos
-Interview series produced by Team for the Planet on climate solutions and the companies attempting them.
-Website: https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1 — Entry: https://sustainableit-tools.isit-europe.org/en/tools/team-for-the-planet-videos.html — Type: Video — Audience: General public / Beginner — Access: Free
 
 ### The gdpr workshop
 A new online training course open to all (MOOC) entitled "The RGPD workshop", offers professionals the opportunity to discover, or better, to understand the RGPD. It thus makes it possible to initiate compliance with their organization and to help raise awareness among operational staff.
@@ -1327,10 +1323,6 @@ Website: https://www.rtings.com/tv/reviews/by-size/size-to-distance-relationship
 
 ## Web design
 
-### Designing for guidance
-Tool proposed by Microsoft to be more inclusive and help reduce the digital divide (Support in EN)
-Website: https://inclusive.microsoft.design/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/designing-for-guidance.html — Type: Infographic — Audience: IT professional / Expert — Keywords: Design, Inclusion
-
 ### DINUM sustainable IT toolbox
 Deliberately short curated list from the French government digital directorate, presenting a classification alongside its recommended tools.
 Website: https://ecoresponsable.numerique.gouv.fr/publications/boite-outils/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/dinum-sustainable-it-toolbox.html — Type: Guide / Framework — Audience: Content creator / Intermediate — Access: Free — Keywords: DINUM, RGESN, ToolBox
@@ -1345,7 +1337,7 @@ Website: https://codegouvfr.github.io/eleventy-dsfr/ — Entry: https://sustaina
 
 ### Inclusive design toolkit
 Toolkits available to identify reasons for inclusion / exclusion
-Website: https://inclusive.microsoft.design/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/inclusive-design-toolkit.html — Type: Infographic — Audience: IT professional / Expert — Keywords: Design, Inclusion
+Website: https://inclusive.microsoft.design/tools-and-guidance — Entry: https://sustainableit-tools.isit-europe.org/en/tools/inclusive-design-toolkit.html — Type: Infographic — Audience: IT professional / Expert — Keywords: Design, Inclusion
 
 ### Lisio
 Dynamic site reader, accessibility, carbon impact ...

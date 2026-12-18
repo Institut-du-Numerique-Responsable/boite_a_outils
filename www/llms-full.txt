@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-12-18. 379 ressources.
+Généré le 2026-12-18. 377 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -186,10 +186,6 @@ Site : https://fr.wordpress.org/plugins/wp-accessibility/ — Fiche : https://su
 C'est un référentiel un peu comme celui que nous proposons, dans lequel la liste est volontairement réduite pour présenter une classification et les outils proposés par la DINUM. Il est rappellé comme pour notre référentiel que cette liste bien que construite avec des experts n'engage en rien la fiabilité des méthodologies utilisées, le code ou la qualité des outils.
 Site : https://ecoresponsable.numerique.gouv.fr/publications/boite-outils/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/boite-a-outils-nr-de-la-dinum.html — Type : Guide / Référentiel — Public : Créateur contenu/Intermédiaire — Accès : Gratuit — Mots-clés : DINUM, RGESN, ToolBox
 
-### Designing for guidance
-Outil proposé par Microsoft pour être plus inclusif et permettre de réduire la fracture numérique (Support en EN)
-Site : https://inclusive.microsoft.design/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/designing-for-guidance.html — Type : Infographie — Public : Informaticien/Expert — Mots-clés : Design, Inclusion
-
 ### Ecodit
 Outils réalisé par Keleo sur la base du GR491 et du Référentiel général d'écoconception de services numériques (RGESN) dans le but d'évaluer l'impact environnemental d'une solution numérique.
 Site : https://ecodit.keleo.fr/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/ecodit.html — Type : Outil — Public : Créateur contenu/Intermédiaire — Accès : Gratuit
@@ -208,7 +204,7 @@ Site : https://codegouvfr.github.io/eleventy-dsfr/ — Fiche : https://sustainab
 
 ### Inclusive design toolkit
 Toolkits disponibles pour identifier les motifs d'inclusion/exclusion
-Site : https://inclusive.microsoft.design/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/inclusive-design-toolkit.html — Type : Infographie — Public : Informaticien/Expert — Mots-clés : Design, Inclusion
+Site : https://inclusive.microsoft.design/tools-and-guidance — Fiche : https://sustainableit-tools.isit-europe.org/outils/inclusive-design-toolkit.html — Type : Infographie — Public : Informaticien/Expert — Mots-clés : Design, Inclusion
 
 ### Lisio
 Lecteur dynamique des sites, accessibilité, impact carbone...
@@ -962,7 +958,7 @@ Ce MOOC à vocation à vous informer quant aux 17 objectifs du développement du
 Site : https://www.my-mooc.com/fr/mooc/objectifs-de-developpement-durable/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/objectifs-de-developpement-durable.html — Mots-clés : Formation
 
 ### Pisser sous la douche ne suffira pas
-Série d'interviews proposée par Time for the Planet
+Série d'interviews proposée par Team for the Planet
 Site : https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1 — Fiche : https://sustainableit-tools.isit-europe.org/outils/pisser-sous-la-douche-ne-suffira-pas.html — Type : Vidéo — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Comprendre, Dérèglement climatique, Interviews
 
 ### Principes de l’ingénierie logicielle durable
@@ -1000,10 +996,6 @@ Site : https://ilnousfautunplan.fr/ — Fiche : https://sustainableit-tools.isit
 ### Thinkerview
 Thinkerview a pour objectifs de mettre à l’épreuve les discours en décelant leurs failles, leurs limites. Mais aussi écouter les points de vue peu médiatisés afin d’élargir nos prismes de lecture et appréhender toute la complexité des enjeux actuels et futurs de notre monde.
 Site : https://www.thinkerview.com/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/thinkerview.html — Type : Documentation — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Climat, Economie, Industrie, S'informer
-
-### Videos Team for the Planet
-Série d'interviews proposée par Team for the Planet
-Site : https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1 — Fiche : https://sustainableit-tools.isit-europe.org/outils/videos-team-for-the-planet.html — Type : Vidéo — Public : Tout public/débutant — Accès : Gratuit
 
 ### Wiki nr
 Wiki du Numérique Responsable. Version beta. Work in progress

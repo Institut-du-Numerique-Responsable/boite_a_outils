@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — volledige catalogus
 
 Bron: https://sustainableit-tools.isit-europe.org/nl/ — Institute for Sustainable IT (ISIT).
-Gegenereerd op 2026-12-18. 365 hulpmiddelen.
+Gegenereerd op 2026-12-18. 363 hulpmiddelen.
 
 ## AI
 
@@ -240,7 +240,7 @@ Deze MOOC biedt een visie op verantwoord management, bruikbaar zowel in het dage
 Website: https://www.ulaval.ca/etudes/mooc-formation-en-ligne-ouverte-a-tous/le-management-responsable — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/responsible-management.html — Doelgroep: Contentmaker / Gemiddeld — Trefwoorden: MOOC, Opleiding
 
 ### Small gestures will not be enough
-Interviewreeks van Time for the Planet over de reden waarom individuele ecogebaren geen vervanging zijn voor structurele verandering.
+Interviewreeks van Team for the Planet over de reden waarom individuele ecogebaren geen vervanging zijn voor structurele verandering.
 Website: https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1 — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/small-gestures-will-not-be-enough.html — Type: Video — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Begrijpen, Klimaatontwrichting, Interviews
 
 ### Socially sustainable development
@@ -266,10 +266,6 @@ Website: https://www.academie-nr.org/mooc-sensibilisation/fr/index.html — Fich
 ### Sustainable IT course — full programme (Académie NR)
 Elf modules over de grondbeginselen van duurzame IT: ecologische, sociale, economische en geopolitieke impact, gevolgd door concrete oplossingen. Het referentieprogramma van de academie van ISIT.
 Website: https://www.academie-nr.org/mooc-nr/fr/index.html — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/sustainable-it-course-full-programme-academie-nr.html — Type: MOOC — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Opleiding, Bewustmaking, ISIT
-
-### Team for the Planet videos
-Interviewreeks van Team for the Planet over klimaatoplossingen en de bedrijven die ze proberen waar te maken.
-Website: https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1 — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/team-for-the-planet-videos.html — Type: Video — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis
 
 ### The gdpr workshop
 Deze online opleiding voor iedereen, « De AVG-workshop », laat professionals de algemene verordening gegevensbescherming ontdekken en beter begrijpen. Ze helpt de conformiteit van de organisatie op gang te brengen en het operationele personeel bewust te maken.
@@ -1455,10 +1451,6 @@ Website: https://yslow.org — Fiche: https://sustainableit-tools.isit-europe.or
 
 ## Webdesign
 
-### Designing for guidance
-Hulpmiddel van Microsoft om inclusiever te werken en de digitale kloof te helpen verkleinen (documentatie in het Engels).
-Website: https://inclusive.microsoft.design/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/designing-for-guidance.html — Type: Infografiek — Doelgroep: IT-professional / Expert — Trefwoorden: Design, Inclusie
-
 ### DINUM sustainable IT toolbox
 Bewust korte, geselecteerde lijst van het Franse directoraat voor digitale zaken, met een indeling en de aanbevolen hulpmiddelen.
 Website: https://ecoresponsable.numerique.gouv.fr/publications/boite-outils/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/dinum-sustainable-it-toolbox.html — Type: Gids / Referentiekader — Doelgroep: Contentmaker / Gemiddeld — Toegang: Gratis — Trefwoorden: DINUM, RGESN, Toolbox
@@ -1473,7 +1465,7 @@ Website: https://codegouvfr.github.io/eleventy-dsfr/ — Fiche: https://sustaina
 
 ### Inclusive design toolkit
 Toolkits om redenen voor inclusie en uitsluiting in kaart te brengen.
-Website: https://inclusive.microsoft.design/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/inclusive-design-toolkit.html — Type: Infografiek — Doelgroep: IT-professional / Expert — Trefwoorden: Design, Inclusie
+Website: https://inclusive.microsoft.design/tools-and-guidance — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/inclusive-design-toolkit.html — Type: Infografiek — Doelgroep: IT-professional / Expert — Trefwoorden: Design, Inclusie
 
 ### Lisio
 Dynamische sitelezer, toegankelijkheid, koolstofimpact.

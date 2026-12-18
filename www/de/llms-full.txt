@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — vollständiger Katalog
 
 Quelle: https://sustainableit-tools.isit-europe.org/de/ — Institute for Sustainable IT (ISIT).
-Erstellt am 2026-12-18. 365 Ressourcen.
+Erstellt am 2026-12-18. 363 Ressourcen.
 
 ## Barrierefreiheit & Inklusion
 
@@ -1272,7 +1272,7 @@ Dieser MOOC bietet eine Sicht auf verantwortungsvolles Management, die sowohl f�
 Website: https://www.ulaval.ca/etudes/mooc-formation-en-ligne-ouverte-a-tous/le-management-responsable — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/responsible-management.html — Zielgruppe: Content-Ersteller / Fortgeschrittene — Schlagwörter: MOOC, Schulung
 
 ### Small gestures will not be enough
-Interviewreihe von Time for the Planet darüber, warum individuelle Öko-Gesten strukturellen Wandel nicht ersetzen können.
+Interviewreihe von Team for the Planet darüber, warum individuelle Öko-Gesten strukturellen Wandel nicht ersetzen können.
 Website: https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1 — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/small-gestures-will-not-be-enough.html — Typ: Video — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Verstehen, Klimakrise, Interviews
 
 ### Socially sustainable development
@@ -1298,10 +1298,6 @@ Website: https://www.academie-nr.org/mooc-sensibilisation/fr/index.html — Eint
 ### Sustainable IT course — full programme (Académie NR)
 Elf Module zu den Grundlagen der nachhaltigen IT: ökologische, soziale, wirtschaftliche und geopolitische Auswirkungen, danach konkrete Lösungen. Das Referenzprogramm der Akademie des ISIT.
 Website: https://www.academie-nr.org/mooc-nr/fr/index.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-it-course-full-programme-academie-nr.html — Typ: MOOC — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Schulung, Sensibilisierung, ISIT
-
-### Team for the Planet videos
-Interviewreihe von Team for the Planet zu Klimalösungen und den Unternehmen, die sie umzusetzen versuchen.
-Website: https://www.youtube.com/playlist?list=PLVVOLHF0dCQjfYKJIxpabFTB9iXq1G2LC&cbrd=1&ucbcb=1 — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/team-for-the-planet-videos.html — Typ: Video — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos
 
 ### The gdpr workshop
 Diese Online-Schulung für alle (MOOC), "Der DSGVO-Workshop", bietet Fachleuten die Möglichkeit, die DSGVO kennenzulernen und besser zu verstehen. So lässt sich die Compliance der Organisation anstoßen und das operative Personal sensibilisieren.
@@ -1455,10 +1451,6 @@ Website: https://yslow.org — Eintrag: https://sustainableit-tools.isit-europe.
 
 ## Webdesign
 
-### Designing for guidance
-Werkzeug von Microsoft, um inklusiver zu arbeiten und zur Verringerung der digitalen Kluft beizutragen (Dokumentation auf Englisch).
-Website: https://inclusive.microsoft.design/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/designing-for-guidance.html — Typ: Infografik — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Design, Inklusion
-
 ### DINUM sustainable IT toolbox
 Bewusst kurze, ausgewählte Liste der französischen Digitaldirektion, mit einer Gliederung und den empfohlenen Werkzeugen.
 Website: https://ecoresponsable.numerique.gouv.fr/publications/boite-outils/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/dinum-sustainable-it-toolbox.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: DINUM, RGESN, Toolbox
@@ -1473,7 +1465,7 @@ Website: https://codegouvfr.github.io/eleventy-dsfr/ — Eintrag: https://sustai
 
 ### Inclusive design toolkit
 Toolkits, um Gründe für Inklusion und Ausgrenzung sichtbar zu machen.
-Website: https://inclusive.microsoft.design/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/inclusive-design-toolkit.html — Typ: Infografik — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Design, Inklusion
+Website: https://inclusive.microsoft.design/tools-and-guidance — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/inclusive-design-toolkit.html — Typ: Infografik — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Design, Inklusion
 
 ### Lisio
 Dynamischer Website-Reader, Barrierefreiheit, CO2-Auswirkungen.
