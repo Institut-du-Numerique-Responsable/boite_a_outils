@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-12-17. 385 ressources.
+Généré le 2026-12-18. 379 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -165,7 +165,7 @@ Obtenez une base solide en accessibilité numérique pour que vos sites Web et a
 Site : https://www.edx.org/learn/web-accessibility/the-world-wide-web-consortium-w3c-introduction-to-web-accessibility — Fiche : https://sustainableit-tools.isit-europe.org/outils/w3c-web-accessibility.html — Type : Documentation — Public : Informaticien/Expert — Mots-clés : Accessibilité, Formation, W3C, Web
 
 ### Wah (wordpress)
-Plugin Accessibilite pour WordPress
+WP Accessibility Helper : extension WordPress qui ajoute une barre d'accessibilité (taille du texte, contraste, polices lisibles) et corrige des défauts d'accessibilité courants.
 Site : https://fr.wordpress.org/plugins/wp-accessibility-helper/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/wah-wordpress.html — Type : Outil — Public : Informaticien/Expert — Mots-clés : Accessibilité, WordPress
 
 ### Wave webaim
@@ -177,7 +177,7 @@ Test et API pour evaluer l'accessibilité d'un site web externe ou interne
 Site : https://www.webaccessibility.com/tools/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/webaccessibility.html — Type : Outil — Public : Créateur contenu/Intermédiaire — Mots-clés : API, Accessibilité
 
 ### Wp accessibility (wordpress)
-Plugin Accessibilite pour WordPress
+WP Accessibility : extension WordPress qui corrige des défauts d'accessibilité courants des thèmes, comme les liens d'évitement, les textes alternatifs manquants et l'attribut de langue.
 Site : https://fr.wordpress.org/plugins/wp-accessibility/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/wp-accessibility-wordpress.html — Type : Outil — Public : Informaticien/Expert — Mots-clés : Accessibilité, WordPress
 
 ## Conception web
@@ -353,10 +353,6 @@ Site : https://www.france-grilles.fr/wp-content/uploads/2018/04/ModeleSMP_PRESOF
 Guide de l'ANCT à destination des structures mutualisatrices — syndicats mixtes et opérateurs de territoire — qui souhaitent accompagner plusieurs collectivités dans leur démarche numérique responsable.
 Site : https://lesbases.anct.gouv.fr/ressources/proposer-un-accompagnement-numerique-responsable — Fiche : https://sustainableit-tools.isit-europe.org/outils/proposer-un-accompagnement-numerique-responsable-anct.html — Type : Guide / Référentiel — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Collectivités, Démarche, Secteur public
 
-### Recommandation pour les datacenter de green it swtzerland
-Catalogue de recommandation et de bonnes pratiques pour les centres de données (datacenter)
-Site : https://greenit-switzerland.ch/de/cc-mesures/?lang=fr — Fiche : https://sustainableit-tools.isit-europe.org/outils/recommandation-pour-les-datacenter-de-green-it-swtzerland.html — Type : Guide / Référentiel — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Bonnes Pratiques, Data Center, Mesure
-
 ### Recommandations pour les DataCenter de Green IT Swtzerland
 Catalogue de recommandation et de bonnes pratiques pour les centres de données (datacenter) proposé par GreenIT Suisse - Les recommandations sont classée par éffets et par couts associés
 Site : https://greenit-switzerland.ch/de/cc-mesures/?lang=fr — Fiche : https://sustainableit-tools.isit-europe.org/outils/recommandations-pour-les-datacenter-de-green-it-swtzerland.html — Type : Guide / Référentiel — Public : Informaticien/Expert — Accès : Gratuit
@@ -496,9 +492,9 @@ Site : https://www.tomhegen.com/collections/the-lithium-series-i — Fiche : htt
 Ce questionnaire est propsoé par Green IT Switzerland et vous permet de déterminer dans quelle mesure votre centre de calcul satisfait les best practices en matière d'efficacité énergétique et où, le cas échéant, se situe le potentiel d'amélioration.
 Site : https://greenit-switzerland.ch/de/evaluation-cc/?lang=fr — Fiche : https://sustainableit-tools.isit-europe.org/outils/questionnaire-d-evaluation-energetique-de-green-it-switzerland.html — Type : Guide / Référentiel — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Bonnes Pratiques, Data Center, Efficacité Energétique, Energie, Evaluation, Mesure
 
-### Scaphandre (Hubblo)
+### Scaphandre
 Agent de métrologie énergétique open source, écrit en Rust, qui mesure la consommation électrique d'une machine et l'attribue processus par processus. Fonctionne sur serveur physique comme en machine virtuelle, et s'expose à Prometheus.
-Site : https://github.com/hubblo-org/scaphandre — Fiche : https://sustainableit-tools.isit-europe.org/outils/scaphandre-hubblo.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Mesure, Energie, Open Source
+Site : https://github.com/hubblo-org/scaphandre — Fiche : https://sustainableit-tools.isit-europe.org/outils/scaphandre.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Mesure, Energie, Open Source
 
 ### ShortPixel
 Outils permettant de compresser des images (jusqu'à 20 d'un seul coup) et d'analyser un site web
@@ -514,9 +510,9 @@ Site : https://www.swisstransfer.com/fr — Fiche : https://sustainableit-tools.
 Bibliothèque Python pour la sécurité de l'apprentissage automatique. ART fournit des outils qui permettent aux développeurs et aux chercheurs de défendre et d'évaluer les modèles et les applications d'apprentissage (ML) contre les menaces adverses. ART prend en charge tous les frameworks d'apprentissage automatique populaires (TensorFlow, Keras, PyTorch, MXNet, scikit-learn, XGBoost, LightGBM, CatBoost, GPy, etc.), tous les types de données (images, tableaux, audio, vidéo, etc.) et l'apprentissage automatique des tâches (classification, détection d'objets, reconnaissance vocale, génération, certification, etc.).
 Site : https://github.com/Trusted-AI/adversarial-robustness-toolbox — Fiche : https://sustainableit-tools.isit-europe.org/outils/adversarial-robustness-toolbox.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : IA, Machine Learning
 
-### Aequitas Framework
+### Aequitas
 aequitas est une boîte à outils open-source de vérification des biais et de ML équitable destinée aux scientifiques des données, aux chercheurs en apprentissage automatique et aux décideurs politiques. L'objectif de ce paquetage est de fournir un outil facile à utiliser et transparent pour l'audit des prédicteurs, ainsi que pour l'expérimentation des méthodes de ML équitable dans des contextes de classification binaire.
-Site : https://github.com/dssg/aequitas — Fiche : https://sustainableit-tools.isit-europe.org/outils/aequitas-framework.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit
+Site : https://github.com/dssg/aequitas — Fiche : https://sustainableit-tools.isit-europe.org/outils/aequitas.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit
 
 ### Ai fairness 360 (aif360)
 Bibliothèque open-source regroupant des techniques pour détecter et atténuer les biais dans les modèles d'apprentissage automatique tout au long du cycle de vie des applications d'IA. Le package AI Fairness 360 est disponible en Python et R.
@@ -720,10 +716,6 @@ Découvrez le projet Marketing Digital Responsable : manifeste et référentiel.
 Site : https://marketingdigitalresponsable.org/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/referentiel-pour-un-marketing-digital-responsable.html — Type : Guide / Référentiel
 
 ## Respect de la vie privée, transparence et éthique
-
-### Aequitas
-Framework d'audit des préjugés open source pour les développeurs, les analystes et les décideurs de l'apprentissage automatique afin d'auditer les modèles d'apprentissage automatique pour la discrimination et les préjugés, et prendre des décisions éclairées et équitables concernant le développement et le déploiement d'outils d'évaluation prédictive des risques.
-Site : https://datasciencepublicpolicy.org/our-work/tools-guides/aequitas/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/aequitas.html — Mots-clés : Ethique
 
 ### Alerte fuite de données Unlock My Data
 Guide interactif pas à pas pour réagir après une alerte de fuite de données : vérifier si l'alerte est réelle, distinguer un phishing d'un incident avéré, changer les mots de passe concernés, activer la double authentification et sécuriser les comptes critiques.
@@ -1077,10 +1069,6 @@ Site : https://gitlab.com/hashbangfr/coldcms — Fiche : https://sustainableit-t
 Testez, analysez et optimisez votre site web
 Site : https://www.dareboost.com/en — Fiche : https://sustainableit-tools.isit-europe.org/outils/dareboost.html — Type : Outil — Public : Créateur contenu/Intermédiaire — Accès : Payant — Mots-clés : Performance, Web
 
-### Dareboost/Contentsquare
-Pour tester, analyser et optimiser votre site web su des aspects accessibilités, sécurité, sobriété des flux chargés, bonne pratiques ect.
-Site : https://www.dareboost.com/en — Fiche : https://sustainableit-tools.isit-europe.org/outils/dareboost-contentsquare.html — Type : Outil — Public : Créateur contenu/Intermédiaire — Accès : Payant
-
 ### Dark Pattern
 Dark patterns est une grille de lecture proposée par le LINC de la CNIL afin de mieux détourer ces designs trompeurs. L’étude a analysé de façon programmatique 53 000 pages d’environ 11 000 sites d’e-commerce ce qui a permis de recenser 1 841 cas d’utilisation de dark patterns, réparties en 15 types et 7 catégories. Ces pratiques chercheraient à frustrer, manipuler, offusquer ou contraindre l’utilisateur, lui causant de potentielles pertes financières, l’entraînant à partager plus de données que nécessaire ou en créant des comportements compulsifs ou addictifs. Les patterns ainsi observés ont été catégorisés de la sorte :
 
@@ -1416,10 +1404,6 @@ Site : https://patterns.greensoftware.foundation/catalog/cloud/delete-unused-sto
 Calculateur gratuit pour vous aider à évaluer l'impact de votre site Web sur la planète.
 Site : https://greenframe.io/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/greenframe.html — Type : Outil — Public : Créateur contenu/Intermédiaire — Accès : Payant — Mots-clés : Calculatrice, Empreinte Carbone, Web
 
-### Greenframe
-GrenFrame est un calculateur d'empreinte pour votre site web en analysant la provenance de la source carbone (CPU, Réseau, Affichage)
-Site : https://greenframe.io — Fiche : https://sustainableit-tools.isit-europe.org/outils/greenframe-2.html — Type : Outil — Public : Créateur contenu/Intermédiaire — Accès : Payant — Mots-clés : Empreinte Carbone, Mesure, Web
-
 ### GreenFrame Cli
 Estimate the carbon footprint of a user scenario on a web application - marmelab/greenframe-cli
 Site : https://github.com/marmelab/greenframe-cli — Fiche : https://sustainableit-tools.isit-europe.org/outils/greenframe-cli.html — Type : Outil
@@ -1508,10 +1492,6 @@ Site : https://github.com/RRZE-HPC/likwid — Fiche : https://sustainableit-tool
 ### Microsoft sustainability calculator
 Permet de quantifier l’impact carbone de chaque abonnement Azure sur une période et une région données
 Site : https://www.microsoft.com/en-us/corporate-responsibility/sustainability — Fiche : https://sustainableit-tools.isit-europe.org/outils/microsoft-sustainability-calculator.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Azure, Cloud, Microsoft
-
-### Mlco2
-Ce calculateur vous donnera 2 chiffres : les émissions de carbone brutes produites et les émissions de carbone compensées approximatives. Ce dernier nombre dépend de la grille utilisée par le fournisseur de cloud et nous sommes ouverts à mettre à jour nos estimations si quelque chose semble inexact ou obsolète.
-Site : https://mlco2.github.io/impact/#compute — Fiche : https://sustainableit-tools.isit-europe.org/outils/mlco2.html — Mots-clés : Empreinte Carbone, IA, Machine Learning
 
 ### Monconvertisseurco2
 Outil permettant de transcrire les eqCo2 en des métriques compréhensibles par tout un chacun
@@ -1621,10 +1601,6 @@ Site : https://github.com/Boavizta/environmental-footprint-data — Fiche : http
 ### Regis
 REGIS permet de mesurer, contrôler et communiquer la performance environnementale. (logiciel payant)
 Site : https://sinum.com/regis — Fiche : https://sustainableit-tools.isit-europe.org/outils/regis.html — Mots-clés : ACV
-
-### Scaphandre
-Mesurer la consommation d'énergie des projets informatiques.
-Site : https://bpetit.nce.re/fr/2021/01/scaphandre-v0.1.1-mesurer-la-consommation-d%C3%A9nergie-des-coulisses-du-num%C3%A9rique/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/scaphandre.html — Type : Outil — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Energie, Mesure
 
 ### Simapro
 Logiciel d'ACV disposant d'une large utilisation et anciennetée

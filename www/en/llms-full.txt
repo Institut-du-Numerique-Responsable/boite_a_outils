@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — full catalogue
 
 Source: https://sustainableit-tools.isit-europe.org/en/ — Institute for Sustainable IT (ISIT).
-Generated on 2026-12-17. 371 resources.
+Generated on 2026-12-18. 365 resources.
 
 ## AI
 
@@ -9,9 +9,9 @@ Generated on 2026-12-17. 371 resources.
 Python library for machine learning security. ART provides tools that enable developers and researchers to defend and evaluate learning (ML) models and applications against adverse threats. ART supports all popular machine learning frameworks (TensorFlow, Keras, PyTorch, MXNet, scikit-learn, XGBoost, LightGBM, CatBoost, GPy, etc.), all data types (images, tables, audio, video , etc.) and machine learning of tasks (classification, object detection, voice recognition, generation, certification, etc.).
 Website: https://github.com/Trusted-AI/adversarial-robustness-toolbox — Entry: https://sustainableit-tools.isit-europe.org/en/tools/adversarial-robustness-toolbox.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: AI, Machine Learning
 
-### Aequitas Framework
+### Aequitas
 Open source bias audit and fair machine learning toolkit for data scientists, ML researchers and policymakers.
-Website: https://github.com/dssg/aequitas — Entry: https://sustainableit-tools.isit-europe.org/en/tools/aequitas-framework.html — Type: Tool — Audience: IT professional / Expert — Access: Free
+Website: https://github.com/dssg/aequitas — Entry: https://sustainableit-tools.isit-europe.org/en/tools/aequitas.html — Type: Tool — Audience: IT professional / Expert — Access: Free
 
 ### Ai fairness 360 (aif360)
 Open-source library of techniques for detecting and mitigating biases in machine learning models throughout the lifecycle of AI applications. The AI ​​Fairness 360 package is available in Python and R.
@@ -84,10 +84,6 @@ Website: https://christophm.github.io/interpretable-ml-book/ — Entry: https://
 ### Ml co2 impact
 Calculation of the carbon impact, only for the specific use case of machine learning.
 Website: https://mlco2.github.io/impact/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/ml-co2-impact.html — Type: Tool — Audience: Content creator / Intermediate — Access: Free — Keywords: HAVE
-
-### Mlco2
-This calculator will give you 2 figures: the gross carbon emissions produced and the approximate offset carbon emissions. The latter number depends on the grid used by the cloud provider and we are open to updating our estimates if anything seems inaccurate or out of date.
-Website: https://mlco2.github.io/impact/#compute — Entry: https://sustainableit-tools.isit-europe.org/en/tools/mlco2.html — Keywords: Carbon Footprint, AI, Machine Learning
 
 ### Responsible AI course (Académie NR)
 One-hour course on the ethical, environmental and governance stakes of artificial intelligence, from the INR's training academy.
@@ -244,7 +240,7 @@ Get a solid foundation in digital accessibility to make your websites and apps w
 Website: https://www.edx.org/learn/web-accessibility/the-world-wide-web-consortium-w3c-introduction-to-web-accessibility — Entry: https://sustainableit-tools.isit-europe.org/en/tools/w3c-web-accessibility.html — Type: Documentation — Audience: IT professional / Expert — Keywords: Accessibility, MOOC, Training, W3C, Web
 
 ### Wah
-Accessibility plugin for WordPress
+WP Accessibility Helper: WordPress plugin that adds an accessibility toolbar (font size, contrast, readable fonts) and fixes common accessibility issues.
 Website: https://fr.wordpress.org/plugins/wp-accessibility-helper/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/wah.html — Type: Tool — Audience: IT professional / Expert — Keywords: Accessibility, WordPress
 
 ### Wave webaim
@@ -256,7 +252,7 @@ Test and API to assess the accessibility of an external or internal website
 Website: https://www.webaccessibility.com/tools/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/webaccessibility.html — Type: Tool — Audience: Content creator / Intermediate — Keywords: Accessibility
 
 ### Wp accessibility
-Accessibility plugin for WordPress
+WP Accessibility: WordPress plugin that fixes common accessibility issues in themes, such as skip links, missing alt text and language attributes.
 Website: https://fr.wordpress.org/plugins/wp-accessibility/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/wp-accessibility.html — Type: Tool — Audience: IT professional / Expert — Keywords: Accessibility, WordPress
 
 ## Awareness & training
@@ -579,9 +575,9 @@ Website: https://opensustain.tech — Entry: https://sustainableit-tools.isit-eu
 Aerial photographs of the Salar de Atacama and the SQM and Albemarle lithium evaporation ponds, showing the physical footprint of battery supply.
 Website: https://www.tomhegen.com/collections/the-lithium-series-i — Entry: https://sustainableit-tools.isit-europe.org/en/tools/photographs-the-lithium-industry.html — Type: Infographic
 
-### Scaphandre (Hubblo)
+### Scaphandre
 Open source energy metrology agent written in Rust. Measures a machine's power draw and attributes it process by process, on bare metal as well as in virtual machines. Exposes metrics to Prometheus.
-Website: https://github.com/hubblo-org/scaphandre — Entry: https://sustainableit-tools.isit-europe.org/en/tools/scaphandre-hubblo.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: Measurement, Energy, Open source
+Website: https://github.com/hubblo-org/scaphandre — Entry: https://sustainableit-tools.isit-europe.org/en/tools/scaphandre.html — Type: Tool — Audience: IT professional / Expert — Access: Free — Keywords: Measurement, Energy, Open source
 
 ### Send
 Tools for calculating energy savings.
@@ -857,10 +853,6 @@ Website: https://patterns.greensoftware.foundation/catalog/cloud/delete-unused-s
 Free calculator to help you assess your website's impact on the planet.
 Website: https://greenframe.io/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/greenframe.html — Type: Tool — Audience: Content creator / Intermediate — Access: Paid — Keywords: Imprint, Web
 
-### Greenframe
-GrenFrame is a footprint calculator for your website by analyzing the origin of the carbon source (CPU, Network, Display)
-Website: https://greenframe.io — Entry: https://sustainableit-tools.isit-europe.org/en/tools/greenframe-2.html — Type: Tool — Audience: Content creator / Intermediate — Access: Paid — Keywords: Footprint, Measurement, Web
-
 ### GreenFrame CLI
 Estimates the carbon footprint of a user scenario on a web application, from the command line so it can run in continuous integration. Built by Marmelab.
 Website: https://github.com/marmelab/greenframe-cli — Entry: https://sustainableit-tools.isit-europe.org/en/tools/greenframe-cli.html — Type: Tool
@@ -1058,10 +1050,6 @@ Website: https://librairie.ademe.fr/consommer-autrement/8402-comment-etre-ecores
 ### Data centre measures catalogue (Green IT Switzerland)
 Catalogue of data centre recommendations and good practices, sorted by effect achieved and by associated cost.
 Website: https://greenit-switzerland.ch/de/cc-mesures/?lang=fr — Entry: https://sustainableit-tools.isit-europe.org/en/tools/data-centre-measures-catalogue-green-it-switzerland.html — Type: Guide / Framework — Audience: IT professional / Expert — Access: Free
-
-### Data centre recommendations (Green IT Switzerland)
-Catalogue of recommendations and good practices for data centres.
-Website: https://greenit-switzerland.ch/de/cc-mesures/?lang=fr — Entry: https://sustainableit-tools.isit-europe.org/en/tools/data-centre-recommendations-green-it-switzerland.html — Type: Guide / Framework — Audience: IT professional / Expert — Access: Free — Keywords: Good practice, Data centre, Measurement
 
 ### Deploying digital sobriety (The Shift Project)
 Report setting out operational frameworks for digital sobriety: in public strategy and policy, inside companies, and in private usage patterns.
@@ -1377,17 +1365,9 @@ Website: https://github.com/attdevsupport/VideoOptimizer — Entry: https://sust
 
 ## Web eco-design
 
-### Aequitas
-Open source bias auditing framework for machine learning developers, analysts and policymakers to audit machine learning models for discrimination and bias, and make informed and fair decisions regarding the development and the deployment of predictive risk assessment tools.
-Website: https://datasciencepublicpolicy.org/our-work/tools-guides/aequitas/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/aequitas.html — Keywords: Ethics
-
 ### Avolin
 Energy management of IT parks
 Website: https://ignitetech.ai:443/software-library/verdiem/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/avolin.html — Keywords: Tool
-
-### Axis
-Chrome plugin - Web accessibility test
-Website: https://chromewebstore.google.com/detail/axe-devtools-web-accessib/lhdoppojpmngadmnindnejefpokejbdd?ucbcb=1 — Entry: https://sustainableit-tools.isit-europe.org/en/tools/axis.html — Keywords: Accessibility
 
 ### Carbon emissions tracker
 Calculates carbon emissions based on battery usage, car travel, and other factors. The information is displayed to the user, promoting environmental awareness.
@@ -1488,10 +1468,6 @@ Website: https://www.arcep.fr/mes-demarches-et-services/entreprises/fiches-prati
 ### SCAMPI
 Lightweight library of SCSS, HTML and JavaScript components complying with the Pidila checklist: RGAA accessibility, the French State web charter, eco-design, Opquast good practice and the RGI interoperability framework.
 Website: https://pidila.gitlab.io/scampi/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/scampi.html — Type: Tool — Audience: IT professional / Expert — Access: Free
-
-### Scaphandre
-Open source energy metrology agent written in Rust. Measures a machine's power draw and attributes it process by process, on bare metal as well as in virtual machines. Exposes its metrics to Prometheus.
-Website: https://bpetit.nce.re/fr/2021/01/scaphandre-v0.1.1-mesurer-la-consommation-d%C3%A9nergie-des-coulisses-du-num%C3%A9rique/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/scaphandre.html — Keywords: Energy
 
 ### Sustainable Web Design
 Carbon footprint model for a web page that has become an industry reference, alongside sustainable design principles. This is the methodology behind most web footprint calculators on the market.
