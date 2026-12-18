@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — vollständiger Katalog
 
 Quelle: https://sustainableit-tools.isit-europe.org/de/ — Institute for Sustainable IT (ISIT).
-Erstellt am 2026-12-18. 363 Ressourcen.
+Erstellt am 2026-12-18. 355 Ressourcen.
 
 ## Barrierefreiheit & Inklusion
 
@@ -10,19 +10,19 @@ Kostenlose Werkzeuge zur Farbkontrastanalyse, die Kontrastprobleme auf einer Web
 Website: https://www.audioeye.com/color-contrast-checker/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/a11y-color-contrast-checker.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos
 
 ### Access-Score
-Gibt Nutzenden öffentlicher digitaler Räume eine einfache, unmittelbare Einschätzung der Barrierefreiheit, statt nur eines nackten Konformitätsprozentsatzes.
+Unabhängiger Indikator für die Qualität der Barrierefreiheit eines digitalen Raums, bewertet auf 100 Punkte: 60 Punkte stammen aus dem Durchschnittsergebnis eines RGAA-Audits, bis zu 40 Bonuspunkte belohnen Schlüsselkriterien, abgebildet auf einer Skala von A bis E. Er gilt für einen gesamten digitalen Raum, nicht für eine einzelne Seite. Kostenlos nutzbar.
 Website: https://access-score.org — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/access-score.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos
 
 ### AccessConfig A11Y
-Leichter Open-Source-Stilwechsler, mit dem Besucher mit Behinderung eine Website zum Teil an ihre eigenen Bedürfnisse anpassen können.
+Leichte JavaScript-Komponente von Access42 unter MIT-Lizenz, mit der Besucher einer Website die Darstellung anpassen: verstärkter oder invertierter Kontrast, Zeilenabstand, eine für Legasthenie geeignete Schrift, Aufhebung des Blocksatzes und Ersatz von Textbildern durch Text. Sie eignet sich für Website-Betreiber, die diese Einstellungen anbieten möchten. Die Lizenz verlangt die Nennung von Access42.
 Website: https://accessconfig.a11y.fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/accessconfig-a11y.html — Typ: Werkzeug — Zugang: Kostenlos
 
 ### Accessibility Checker
-Kostenlose Website-Prüfung, die Barrierefreiheitsprobleme aufspürt und präzise Hinweise zu ihrer Behebung gibt. Zum Starten eine URL eingeben.
+Online-Scanner für die Barrierefreiheit von Websites von AccessibilityChecker.org. Er prüft eine Seite anhand der WCAG 2.2 und verwandter Vorgaben (ADA, EAA, Section 508, AODA) und liefert Anleitungen zur Behebung der Probleme. Optional gibt es eine Prüfung der Eignung für KI-Agenten. Der Basis-Scan ist kostenlos; die vollständige Plattform beginnt mit einer 7-tägigen Testphase.
 Website: https://www.accessibilitychecker.org/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/accessibility-checker.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos
 
 ### Accessible Design website
-Ressourcen für die Gestaltung von Diensten, die für alle nützlich und nutzbar sind, mit einer praktischen Checkliste.
+Französischsprachige Ressourcenseite zur Gestaltung barrierefreier, inklusiver Websites und Apps. Sie bietet eine Einführung in die Barrierefreiheit, eine Checkliste für Designer, eine Auswahl an Artikeln und Videos sowie einen monatlichen Newsletter. Sie richtet sich an Designer und alle, die digitale Dienste bauen, die für alle nutzbar sein sollen.
 Website: https://design-accessible.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/accessible-design-website.html — Typ: Dokumentation
 
 ### Accessible office documents (RGAA)
@@ -30,27 +30,27 @@ Barrierefreie Büro-Dokumente erstellen. Das RGAA gilt für jedes online verfüg
 Website: https://github.com/DISIC/guides-documents_bureautiques_accessibles — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/accessible-office-documents-rgaa.html — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Accessibility Microsoft Word, Adobe Acrobat Pro Document Cloud, Calc, Excel, Impress, LibreOffice Writer, PowerPoint, RGAA
 
 ### Accessible-DfA font
-Schriftart für maximale Lesbarkeit für alle: hoher Kontrast, schlichte Formen, breite Buchstabenformen und eindeutige Zeichen.
+Schrift Accessible-DfA, von Orange unter der SIL-OFL-Lizenz veröffentlicht und unter Leitung von Denis Chêne bei Orange Labs in Grenoble entworfen. Sie zielt auf maximale Lesbarkeit: hoher Kontrast, breite Buchstabenformen, klar unterscheidbare ähnliche Zeichen, weniger Buchstabenverdrehungen sowie verstärkte Satzzeichen und Akzente. Dateien als TTF, WOFF und WOFF2. Nützlich für sehbehinderte und legasthene Lesende.
 Website: https://github.com/Orange-OpenSource/font-accessible-dfa — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/accessible-dfa-font.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos
 
 ### Assistant RGAA
-Browsererweiterung für Firefox und Chrome, die die vollständige Liste der Kriterien und Tests des französischen Barrierefreiheits-Referenzrahmens RGAA anzeigt, in den Versionen 3.0 bis 4.1.
+Browser-Erweiterung für Firefox und Chrome, gepflegt von Boscop und ursprünglich für DINUM entwickelt. Sie zeigt die vollständige Liste der Kriterien und Tests des RGAA 3 und 4, mit Bewertungsanleitungen je Test, Hervorhebung der betroffenen Elemente und einer Liste der Seitenänderungen. Sie richtet sich an Prüfer und Entwickler. MIT-Lizenz.
 Website: https://github.com/boscop-fr/assistant-rgaa/blob/main/README.md — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/assistant-rgaa.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Barrierefreiheit, Konformität, Werkzeuge, RGAA
 
 ### axe Auditor
-Lösung für manuelle Barrierefreiheitstests, gedacht für Barrierefreiheitsspezialisten, mit schrittweiser Anleitung, Nachverfolgung und Berichtserstellung.
+Lösung für manuelle Barrierefreiheitstests von Deque Systems, mit geführten Schritten, priorisierten Ergebnissen, Bibliotheken für Korrekturen, Prüfpfaden, Erstellung von ACR/VPAT-Berichten und Jira-Synchronisierung. Sie testet auch native Mobil-Apps, Desktop-Anwendungen und PDFs. Sie richtet sich an Barrierefreiheitsfachleute in Agenturen, Unternehmen und Beratungen. Kommerzielles Produkt, Demo auf Anfrage.
 Website: https://www.deque.com/axe/auditor/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/axe-auditor.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Barrierefreiheit, Audit, Konformität, Werkzeuge, RGAA
 
 ### axe DevTools
-Automatisierte und geführte Barrierefreiheitstests für Komponentenentwickler, Front-end-Entwickler, Entwickler nativer mobiler Apps und Testingenieure.
+Suite für automatisierte und geführte Barrierefreiheitstests für Web und Mobil von Deque Systems. Sie lässt sich in IDE, Browser und CI/CD-Pipelines einbinden und bietet KI-gestützte geführte Tests sowie deduplizierte Berichte. Sie richtet sich an Entwicklungsteams und Testingenieure. Kommerzielles Produkt mit kostenlosen Testversionen; axe-core und die Chrome-Erweiterung sind kostenlos.
 Website: https://www.deque.com/axe/devtools/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/axe-devtools.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Barrierefreiheit, Konformität, Werkzeuge, RGAA
 
 ### axe Monitor
-Analyse- und Berichtswerkzeug für Unternehmen, das die Barrierefreiheit ganzer Websites bewertet, einschließlich passwortgeschützter Bereiche.
+Analyse- und Berichtswerkzeug von Deque Systems, das die Barrierefreiheit ganzer Websites und PDFs bewertet, auch passwortgeschützter Bereiche. Es bietet programmübergreifende Übersicht, priorisierte Korrekturen, Jira-Anbindung, Berichte nach WCAG oder Section 508 und geplante Überwachung. Es richtet sich an Produktverantwortliche, Agenturen sowie Entwicklungs- und QA-Teams. Eine API-Version ist verfügbar.
 Website: https://www.deque.com/axe/monitor/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/axe-monitor.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Schlagwörter: API, Barrierefreiheit, Konformität, Dashboard, KPI, Werkzeuge, RGAA
 
 ### Chrome DevTools — Accessibility tree
-Vollständige Inspektion des Barrierefreiheitsbaums, integriert in die Entwicklertools von Chrome.
+Blogbeitrag von Chrome for Developers, verfasst von Johan Bay, zur Ansicht des vollständigen Accessibility-Baums in den Chrome DevTools. Er erklärt, wie Chromium den Baum aus dem DOM ableitet und wie DevTools ihn bei Bedarf aufbaut, aktuell hält und ignorierte Knoten ausblendet. Er richtet sich an Webentwickler, die ihre Seiten so sehen wollen wie assistive Technologien.
 Website: https://developer.chrome.com/blog/full-accessibility-tree/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/chrome-devtools-accessibility-tree.html — Typ: Werkzeug
 
 ### Claude Skill Accessibility
@@ -58,7 +58,7 @@ Skill für Claude Code, der die Erstellung einer französischen Barrierefreiheit
 Website: https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/claude-skill-accessibilite.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: RGAA, Barrierefreiheit, Open Source
 
 ### Color contrast analyzer (CCA)
-Werkzeug zur Prüfung des Farbkontrasts.
+Kostenlose Open-Source-Desktopanwendung von Vispero (dem Unternehmen hinter Freedom Scientific und TPGi), die den Farbkontrast nach WCAG 2.0, 2.1 und 2.2 prüft. Sie bietet eine Bildschirm-Pipette, Ergebnisse für AA und AAA, einen Simulator für Farbfehlsichtigkeit, mehrere Farbformate und kopierbare Berichte. Verfügbar für Windows und Mac, ohne Konto.
 Website: https://vispero.com/lp/color-contrast-checker/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/color-contrast-analyzer-cca.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Barrierefreiheit
 
 ### Color Safe
@@ -78,31 +78,31 @@ Testet das Kontrastverhältnis zwischen zwei Farben. Das Werkzeug zeigt an, welc
 Website: https://www.siegemedia.com/contrast-ratio — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/contrastradio.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Barrierefreiheit
 
 ### DesignGouv toolkit
-Toolkit des Designteams der französischen Regierung: Methoden, Vorlagen und Checklisten für die Gestaltung öffentlicher digitaler Dienste, mit Leitlinien zu Barrierefreiheit und Ökodesign.
+Seite "Outils" von DesignGouv, dem Designteam der französischen Regierung, mit eigenen Werkzeugen für Barrierefreiheit und Gestaltung von Websites und Apps: Diagnostic Flash, Checklisten für Formulare und PDFs, Merkblätter für Entwickler und Designer, das Audit-Werkzeug Ara, RGAA-Auditvorlagen und Tests mit Menschen mit Behinderungen. Für Designer, Entwickler und Teams der Verwaltung.
 Website: https://design.numerique.gouv.fr/outils/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/designgouv-toolkit.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Design, Digitale Vermittlung, Front-end
 
 ### Digital accessibility awareness posters (UK Government)
-Poster mit Dos und Don'ts zur barrierefreien Gestaltung, herausgegeben von der britischen Regierung und in mehr als zehn Sprachen übersetzt.
+Poster des britischen Innenministeriums (Home Office), auf GitHub gehostet, mit allgemeinen Hinweisen zur Gestaltung barrierefreier Dienste nach Bedarf: Autismus, Gehörlosigkeit, Legasthenie, motorische Einschränkung, Sehbehinderung, Screenreader-Nutzung und Angst. Formate SVG und HTML, auf britischem Englisch und in vielen Übersetzungen. Lizenz CC BY-NC-SA: nicht kommerzielle Wiederverwendung mit Namensnennung.
 Website: https://github.com/UKHomeOffice/posters/tree/master/accessibility/dos-donts — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/digital-accessibility-awareness-posters-uk-government.html — Typ: Infografik
 
 ### European Accessibility Act
-Referenzmaterial zur Richtlinie (EU) 2019/882, die die Anforderungen an die digitale Barrierefreiheit in der Europäischen Union festlegt.
+Seite der Europäischen Kommission zur Richtlinie (EU) 2019/882, dem Europäischen Rechtsakt zur Barrierefreiheit. Sie soll den Binnenmarkt für barrierefreie Produkte und Dienstleistungen verbessern, indem Hindernisse durch unterschiedliche nationale Vorschriften abgebaut werden. Erfasst sind unter anderem Computer, Smartphones, Geldautomaten, Bankdienstleistungen, E-Books, E-Commerce und Personenverkehr. Die Mitgliedstaaten mussten sie bis Juni 2022 umsetzen.
 Website: https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/disability/european-accessibility-act-eaa_en — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/european-accessibility-act.html — Typ: Dokumentation
 
 ### EXPERTE.com Accessibility Test
-Durchläuft eine Website und prüft, ob jede Unterseite von Screenreadern korrekt dargestellt werden kann, mit einem Bericht darüber, was behoben werden muss.
+Online-Barrierefreiheitstest von EXPERTE.com (EXPERTE.de GmbH, Freiburg). Er durchsucht eine Website und prüft, ob jede Unterseite für Screenreader korrekt dargestellt wird, mit 41 Prüfungen in 8 Kategorien, darunter Navigation, ARIA, Kontrast und Tabellen. Er liefert eine technische Bewertung von 0 bis 100 auf Basis des Open-Source-Werkzeugs Lighthouse.
 Website: https://www.experte.com/fr/accessibilite — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/experte-com-accessibility-test.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos
 
 ### Mobile accessibility
-Checkliste für mobile Barrierefreiheit.
+Knappe Checkliste der MDN Web Docs, von der Community ins Französische übersetzt, zur Barrierefreiheit mobiler Apps. Sie behandelt Farbkontrast (WCAG 2.2 AA), Sichtbarkeit, Auswahl per Berührung, Textalternativen, ARIA-Zustände, Bildschirmausrichtung, Überschriften, Landmarks und die Größe von Touch-Zielen. Sie richtet sich an Entwickler mobiler Apps.
 Website: https://developer.mozilla.org/fr/docs/Web/Accessibility/Guides/Mobile_accessibility_checklist — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/mobile-accessibility.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: Barrierefreiheit, Mobil, Referenzrahmen
 
 ### One click accessibility
-WordPress-Plug-in für Barrierefreiheit.
+Ally, ein kostenloses WordPress-Plugin für Barrierefreiheit von Elementor. Es enthält einen Seiten-Scanner, der WCAG-2.1-AA-Mängel mit geführten Korrekturen erkennt, ein Bedienungs-Widget für Besucher und einen Generator für Barrierefreiheitserklärungen. Bezahlte Tarife ergänzen erweiterte Widget-Funktionen und KI-Korrekturen, die über Guthaben laufen. Zielgruppe sind Betreiber von WordPress-Websites.
 Website: https://fr.wordpress.org/plugins/pojo-accessibility/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/one-click-accessibility.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Barrierefreiheit
 
 ### OpenDyslexic
-Schriftart, die entwickelt wurde, um häufige Symptome der Legasthenie abzumildern, mit beschwerten Buchstabenunterseiten, die verhindern, dass Zeichen umkippen.
+Schrift, die einige häufige Symptome der Legasthenie abmildern soll, mit beschwerten Buchstabenunterseiten, die ein scheinbares Drehen der Zeichen begrenzen. Kostenloser Download über Itch.io. Die SIL-OFL-Lizenz erlaubt private, berufliche, schulische und kommerzielle Nutzung, unter anderem für Bücher, E-Reader, Apps und Websites.
 Website: https://opendyslexic.org — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/opendyslexic.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos
 
 ### Pix
@@ -110,11 +110,11 @@ Plattform zur Bewertung und Zertifizierung digitaler Kompetenzen, für alle. Dig
 Website: https://github.com/1024pix/pix — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/pix.html — Typ: Organisation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Digitale Vermittlung, Digitale Kompetenzen, Digitaler Analphabetismus, Inklusion
 
 ### RandomA11y — accessible colour pairs
-Farbspielwiese in Echtzeit, die Millionen barrierefreier Farbkombinationen vorschlägt, jede bewertet nach den Kontrastanforderungen.
+Farbspielwiese in Echtzeit mit Millionen barrierefreier Farbkombinationen, jeweils nach den Kontrastanforderungen bewertet. RandomA11y versteht sich als endlose Sammlung barrierefreier Farbpaare. Die Seite hilft Designern und Entwicklern, lesbare Text- und Hintergrundfarben für Oberflächen und Farbpaletten zu wählen, die die Barrierefreiheit beachten.
 Website: https://randoma11y.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/randoma11y-accessible-colour-pairs.html — Typ: Werkzeug
 
 ### RGAA
-Allgemeiner Referenzrahmen zur Verbesserung der Barrierefreiheit.
+Allgemeines Referenzwerk zur Verbesserung der Barrierefreiheit (RGAA), herausgegeben von der DINUM, der französischen interministeriellen Digitaldirektion. Es soll Online-Dienste für Menschen mit Behinderungen verständlich und nutzbar machen. Die Vorstellungsseite enthält Ressourcen und Werkzeuge, um die Konformität von Websites und digitalen Diensten zu bewerten und zu verbessern.
 Website: https://www.numerique.gouv.fr/offre-accompagnement/reference-accessibilite-rgaa/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/rgaa.html — Typ: Dokumentation — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Barrierefreiheit, Referenzrahmen
 
 ### Scanner d'accessibilité (ConsentLab)
@@ -126,11 +126,11 @@ Mit Tanaguru Engine lässt sich in wenigen Klicks die Barrierefreiheitsstufe ein
 Website: https://www.tanaguru.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/tanaguru.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Barrierefreiheit
 
 ### The A11Y Project
-Von der Community gepflegte Sammlung von Ressourcen zur Barrierefreiheit: Checklisten, Artikel und Werkzeuge, auf Englisch gepflegt.
+Ressourcenseite des A11Y Project mit Software, Büchern, Blogs und Online-Werkzeugen zur digitalen Barrierefreiheit. Die Einträge sind nach Medien, Werkzeugen, Weiterbildung, Themen und Gruppen geordnet und umfassen Browser-Erweiterungen, Screenreader, Kurse und Podcasts. Sie richtet sich an Designer, Entwickler, Tester und Lernende. Die Inhalte sind auf Englisch.
 Website: https://www.a11yproject.com/resources/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/the-a11y-project.html — Typ: Dokumentation — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos
 
 ### The OAA accessibility game
-Angeleitetes Spiel, das ein Team Schritt für Schritt durch die Barrierefreimachung eines digitalen Dienstes führt.
+Online-Spiel von DesignGouv, dem Designteam der französischen Regierung, das ein Team in neun Schritten durch die barrierefreie Gestaltung seines digitalen Dienstes führt, von Sensibilisierung und Schulung über Audits und Korrekturen bis zur laufenden Pflege. Jeder Schritt nennt eine geschätzte Dauer. Gedacht für Teams im öffentlichen Sektor: Führungskräfte, Designer und Entwickler. Im eigenen Tempo im Browser.
 Website: https://design.numerique.gouv.fr/outils/jeu-de-oaa/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/the-oaa-accessibility-game.html — Typ: Workshop — Zugang: Kostenlos
 
 ### The rgaa for integrators
@@ -142,19 +142,19 @@ Eine solide Grundlage in digitaler Barrierefreiheit schaffen, damit Websites und
 Website: https://www.edx.org/learn/web-accessibility/the-world-wide-web-consortium-w3c-introduction-to-web-accessibility — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/w3c-web-accessibility.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Barrierefreiheit, MOOC, Schulung, W3C, Web
 
 ### WAVE (WebAIM)
-Werkzeug zur Bewertung der Barrierefreiheit einer Website.
+WAVE ist eine Suite zur Bewertung der Barrierefreiheit im Web, herausgegeben von WebAIM an der Utah State University. Sie hilft Autoren, WCAG-Fehler zu finden, und unterstützt die menschliche Bewertung, mit einem Online-Prüfer, Browser-Erweiterungen, einer Test-Engine und AIM-Berichten. Für größere Einsätze gibt es eine API im Abonnement.
 Website: https://wave.webaim.org/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/wave-webaim.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Barrierefreiheit, Messung, Web
 
 ### WebAccessibility
-Test und API zur Bewertung der Barrierefreiheit einer externen oder internen Website.
+Werkzeugseite von WebAccessibility.com, betrieben von Level Access, zum Testen der Barrierefreiheit externer oder interner Websites. Sie bietet die Continuum-Bibliotheken für kontinuierliches Testen (Java, JavaScript, Python, Ruby, C#), die Browser-Erweiterung Continuum Explorer, die kostenlos testbare Symbolleiste Access Assistant und einen Accessible Color Picker.
 Website: https://www.webaccessibility.com/tools/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/webaccessibility.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Schlagwörter: Barrierefreiheit
 
 ### WP Accessibility
-WP Accessibility: WordPress-Plug-in, das häufige Barrieren in Themes behebt, etwa Sprunglinks, fehlende Alternativtexte und Sprachattribute.
+WP Accessibility, ein WordPress-Plugin von Joe Dolson, aktiv auf mehr als 60.000 Websites. Es behebt häufige Barrierefreiheitsmängel in Themes und im Kern: Sprunglinks, Formularbeschriftungen, Fokusrahmen, erzwungene Alternativtexte, Farbkontrasttests und lange Bildbeschreibungen. Gedacht für Betreiber von WordPress-Websites, deren Theme solche Grundlagen nicht selbst abdeckt.
 Website: https://fr.wordpress.org/plugins/wp-accessibility/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/wp-accessibility.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Barrierefreiheit, WordPress
 
 ### WP Accessibility Helper
-WP Accessibility Helper: WordPress-Plug-in, das eine Barrierefreiheits-Werkzeugleiste (Schriftgröße, Kontrast, gut lesbare Schriften) hinzufügt und häufige Barrieren behebt.
+WP Accessibility Helper, ein kostenloses WordPress-Plugin von Alex Volkov. Es ergänzt eine Barrierefreiheitsleiste mit Schriftgröße, Kontrastmodi und einem Lights-Off-Modus, Sprunglinks und die Verwaltung von Alternativtexten für Bilder und behebt häufige Barrierefreiheitsmängel. Es gibt eine kostenlose und eine kostenpflichtige PRO-Version. Zielgruppe sind Betreiber von WordPress-Websites.
 Website: https://fr.wordpress.org/plugins/wp-accessibility-helper/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/wah.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Barrierefreiheit, WordPress
 
 ## Datenschutz, Transparenz & Ethik
@@ -172,11 +172,11 @@ Verzeichnis von Online-Diensten, die Unlock My Data analysiert hat: zu jeder App
 Website: https://unlock-my-data.com/liste-applications/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/catalogue-unlock-my-data.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Personenbezogene Daten, Privatsphäre, Katalog
 
 ### Data & design
-Nutzerreisen gemeinsam so gestalten, dass sie DSGVO und Datenschutz respektieren.
+Données & Design ist eine Plattform von LINC (CNIL), um datenschutzfreundliche Nutzerwege gemäß DSGVO gemeinsam zu gestalten. Sie stellt DSGVO-Konzepte vor, die Designer umsetzen können, gemeinsam mit der Community entwickelte Fallstudien, Toolkits und Designmethoden. Diese Ressourcen ergänzen jene der CNIL und sind keine Komplettlösungen.
 Website: https://design.cnil.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/data-design.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Design, DSGVO
 
 ### Data Science Ethics Checklist
-Ethik-Checkliste für Data Science.
+Deon ist ein Kommandozeilenwerkzeug, installierbar mit pip, das einem Data-Science-Projekt eine Ethik-Checkliste hinzufügt. Es schreibt eine eigenständige Checkliste oder hängt sie in vielen Formaten an eine bestehende Analyse an, mit Standardliste, realen Beispielen und eigenen Checklisten. Es soll die Diskussion in Teams anregen.
 Website: https://deon.drivendata.org/#data-science-ethics-checklist — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/data-science-ethics-checklist.html — Typ: Dokumentation — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Daten, Ethik
 
 ### Datalek-melding Unlock My Data
@@ -192,7 +192,7 @@ Toolkit mit einer Checkliste von acht Risikobereichen, um die kritischsten neuen
 Website: https://www.iftf.org/projects/a-playbook-for-ethical-tech-governance/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ethical-os-toolkit.html — Typ: Workshop — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Ethik
 
 ### Ethics & algorithms toolkit
-Praxisnahes Toolkit, das Städten und Gebieten hilft, die Folgen des Einsatzes eines Algorithmus zu verstehen, mögliche Risiken klar zu benennen und Wege zu ihrer Eindämmung zu finden.
+Das Ethics & Algorithms Toolkit ist ein Risikomanagement-Rahmenwerk in Beta für öffentliche Verwaltungen. Es wurde von GovEx, der Stadt und dem County San Francisco, Harvard DataSmart und Data Community DC entwickelt. Es hilft Teams, die Folgen des Algorithmeneinsatzes zu verstehen, mögliche Risiken zu benennen und Maßnahmen zur Minderung zu finden.
 Website: http://ethicstoolkit.ai — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ethics-algorithms-toolkit.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Algorithmus, Ethik
 
 ### Gdpr developer guide
@@ -200,7 +200,7 @@ Um Sie bei der Herstellung der Konformität Ihrer Web- oder Anwendungsentwicklun
 Website: https://github.com/LINCnil/Guide-RGPD-du-developpeur — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/gdpr-developer-guide.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Referenzrahmen
 
 ### HTTPS Everywhere
-HTTPS Everywhere ist eine Erweiterung für Firefox, Chrome und Opera, die die Kommunikation mit vielen Websites verschlüsselt und das Surfen dadurch sicherer macht.
+HTTPS Everywhere ist eine Browsererweiterung der EFF, die Websites auf HTTPS statt des weniger sicheren HTTP umschaltete. Das Projekt ist eingestellt: Die großen Browser bieten inzwischen einen eigenen reinen HTTPS-Modus, und 2021 nutzten etwa 90 % der Seitenaufrufe HTTPS. Die Seite erklärt, wie dieser Modus aktiviert wird.
 Website: https://www.eff.org/https-everywhere — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/https-everywhere.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Browser, Datenschutz
 
 ### Libroubli
@@ -216,7 +216,7 @@ Die PIA-Software ist ein von der CNIL frei verbreitetes Werkzeug, das die in der
 Website: https://github.com/LINCnil/pia — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/pia.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: CNIL, Datenschutz, DSGVO
 
 ### Privacy Badger
-Privacy Badger blockiert automatisch unsichtbare Tracker.
+Privacy Badger ist eine kostenlose Browsererweiterung der EFF, einer Organisation für digitale Rechte, die versteckte Tracker blockiert. Sie ist für Chrome, Firefox, Safari, Edge, Opera und Brave verfügbar. Sie behandelt unter anderem Social-Media-Widgets und das Signal Global Privacy Control, und die Seite erklärt die Funktionsweise in einer FAQ.
 Website: https://privacybadger.org/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/privacy-bager.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Browser, Datenschutz, Büro-Werkzeug
 
 ### Rondleiding Unlock My Data
@@ -228,7 +228,7 @@ Analysiert online die Cookies und Tracker, die eine Seite vor der Einwilligung d
 Website: https://consentlab.eu/fr/scanner-cookies — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/scanner-de-cookies-consentlab.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: DSGVO, Cookie, Datenschutz, CNIL
 
 ### uBlock Origin
-Freier und quelloffener Werbeblocker.
+Inoffizielle Vorstellungsseite für uBlock Origin, eine kostenlose Browser-Erweiterung unter der Lizenz GPL-3.0, entwickelt von Raymond Hill. Sie blockiert Werbung, Tracker und schädliche Domains anhand von Filterlisten der Community. Die Vollversion läuft auf Firefox (Desktop und Android); uBlock Origin Lite deckt Chrome, Edge, Firefox und Safari ab.
 Website: https://ublockorigin.com/fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ublock-origin.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: Werbeblocker, Büroautomatisierung, Endgeräte
 
 ### Vergelijker van diensten Unlock My Data
@@ -238,7 +238,7 @@ Website: https://unlock-my-data.com/comparer/ — Eintrag: https://sustainableit
 ## Datensparsamkeit
 
 ### AllDup
-Software, die doppelte Dateien auf Festplatten aufspürt und entfernt, anhand mehrerer Eigenschaften und nicht nur des Dateinamens.
+Kostenlose Windows-Software (32 und 64 Bit, von Windows 7 bis Windows 11 und Server) von MTSD, die doppelte Dateien auf Laufwerken aufspürt und entfernt. Der Abgleich nutzt Name, Erweiterung, Größe oder Inhalt und erkennt auch ähnliche Bilder und identische Mediendateien. Über einen Dateimanager lassen sich Duplikate löschen, kopieren, verschieben oder umbenennen.
 Website: https://alldup.de/en/alldup/download.php — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/alldup.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos
 
 ### Cleanfox
@@ -250,7 +250,7 @@ Weltweiter Tag des digitalen Aufräumens: Ressourcen, Moderationskits und Materi
 Website: https://digital-cleanup-day.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/digital-cleanup-day.html — Typ: Workshop — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Sensibilisierung, Sparsamkeit, Daten
 
 ### HandBrake — video conversion and compression
-Open-Source-Videotranscoder unter GPL-Lizenz für mehrere Plattformen, um Videodateien vor der Veröffentlichung kleiner zu machen.
+HandBrake ist ein kostenloser Open-Source-Videotranscoder, von Freiwilligen für Windows, macOS und Linux entwickelt. Er wandelt Videos fast beliebiger Eingabeformate in moderne, weit unterstützte Codecs um und verringert so das Dateigewicht vor der Veröffentlichung. Die Software steht unter GPL-Lizenz, ist plattformübergreifend und multithreadfähig.
 Website: https://handbrake.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/handbrake-video-conversion-and-compression.html — Typ: Werkzeug
 
 ### Load Less
@@ -272,7 +272,7 @@ Website: https://www.sami.eco/blog/empreinte-carbone-email — Eintrag: https://
 ## Elektroschrott & Hardware
 
 ### Amnesty International report: This is what we die for
-Untersuchung zu Menschenrechtsverletzungen in der Demokratischen Republik Kongo im Zusammenhang mit der Kobaltlieferkette, die die Unterhaltungselektronik beliefert.
+Bericht von Amnesty International vom Januar 2016, "This is what we die for". Er dokumentiert Menschenrechtsverletzungen im handwerklichen Kobaltabbau in der Demokratischen Republik Kongo, darunter Kinderarbeit ab sieben Jahren. Untersucht wird das Fehlen der Sorgfaltspflicht entlang der Lieferkette, die die wiederaufladbaren Akkus der Unterhaltungselektronik beliefert.
 Website: https://www.amnesty.org/en/wp-content/uploads/2021/05/AFR6231832016ENGLISH.pdf — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/amnesty-international-report-this-is-what-we-die-for.html — Typ: Studie
 
 ### Documentary: Welcome to Sodom
@@ -284,15 +284,15 @@ Rückverfolgungsprojekt, das reale Daten dazu sammelt, was tatsächlich mit eine
 Website: https://www.ban.org/trash-transparency — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/e-trash-transparency-project-basel-action-network.html — Typ: Organisation
 
 ### EPEAT label
-Weltweites Ökolabel für IT-Produkte, das Klimaauswirkungen, nachhaltigen Rohstoffeinsatz, besorgniserregende Chemikalien und die Bedingungen in der Lieferkette abdeckt.
+EPEAT ist ein weltweites Ökolabel für Elektronik, 2006 eingeführt und vom gemeinnützigen Global Electronics Council betrieben. Unabhängige externe Fachleute prüfen die Produkte, bevor sie ins Register aufgenommen werden. Die Kriterien betreffen Klimaschutz, nachhaltige Ressourcennutzung, bedenkliche Chemikalien und verantwortungsvolle Lieferketten. Einkäufer, Investoren, politische Entscheidungsträger und Hersteller nutzen es in über 50 Ländern.
 Website: https://www.epeat.net/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/epeat-label.html — Typ: Werkzeug
 
 ### Global E-waste Monitor (United Nations)
-Referenzberichte über die weltweiten Mengen an Elektro- und Elektronikaltgeräten, ihre Stoffströme und ihren Verbleib.
+Website des Global E-waste Monitor, herausgegeben vom SCYCLE-Programm der UNITAR in Bonn. Sie enthält globale, regionale und nationale Berichte, die Monitors genannt werden, sowie Sonderberichte und Nachrichten zu Elektroschrott-Mengen, Recycling und grenzüberschreitenden Strömen. Für Entscheidungsträger, Forschende und Fachleute der Elektroschrott-Branche.
 Website: https://ewastemonitor.info/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/global-e-waste-monitor-united-nations.html — Typ: Studie
 
 ### iFixit — repair manuals
-Weltweite Gemeinschaft, die sich gegenseitig hilft, die Gegenstände um sich herum zu reparieren, mit kostenlosen Demontageanleitungen, Ersatzteilen und einem Fragenforum.
+iFixit ist eine Online-Plattform für Reparaturanleitungen, getragen von einer internationalen Community. Sie bietet rund 63.800 kostenlose Schritt-für-Schritt-Anleitungen und ein Antwortforum, in dem Nutzer auch eigene Anleitungen verfassen. Ein Shop verkauft Präzisionswerkzeug und Ersatzteile. Das Angebot richtet sich an Privatpersonen, die ihre Geräte selbst reparieren möchten.
 Website: https://fr.ifixit.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ifixit-repair-manuals.html — Typ: Dokumentation
 
 ### Resilio database (CH)
@@ -300,7 +300,7 @@ Referenzplattform und API, die die Umweltauswirkungen professioneller IT nach de
 Website: https://db.resilio.tech/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/resilio-database-ch.html — Typ: Werkzeug
 
 ### Right to Repair Europe
-Europäische Koalition, die sich für das Recht auf Reparatur einsetzt, mit Positionspapieren und der Nachverfolgung der Politik in den einzelnen Ländern.
+Right to Repair Europe ist ein Zusammenschluss europäischer Organisationen, die sich für einen Systemwandel rund um Reparatur einsetzen. Die Website veröffentlicht Nachrichten und Materialien, reicht politische Stellungnahmen zu EU-Regeln ein, etwa zum Ökodesign von Geschirrspülern und Waschmaschinen, und führt Kampagnen durch, darunter eine Petition zum Circular Economy Act. Zielgruppe sind Bürger, Reparaturakteure und Politik.
 Website: https://repair.eu/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/right-to-repair-europe.html — Typ: Organisation
 
 ### Rtlamr
@@ -308,11 +308,11 @@ Versorgungsunternehmen nutzen häufig Smart Meter, um das Auslesen von Zählern 
 Website: https://github.com/bemasher/rtlamr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/rtlamr.html — Schlagwörter: IoT, Zähler, SmartBuilding, SmartCity, SmartMeter
 
 ### TCO Certified
-Weltweite Nachhaltigkeitszertifizierung für IT-Produkte, mit Schwerpunkt auf Klima, gefährlichen Stoffen, Kreislaufwirtschaft und Verantwortung in der Lieferkette.
+TCO Certified ist eine weltweite Nachhaltigkeitszertifizierung für IT-Produkte. Sie behandelt vier Bereiche: Klima, gefährliche Stoffe, Kreislauffähigkeit und Verantwortung in der Lieferkette. Käufer von IT-Produkten wie Bildschirmen und Computern können Geräte anhand dieser Umwelt- und Sozialkriterien vergleichen und so ihre Auswahl begründen.
 Website: https://tcocertified.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/tco-certified.html — Typ: Werkzeug
 
 ### TV Size to Distance Calculator
-Berechnet das passende Verhältnis zwischen Bildschirmgröße, Auflösung und Betrachtungsabstand, damit nicht unnötig ein größerer oder schärferer Bildschirm gekauft wird.
+Rechner von RTINGS.com, einer Website für Fernsehertests, mit dem Titel "TV Size To Distance Calculator (And The Science Behind It)". Er setzt Bildschirmgröße, Auflösung und Sehabstand ins Verhältnis, um die zum Raum passende Größe zu ermitteln. Hilfreich, um keinen größeren oder höher auflösenden Bildschirm zu kaufen, als nötig ist.
 Website: https://www.rtings.com/tv/reviews/by-size/size-to-distance-relationship — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/tv-size-to-distance-calculator.html — Typ: Infografik
 
 ## Energie- & Ressourcenmanagement
@@ -338,11 +338,11 @@ Zeigt in Echtzeit, wie viel CO2 bei der Erzeugung Ihres Stroms ausgestoßen wird
 Website: https://app.electricitymaps.com/map/live/fifteen_minutes — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/electricitymap.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: CO2, EU, Strom, Energie, Europa, Referenzdaten
 
 ### Energy assessment questionnaire (Green IT Switzerland)
-Selbstbewertungsfragebogen, der misst, inwieweit ein Rechenzentrum die bewährten Praktiken der Energieeffizienz erfüllt und wo noch Lücken bestehen.
+Online-Fragebogen von Green IT Switzerland, einer Schweizer Plattform für Austausch, Tools und Wissen zu Green IT. Betreiber von Rechenzentren ermitteln damit, inwieweit ihre Anlage die Best Practices zur Energieeffizienz erfüllt und wo Verbesserungspotenzial besteht. ISIT führt den Fragebogen als Bewertungsinstrument für Rechenzentren auf.
 Website: https://greenit-switzerland.ch/de/evaluation-cc/?lang=fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/energy-assessment-questionnaire-green-it-switzerland.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Bewährte Praktiken, Rechenzentrum, Energieeffizienz, Energie, Evaluation, Messung
 
 ### Energy Languages
-Dient der Bewertung des Energieverbrauchs je nach Programmiersprache.
+GitHub-Repository des GreenSoftwareLab zum Vergleich des Energieverbrauchs von Programmiersprachen. Es enthält 10 Benchmarks in 28 Sprachen aus dem Computer Language Benchmarks Game, mit Werkzeugen zum Kompilieren, Ausführen und Messen. Die Energie wird über RAPL (PKG, CPU, GPU, DRAM) in Joule erfasst, dazu Laufzeit und Speicherspitze. Es gehört zu einem wissenschaftlichen Artikel.
 Website: https://github.com/greensoftwarelab/Energy-Languages — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/energy-languages.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Referenzrahmen
 
 ### Energy Languages (ISIT-editie)
@@ -350,15 +350,15 @@ Vom ISIT gepflegte Ausgabe des Energy-Languages-Benchmarks des Green Software La
 Website: https://institut-du-numerique-responsable.github.io/Energy-Languages/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/energy-languages-edition-inr.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Energie, Programmieren, Messung, Open Source, ISIT
 
 ### Energy meter logger
-Erfasst Energiedaten auf einem Raspberry Pi und ermöglicht es, Diagramme Ihres Energieverbrauchs zu zeichnen.
+Quelloffenes Projekt unter MIT-Lizenz, das Daten eines Energiezählers auf einem Raspberry Pi aufzeichnet und Verbrauchsdiagramme erstellt. Die Hardware besteht aus einem Raspberry Pi 3 mit RS485-Wandler, verbunden mit einem Modbus-Zähler wie dem Eastron SDM120 oder SDM630. Python und Minimalmodbus lesen die Messwerte, InfluxDB speichert sie und Grafana stellt sie dar.
 Website: https://github.com/samuelphy/energy-meter-logger — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/energy-meter-logger.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Energie
 
 ### Energy smells for android
-Katalog von Code Smells rund um Energie für Android-Anwendungen.
+Katalog von 42 energiebezogenen Code Smells für Android-Apps, verfasst von Olivier Le Goaer und an der Universität Pau gehostet. Diese Mängel lassen sich per statischer Analyse erkennen und, wo möglich, automatisch beheben. Sie sind in Kategorien wie Leckage, Engpässe, Suffizienz, Leerlauf und Leistung gruppiert. Jeder Eintrag enthält eine technische Beschreibung in Java und die zu bevorzugende optimierte Praxis.
 Website: https://olegoaer.perso.univ-pau.fr/android-energy-smells/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/energy-smells-for-android.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Mobil
 
 ### Energy Use Calculator
-Schätzt den Stromverbrauch alltäglicher Elektrogeräte, vom Laptop bis zum Kühlschrank, und rechnet ihn in laufende Kosten um.
+Rechner von EnergyUseCalculator.com, der Stromverbrauch und Betriebskosten von Geräten schätzt, hier eines WLAN-Routers. Er fragt Nutzungsstunden pro Tag, mittlere Leistung in Watt und den Preis pro Kilowattstunde ab. Er zeigt die Kosten pro Stunde, Tag, Monat und Jahr sowie die verbrauchten kWh pro Tag.
 Website: https://energyusecalculator.com/electricity_wifirouter.htm — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/energy-use-calculator.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos
 
 ### EnergyBox
@@ -374,11 +374,11 @@ Website: https://e3p.jrc.ec.europa.eu/sites/default/files/documents/publications
 Website: https://filevert.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/filevert.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Büro-Werkzeug
 
 ### GreenSpector
-GreenSpector bietet ein Werkzeug zur Bewertung der Effizienz einer Website auf einem Mobilgerät; Geschwindigkeit und Auswirkungen auf den Akku werden berücksichtigt.
+Greenspector bietet Greenspector Studio, eine SaaS-Plattform, die Android-, iOS- und Web-Apps auf echten Geräten unter gewählten Bedingungen wie Gerätealter oder Netz testet. Sie misst Akkuverbrauch, Leistung, einen Eco-Score und die Umweltwirkung. Gedacht für Entwicklungs- und Testteams, mit Anbindung über API und CI/CD. Das Unternehmen bietet zudem Beratung zu Ökodesign an.
 Website: https://greenspector.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/greenspector.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenpflichtig — Schlagwörter: Fußabdruck, Messung, Web
 
 ### ImageResizer
-Massenverkleinerung von Bildern: Zielgröße wählen und einen ganzen Stapel vor der Veröffentlichung in einem Durchgang verarbeiten.
+ImageResizer ist ein kostenloser Online-Dienst zum Ändern der Bildgröße, ohne Installation, Anmeldung oder Wasserzeichen. Nutzer wählen die Zielgröße und verarbeiten vor der Veröffentlichung eine ganze Reihe von Bildern auf einmal. Die Dateien werden über eine verschlüsselte SSL-Verbindung übertragen und innerhalb von 6 Stunden automatisch gelöscht.
 Website: https://imageresizer.com/fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/imageresizer.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos
 
 ### Kepler (CNCF)
@@ -394,7 +394,7 @@ Werkzeug für Videokonferenzen.
 Website: https://kmeet.infomaniak.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/kmeet.html — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: Büro-Werkzeug
 
 ### Low web
-Erweiterung, die hilft, den Energieverbrauch und den CO2-Fußabdruck Ihres Surfverhaltens zu verringern.
+Low-web ist eine Erweiterung für Chromium-Browser und Firefox unter der GNU GPLv3, die Energieverbrauch und Emissionen beim Surfen senkt, indem sie die übertragene Datenmenge begrenzt. Sie verringert die Videoqualität, ersetzt eingebettete Videos durch Vorschauen, die per Klick starten, hält animierte GIFs an, blockiert Avatare und soziale Einbettungen und sendet den Save-data-Header. Schriften und CSS-Animationen lassen sich optional sperren.
 Website: https://github.com/vicocotea/low-web-extension — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/low-web.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Werkzeug
 
 ### Metals and rare earths inside a smartphone
@@ -402,11 +402,11 @@ Tantal, Hafnium, Praseodym, Terbium: Erläuterung der strategisch wichtigen exot
 Website: https://www.frandroid.com/comment-faire/comment-fonctionne-la-technologie/613459_a-quoi-servent-les-metaux-rares-dans-nos-smartphones#pid=2 — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/metals-and-rare-earths-inside-a-smartphone.html — Typ: Artikel
 
 ### Open sustainable technology
-Liste von Open-Technology-Projekten, die zu einem stabilen Klima, einer sicheren Energieversorgung und lebenswichtigen natürlichen Ressourcen beitragen.
+Open Sustainable Technology ist ein Online-Verzeichnis von Open-Source-Projekten zu Klima, nachhaltiger Energie, Biodiversität und natürlichen Ressourcen. Es wird vom Projekt protontypes auf GitHub veröffentlicht, ordnet Projekte nach Kategorien mit Links zu den Repositories und bietet Analysen, Lernressourcen und einen Blog. Es ist als Digital Public Good verifiziert und richtet sich an Entwickler, Forschende und Fachleute.
 Website: https://opensustain.tech — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/open-sustainable-technology.html — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Klima, Messungen
 
 ### Photographs: the lithium industry
-Luftaufnahmen der Salar de Atacama und der Lithium-Verdunstungsbecken von SQM und Albemarle, die den physischen Fußabdruck der Batterie-Lieferkette zeigen.
+The Lithium Series I ist eine Serie von 14 Luftaufnahmen, die Tom Hegen 2021 in Chile aufgenommen hat und die als Kunstdrucke angeboten werden. Sie zeigt den Salzsee Salar de Atacama, wo der Abbau von Lithium für Batterien und Elektrofahrzeuge die Landschaft verändert. Die weltweit größte Lithium-Verdunstungsanlage ist vom Weltraum aus sichtbar.
 Website: https://www.tomhegen.com/collections/the-lithium-series-i — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/photographs-the-lithium-industry.html — Typ: Infografik
 
 ### Scaphandre
@@ -414,15 +414,15 @@ Open-Source-Agent für Energiemetrologie, geschrieben in Rust. Misst die Leistun
 Website: https://github.com/hubblo-org/scaphandre — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/scaphandre.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Messung, Energie, Open Source
 
 ### Send
-Werkzeuge zur Berechnung von Energieeinsparungen.
+OpenDSM, früher OpenEEmeter (das Paket eemeter), ist eine quelloffene Python-Bibliothek unter der Apache-2.0-Lizenz, die die Wirkung nachfrageseitiger Energieprogramme misst. Sie passt Modelle an den historischen Verbrauch an und erstellt eine kontrafaktische Prognose, die mit dem beobachteten Verbrauch nach der Maßnahme verglichen wird: Tages-, Abrechnungs-, Stunden- und Lastmanagementmodelle.
 Website: https://github.com/opendsm/opendsm — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/send.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Energie
 
 ### ShortPixel
-Komprimiert Bilder, bis zu zwanzig gleichzeitig, und analysiert eine Website auf überdimensionierte Dateien.
+ShortPixel ist ein Dienst zur Bildkomprimierung, angeboten als Online-Werkzeuge und WordPress-Plugins. Er verkleinert JPG-, PNG-, GIF- und PDF-Dateien, wandelt sie in WebP und AVIF um und akzeptiert HEIC-Uploads. Ziel ist es, Websites zu beschleunigen. Er richtet sich an Website-Betreiber, WordPress-Nutzer, Online-Händler, Fotografen und Entwickler.
 Website: https://shortpixel.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/shortpixel.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene
 
 ### SwissTransfer
-SwissTransfer ist eine einfache und sichere Möglichkeit, Dateien bis 50 GB weltweit und ohne Registrierung zu teilen.
+SwissTransfer ist ein kostenloser Dienst von Infomaniak zum Versenden von Dateien bis 50 GB pro Transfer, ohne Konto. Kostenlose Transfers bleiben bis zu 30 Tage verfügbar, danach werden die Dateien automatisch gelöscht. Die Daten liegen ausschließlich in Rechenzentren von Infomaniak in der Schweiz. Eine Aufbewahrung von 60 Tagen gibt es im kostenpflichtigen Enterprise-Angebot.
 Website: https://www.swisstransfer.com/fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/swiss-transfer.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Büro-Werkzeug
 
 ### Tempo Kalender
@@ -440,11 +440,11 @@ Cabanon ist ein experimentelles Visualisierungsprojekt zu Fragen von Datenschutz
 Website: https://github.com/LINCnil/Cabanon — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/cottage.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Datenschutz
 
 ### OPIDoR
-OPIDoR unterstützt Sie bei der Erstellung und Umsetzung von Daten- und Softwaremanagementplänen.
+DMP OPIDoR ist ein Online-Dienst mit Begleitung, um Management-Pläne für Daten, Software und weitere Ressourcen zu erstellen und umzusetzen. Nutzer legen einen Plan an und organisieren das Datenmanagement nach den Praktiken ihrer Community. Technischer Support wird angeboten. Der Dienst richtet sich an Forschungsteams.
 Website: https://dmp.opidor.fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/opidor.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: DMP, Daten, Verwaltungsplan, Software-Verwaltung
 
 ### RGAA audit kit
-Starterkit für die Durchführung eines Audits nach dem französischen Barrierefreiheits-Referenzrahmen RGAA.
+Die RGAA (allgemeiner Rahmen zur Verbesserung der Barrierefreiheit), herausgegeben von der französischen DINUM, ist der französische Standard für digitale Barrierefreiheit. Version 4.1.2 umfasst die gesetzlichen Pflichten und eine technische Methode mit 106 Kriterien samt Tests, als ODT und PDF herunterladbar. Version 5 ist in Arbeit, Veröffentlichung Ende 2026 geplant.
 Website: https://accessibilite.numerique.gouv.fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/rgaa-audit-kit.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten
 
 ## KI
@@ -454,7 +454,7 @@ Open-Source-Python-Bibliothek für die Sicherheit von maschinellem Lernen. ART s
 Website: https://github.com/Trusted-AI/adversarial-robustness-toolbox — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/adversarial-robustness-toolbox.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: KI, Maschinelles Lernen
 
 ### Aequitas
-Open-Source-Toolkit für Bias-Audits und faires maschinelles Lernen, für Data Scientists, ML-Forschende und politische Entscheidungsträger.
+Aequitas ist ein Open-Source-Toolkit (MIT-Lizenz) zur Bias-Prüfung und für faires ML, veröffentlicht von dssg. Das Python-Paket bietet auf der Konfusionsmatrix basierende Fairness-Metriken, Diagramme, Methoden für faires ML und Datensätze. Es wird über die Klassen Audit und DefaultExperiment genutzt. Zielgruppe sind Data Scientists, Forschende und politische Entscheider.
 Website: https://github.com/dssg/aequitas — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/aequitas.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos
 
 ### AI Fairness 360 (AIF360)
@@ -470,11 +470,11 @@ Jahresbericht des Institute for Human-Centered AI der Stanford University, der d
 Website: https://aiindex.stanford.edu/wp-content/uploads/2023/04/HAI_AI-Index-Report_2023.pdf — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/artificial-intelligence-index-report-2023.html — Typ: Artikel
 
 ### CarbonTracker
-Python-Bibliothek zur Überwachung und Vorhersage des Energieverbrauchs und CO2-Fußabdrucks von Machine-Learning-Experimenten.
+Carbontracker ist ein Open-Source-Werkzeug (MIT-Lizenz), das den Energieverbrauch und den CO2-Fußabdruck beim Training von Deep-Learning-Modellen verfolgt und vorhersagt. Es erfasst den Stromverbrauch von Intel-CPUs und NVIDIA-GPUs und läuft über die Kommandozeile oder eingebettet in Python-Code. Es wird von Anthony et al. (2020) beschrieben.
 Website: https://github.com/saintslab/carbontracker — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/carbontracker.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: CO2-Fußabdruck, Maschinelles Lernen
 
 ### Case studies on AI in Europe
-Bericht über die Umweltauswirkungen digitaler Technologien in Europa, mit Fallstudien zu KI, IoT und Cloud-Diensten.
+Studie "Digital Technologies in Europe", am 7. Dezember 2021 von der Greens/EFA-Fraktion im Europäischen Parlament veröffentlicht. Sie bewertet mit Ökobilanzen den ökologischen Fußabdruck digitaler Technologien und des IKT-Sektors und fordert Umweltstandards für den gesamten Lebenszyklus sowie bessere Daten. Sie richtet sich an EU-Entscheidungsträger und die breite Öffentlichkeit.
 Website: https://www.greens-efa.eu/fr/article/document/digital-technologies-in-europe-9542 — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/case-studies-on-ai-in-europe.html — Typ: Studie
 
 ### claude-carbon
@@ -490,7 +490,7 @@ Open-Source-Python-Bibliothek zur Schätzung des Energieverbrauchs und des ökol
 Website: https://ecologits.ai/latest/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ecologits.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: KI, Auswirkungen
 
 ### Ethics guidelines for trustworthy AI
-Europäische Ethik-Leitlinien für vertrauenswürdige KI, mit Schwerpunkt auf menschlicher Aufsicht, Sicherheit, Datenschutz, Transparenz und gesellschaftlicher Verantwortung.
+Die Ethik-Leitlinien für eine vertrauenswürdige KI sind ein Bericht, den die hochrangige Expertengruppe für KI der Europäischen Kommission am 8. April 2019 veröffentlicht hat. Vertrauenswürdige KI ist rechtmäßig, ethisch und robust. Sieben Anforderungen werden ausgeführt, darunter menschliche Aufsicht, Transparenz und ökologisches Wohlergehen. Der Text richtet sich an Entwickler und Betreiber von KI.
 Website: https://digital-strategy.ec.europa.eu/en/library/ethics-guidelines-trustworthy-ai — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ethics-guidelines-for-trustworthy-ai.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Ethik, KI
 
 ### eval_impact_ia (INR)
@@ -498,7 +498,7 @@ Ressourcenbasis des ISIT zum Aufbau eines Rechners für die Umweltauswirkungen v
 Website: https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/eval-impact-ia.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: KI, Messung, CO2-Fußabdruck, Lebenszyklusanalyse, Open Source
 
 ### Green AI
-Der Green AI Standard will einen Standard entwickeln und das Bewusstsein für bewährte Umweltpraktiken in Forschung und Entwicklung der KI schärfen. Quellen zu effizienteren Modellen des maschinellen Lernens mit geringeren Umweltauswirkungen.
+Green AI ist ein öffentliches GitHub-Repository unter MIT-Lizenz, das einen Standard entwickeln und das Bewusstsein für ökologische Best Practices in der KI schärfen will. Der Text weist auf den hohen Energiebedarf des Modelltrainings hin und zitiert Strubell et al. (2019). Empfohlen werden die Angabe der Trainingskosten, das Teilen von Rechenleistung, Kompensation von Emissionen und Badges.
 Website: https://github.com/daviddao/green-ai — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/green-ai.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: KI, Ökodesign
 
 ### Green Claude
@@ -522,15 +522,15 @@ Offener Benchmark des MIT Media Lab, der misst, wie sich generative KI-Modelle a
 Website: https://impactbench.media.mit.edu/explore — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/impactbench-mit-media-lab.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: KI, Ethik, Wohlbefinden, Bewertung, Forschung
 
 ### Interpretable Machine Learning
-Interaktives Buch über interpretierbares maschinelles Lernen und über Methoden, um zu verstehen, wie Modelle zu ihren Vorhersagen kommen (ein Leitfaden zum Verständnis von Black-Box-Modellen).
+Interpretable Machine Learning ist ein Online-Leitfaden von Christoph Molnar zur Erklärung von Machine-Learning-Modellen. Er behandelt einfache interpretierbare Modelle wie Entscheidungsbäume, modellunabhängige Methoden (LIME, Shapley-Werte) und Techniken für tiefe neuronale Netze. Unter CC BY-NC-SA 4.0 lizenziert, richtet er sich an Praktiker, Data Scientists, Studierende und Forschende.
 Website: https://christophm.github.io/interpretable-ml-book/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/interpretable-machine-learning.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Maschinelles Lernen
 
 ### ML CO2 Impact
-Berechnung der CO2-Auswirkungen, speziell für den Anwendungsfall des maschinellen Lernens.
+ML CO2 Impact ist ein Online-Rechner, der die CO2-Emissionen von Machine-Learning-Berechnungen schätzt. Eingegeben werden Hardwaretyp, Nutzungsdauer, Cloud-Anbieter, Region, Kohlenstoffeffizienz und der Anteil gekaufter Kompensationen. Das Werkzeug liefert die Emissionen in kg CO2eq und eine LaTeX-Vorlage für Publikationen. Entwickelt wurde es von Schmidt, Luccioni, Lacoste und Dandres.
 Website: https://mlco2.github.io/impact/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ml-co2-impact.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: KI, Maschinelles Lernen
 
 ### Responsible AI course (Académie NR)
-Einstündiger Kurs zu den ethischen, ökologischen und Governance-Fragen der künstlichen Intelligenz, von der Weiterbildungsakademie des ISIT.
+Kostenloser MOOC "Verantwortungsvolle KI" der Académie NR, einer Initiative des Institut du Numérique Responsable (INR), zu den ethischen, ökologischen und Governance-Fragen der künstlichen Intelligenz. Sechs Module (M0 bis M5): Einführung, drei Themenkapitel, Fazit und ein Quiz mit Zertifikat. Dauer etwa eine Stunde, offen für alle, auf Französisch, Englisch und Niederländisch.
 Website: https://www.academie-nr.org/mooc-ia/fr/index.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/responsible-ai-course-academie-nr.html — Typ: MOOC — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Schulung, KI, ISIT
 
 ### Skill NR
@@ -552,11 +552,11 @@ Stellungnahme der französischen Umweltagentur, die erklärt, warum es irreführ
 Website: https://presse.ademe.fr/2022/02/lademe-publie-un-avis-dexperts-sur-lutilisation-de-largument-de-neutralite-carbone-dans-les-communications.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ademe-expert-opinion-on-carbon-neutral-claims-in-advertising.html — Typ: Artikel
 
 ### Editorial sobriety framework
-Erläutert redaktionelle Suffizienz anhand ihrer vier Säulen und zeigt, was weniger und besseres Schreiben sowohl dem Publikum als auch der Organisation bringt.
+Seite von Cyclop Éditorial zur redaktionellen Genügsamkeit, einem Kommunikationsansatz, der angesichts der Informationsflut weniger und gezielter Inhalte anstrebt. Er beruht auf vier Säulen, darunter Authentizität und Aufrichtigkeit, nützliche Inhalte und Klarheit. Die Website bietet zudem einen Leitfaden, einen Konformitätsrahmen, ein Audit und eine Schulung.
 Website: https://www.sobriete-editoriale.fr/ressources-sobriete-editoriale/comprendre-la-sobriete-editoriale/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/editorial-sobriety-framework.html — Typ: Leitfaden / Referenzrahmen
 
 ### How reliable are the numbers?
-Modul aus dem Inria-Kurs, das untersucht, wie viel Vertrauen veröffentlichte Umweltzahlen zur digitalen Technik verdienen.
+Konzeptblatt 1.3.4 "Wie verlässlich sind die Zahlen?" aus dem MOOC zu den Umweltauswirkungen der Digitalisierung, 2021 erstellt von Françoise Berthoud (GRICAD, CNRS), eine Koproduktion von ClassCode und Inria unter CC BY. Es erklärt, wie sich die Verlässlichkeit von Wirkungszahlen beurteilen lässt: Methodik, Unsicherheiten, Transparenz, mit drei Beispielen und dem Begriff der Größenordnung.
 Website: https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/Partie1/FichesConcept/FC1.3.4-FiabiliteResulatsChiffres-MoocImpactNum.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/how-reliable-are-the-numbers.html — Typ: Artikel
 
 ### Responsible communication resource base
@@ -564,45 +564,41 @@ Gemeinsame Ressourcensammlung zur verantwortungsvollen Kommunikation, zusammenge
 Website: https://fir-ixia-5c3.notion.site/Ressources-Communication-Responsable-1cd6d9ce93754dc1b68af4dcfedd9006#b20e1c6e5abb49abbf002935812ab746 — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/responsible-communication-resource-base.html — Typ: Dokumentation
 
 ### Responsible digital marketing framework
-Manifest und Referenzrahmen, um verantwortungsvolle Praktiken in Marketingteams zu verankern, mit Standards, die Nutzer und ihre Aufmerksamkeit respektieren.
+Projekt Verantwortungsvolles digitales Marketing: ein Rahmenwerk mit über 200 Best Practices für digitales Marketing, nach Hebelfamilien gegliedert und seit Juni 2023 als Beta veröffentlicht, sowie ein Wertemanifest, das persönlich unterzeichnet werden kann. Ziel ist, genügsame, inklusive und ethische Praktiken in Marketingteams zu verankern und Greenwashing zu vermeiden.
 Website: https://marketingdigitalresponsable.org/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/responsible-digital-marketing-framework.html — Typ: Leitfaden / Referenzrahmen
 
 ### Responsible influencer certificate
-Zertifizierung für Influencer, Content-Ersteller und Markenbotschafter, die ihre Community schützen wollen, mit Schwerpunkt auf Transparenz bei Werbung und verantwortungsvoller Bewerbung.
+Zertifikat für verantwortungsvolle kommerzielle Influence der ARPP, für Influencer, Content-Creator und Botschafter, die ethisch kommunizieren wollen. Version 2.0, am 14. April 2025 gestartet, enthält einen Abschnitt "Good influence" zu Greenwashing, Klimawandel und Inklusion. Es wird nach einer Eignungsprüfung und einer Abschlussprüfung erworben, nach einer Preisliste.
 Website: https://www.arpp.org/influence-responsable/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/responsible-influencer-certificate.html — Typ: Werkzeug
 
 ### Sustainable IT kit — communicating your approach (ANCT)
-Kommunikationskit für Gebietskörperschaften, die ihren Ansatz zur nachhaltigen IT intern und gegenüber den Einwohnern bekannt machen möchten, ohne in Greenwashing zu verfallen.
+Kommunikationskit der ANCT im PPT- und PDF-Format, das Gebietskörperschaften helfen soll, ihren verantwortungsvollen digitalen Ansatz bekannt zu machen. Es enthält ein methodisches Kit und Kommunikationsbeispiele der in der ersten Welle begleiteten Körperschaften. Veröffentlicht am 21. März 2024, aktualisiert am 18. Juli 2024, frei verfügbar unter der Lizenz Etalab 2.0.
 Website: https://lesbases.anct.gouv.fr/ressources/kit-nr-communiquer-autour-de-sa-demarche-numerique-responsable — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-it-kit-communicating-your-approach-anct.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Kommunalverwaltungen, Kommunikation, Öffentlicher Sektor
 
 ### White papers on responsible communication
-Barometer der Kommunikationsberufe, das seit 2013 erfasst, in welchem Maße verantwortungsvolle Praktiken tatsächlich von Kommunikationsteams übernommen werden.
+Seite des Herausgebers Sup' de com auf Les Livres Blancs mit sechs Whitepapers als PDF. Drei davon, "Pour une communication plus responsable" (Teile 1, 2 und 3, 25 bis 38 Seiten), behandeln verantwortungsvolle Kommunikation. Die übrigen betreffen das Barometer der Kommunikationsberufe, gemeinsame Werte in Unternehmen und Sponsoring.
 Website: https://leslivresblancs.fr/editeur/sup-de-com — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/white-papers-on-responsible-communication.html — Typ: Dokumentation
 
 ## Messung & Bewertung
 
 ### 42u
-Leistungsmessung von Rechenzentren.
+Artikel von 2009, veröffentlicht von 42U, einem Anbieter von Rechenzentrumsausstattung, zur Leistungsmessung von Rechenzentren. Er behandelt Power Usage Effectiveness (PUE) und Datacenter Efficiency (DCiE), Verfügbarkeitsziele für Geräte, Standortklassifizierungen des Uptime Institute und von Syska Hennessy sowie Umgebungsüberwachung. Er richtet sich an IT- und Rechenzentrumsleiter.
 Website: https://www.42u.com/measuring-datacenter-performance.htm — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/42u.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Rechenzentrum, Performance
 
 ### Agaro
-Agaro ist eine Lösung auf ServiceNow, mit der Sie Ihre CO2-Auswirkungen und Ihren Elektroschrott messen und verringern können.
+Aguaro ist ein Modul für nachhaltige IT und verantwortungsvolle KI, nativ auf ServiceNow entwickelt. Es misst den ökologischen Fußabdruck von IT-Assets, Cloud-Diensten, KI-Werkzeugen, Rechenzentren, Netzwerken, Gebäuden und Transport und verknüpft diese Auswirkungen mit Kosteneinsparungen. Es richtet sich an CIOs, Nachhaltigkeitsverantwortliche, Projekt- und Anwendungsmanager sowie ServiceNow-Partner.
 Website: https://www.aguaro.io/fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/agaro.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenpflichtig — Schlagwörter: Fußabdruck, Messung, ServiceNow
 
 ### Air.e LCA
-Air.e ist ein LCA-Werkzeug (kostenpflichtige Software).
+Air.e LCA ist eine professionelle Software für Ökobilanzen (LCA), herausgegeben von Solid Forest. Sie berechnet und dokumentiert die Umweltauswirkungen von Produkten, Dienstleistungen und Organisationen nach internationalen Methoden und mit Referenzdatenbanken wie ecoinvent. Sie läuft lokal oder in der Cloud und unterstützt Berichte nach ISO 14040, ISO 14044, EN 15804 und ISO 14067.
 Website: https://www.solidforest.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/air-e-lca.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenpflichtig — Schlagwörter: LCA-Software
 
 ### Argos
 Werkzeug zur Messung des Verbrauchs eines bestimmten Docker-Befehls und zur Verfolgung der Leistungsentwicklung. Argos misst die CPU-, Speicher- und Netzwerknutzung von Docker-Containern für einen gegebenen Befehl. Durch die Messung des Verbrauchs dockerisierter End-to-End-Tests ermöglicht Argos den Vergleich des Verbrauchs einer Anwendung zwischen ihren Versionen.
 Website: https://github.com/marmelab/argos — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/argos.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Cloud, Docker, Messung
 
-### Arneo
-Bietet einen Umwelt-Scan Ihrer Website.
-Website: https://arneo.io/fr/ecoconception-allier-performance-frugalite — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/arneo.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Fußabdruck, Messung, Web
-
 ### ARO
-Application Resource Optimizer (ARO) ist ein Diagnosewerkzeug zur Analyse der Leistung mobiler Webanwendungen, entwickelt von AT&T.
+ARO (Application Resource Optimizer) ist das Open-Source-Diagnosewerkzeug von AT&T für die Leistung mobiler Anwendungen. Der Data Collector zeichnet den Datenverkehr des Geräts in Trace-Dateien auf, der Data Analyzer bewertet sie nach Best Practices, um Ressourcenverbrauch, Akkuentladung und Netzbelastung zu senken. Lizenz Apache 2.0; das Repository nennt Video Optimizer als Nachfolger.
 Website: https://github.com/attdevsupport/ARO — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/aro.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Mobil, Web
 
 ### Base Empreinte (ADEME)
@@ -618,11 +614,11 @@ Dieses Repository enthält den Code der Arbeitsgruppe Hyperledger Carbon Account
 Website: https://github.com/opentaps/blockchain-carbon-accounting — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/blockchain-carbon-accounting.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Blockchain, CO2, Fußabdruck
 
 ### Boavizta environmental footprint dataset
-Offener Datensatz zur Messung der Umweltauswirkungen digitaler Technik, der sowohl die Herstellung als auch den für die Erbringung eines Dienstes verbrauchten Strom abdeckt.
+Offener Datensatz von Boavizta zum Umweltfußabdruck von IT-Geräten (Arbeitsplatzgeräte, Rechenzentrumstechnik), auf GitHub als CSV-Dateien in französischer und englischer Fassung veröffentlicht. Er stammt hauptsächlich aus den Produkt-CO2-Fußabdruckberichten der Hersteller und aus Analysen von Boavizta. Er liefert Größenordnungen, keine genauen Bewertungen. Lizenzen ODbL 1.0 und DbCL 1.0.
 Website: https://github.com/Boavizta/environmental-footprint-data — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/boavizta-environmental-footprint-dataset.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Daten, Open Data
 
 ### Boavizta — server manufacturing footprint
-Studie mit einem Vorschlag, wie sich der Fußabdruck der Herstellung eines Servers bewerten lässt, über Treibhausgasemissionen allein hinaus.
+Blogbeitrag von Boavizta, einem französischen gemeinnützigen Verein, veröffentlicht am 5. Mai 2022, der die quelloffene REST-API zur Bewertung der Auswirkungen digitaler Geräte vorstellt, zunächst für AWS. Sie schätzt Erderwärmungspotenzial, Verbrauch abiotischer Ressourcen und Primärenergie bei Herstellung und Nutzung von Servern, also mehr als nur Treibhausgase.
 Website: https://boavizta.org/blog/boavizta-api-automated-evaluation-of-ict-impacts-on-the-environment — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/boavizta-server-manufacturing-footprint.html — Typ: Artikel — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: CO2-Fußabdruck, Server
 
 ### BoaviztAPI
@@ -630,24 +626,20 @@ Open-Source-API von Boavizta, die multikriterielle Umweltauswirkungen für Gerä
 Website: https://doc.api.boavizta.org/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/boaviztapi.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Lebenszyklusanalyse, Messung, Cloud, Open Source
 
 ### Carbon footprint web page
-Methode zur Schätzung des CO2-Fußabdrucks einer Webseite auf Grundlage von Datenverkehr und Besucherzahlen.
+Website-Carbon-Badge, ein einbettbares Widget von Wholegrain Digital als Teil des Website Carbon Calculator. Es schätzt die CO2-Emissionen jeder Seite einer Website und zeigt sie direkt in der Fußzeile an. Die Installation erfordert zwei Zeilen HTML, ein dunkles Design ist wählbar. Der Quellcode ist offen und auf GitLab gehostet. Ergebnisse werden bis zu einem Tag zwischengespeichert.
 Website: https://www.websitecarbon.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/carbon-footprint-web-page.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: CO2-Fußabdruck, Web
 
 ### Carbonalyser
-Browser-Erweiterung, die den Energieverbrauch und die CO2-Emissionen einer Browsersitzung sichtbar macht und so eine abstrakte Auswirkung greifbar werden lässt.
+Carbonalyser ist eine Firefox-Erweiterung von The Shift Project, ergänzt durch eine Android-App von Orange Labs. Sie schätzt Stromverbrauch und Treibhausgasemissionen des Surfens anhand der übertragenen Datenmenge. Sie ist ein Sensibilisierungswerkzeug und keine Prüfung, ihre Ergebnisse sind Größenordnungen; der Quellcode ist auf GitHub öffentlich.
 Website: https://addons.mozilla.org/en-US/firefox/addon/carbonalyser/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/carbonalyser.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: CO2-Fußabdruck, Web
 
 ### Carbone 4: Doing your part
-Veröffentlichung von Carbone 4, einer Beratung für Dekarbonisierung und Klimaanpassung, die beziffert, was individuelles Handeln bewirken kann und was nicht.
+Veröffentlichung "Faire sa part ?" der Beratung Carbone 4, erschienen im Juni 2019, verfasst von Alexia Soyeux mit Jean-Marc Jancovici, Alain Grandjean und Alexandre Joly. Sie schätzt den durchschnittlichen französischen CO2-Fußabdruck auf 10,8 tCO2e pro Person im Jahr 2017 und bewertet, wie viel individuelles Handeln senken kann; der Rest hängt von Staat und Unternehmen ab.
 Website: https://carbone4.com/fr/publication-faire-sa-part — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/carbone-4-doing-your-part.html — Schlagwörter: Verstehen, Ökologie, CO2-Fußabdruck
 
 ### Carbonfootprint
 LCA-Software zur schnellen Bewertung des CO2-Fußabdrucks von Produkten. Sie ermöglicht Ökodesign oder eine vollständige PAS-2050-Analyse (kostenpflichtige Software).
 Website: https://www.carbonfootprint.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/carbonfootprint.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenpflichtig — Schlagwörter: LCA-Software
-
-### CarbonViz / Equiwatt
-Erkundet in Echtzeit die verborgene Seite der Online-Aktivität. Entwickelt von Equiwatt, Lausanne.
-Website: https://www.equiwatt-lausanne.ch/challenge-numerique-inscription/? — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/carbonviz-equiwatt.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos
 
 ### Cloud Carbon Footprint
 Cloud Carbon Footprint ist ein Open-Source-Werkzeug mit einer Methodik, um Ihre CO2-Emissionen in der Cloud zu messen, zu überwachen und zu verringern. Der Ansatz übernimmt die kWh-Schätzung „Cloud Jewels“ von Etsy, um die Cloud-Nutzung in geschätzten Energieverbrauch und geschätzte Emissionen umzurechnen.
@@ -659,10 +651,10 @@ Website: https://github.com/P-Ehlert/cloudfoundry_footprint — Eintrag: https:/
 
 ### Cloud Jewels
 Methodik zur Schätzung des Verbrauchs in kWh in der Cloud.
-Website: https://codeascraft.com/2020/04/23/cloud-jewels-estimating-kwh-in-the-cloud/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/cloud-jewels.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Cloud, Infrastruktur, kWh
+Website: https://www.etsy.com/codeascraft/cloud-jewels-estimating-kwh-in-the-cloud/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/cloud-jewels.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Cloud, Infrastruktur, kWh
 
 ### CO2 Digital Calculator
-Rechner von Decathlon, mit dem sich die digitale Auswirkung am Arbeitsplatz einfach abschätzen lässt und der die Folgen digitalen Überkonsums sichtbar macht.
+Webrechner (HTML, CSS, JavaScript), von Decathlon entwickelt, um die CO2-Auswirkung der beruflichen digitalen Nutzung einer Person zu schätzen. Er wendet Emissionsfaktoren von ADEME und GreenIT.fr an und vergleicht die Ergebnisse mit Alltagsaktivitäten wie Arbeitsweg und Flugreisen. Quellcode unter Apache-2.0-Lizenz auf GitHub.
 Website: https://github.com/julienGONTIER/CO2DigitalDalculator — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/co2-digital-calculator.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Rechner, CO2-Fußabdruck, Messung
 
 ### CO2.js (Green Web Foundation)
@@ -670,19 +662,19 @@ JavaScript-Bibliothek, die ein übertragenes Datenvolumen in CO2-Emissionen umre
 Website: https://developers.thegreenwebfoundation.org/co2js/overview/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/co2-js-green-web-foundation.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Messung, Web, CO2-Fußabdruck, Open Source
 
 ### CO2Scope
-Überwacht die CO2-Emissionen von IT-Diensten in Echtzeit, auf Grundlage des tatsächlichen Verbrauchs virtueller Maschinen und Server.
+CO2 Scope ist eine Plattform von EasyVirt, einem Unternehmen aus Nantes, die die Umweltauswirkungen hybrider virtualisierter und physischer IT-Infrastrukturen misst, vor Ort und in der Cloud. Sie bietet Echtzeitmessung, Fußabdruck-Analyse, Optimierung und Reporting nach einem FinOps/GreenOps-Ansatz, mit Dashboards für technische Teams und Führungskräfte.
 Website: https://www.easyvirt.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/co2scope.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenpflichtig
 
 ### CodeCarbon
-Python-Paket, das die CO2-Emissionen von Computerprogrammen und Machine-Learning-Experimenten misst.
+CodeCarbon ist ein quelloffenes Python-Paket, nutzbar im Code oder per Kommandozeile, das die Emissionen lokaler Berechnungen schätzt. Es ermittelt den Stromverbrauch von CPU, GPU und RAM und wendet die Kohlenstoffintensität der Region an, in der die Arbeit läuft. Festplatten-E/A, Netzwerk, Bildschirme und Kühlung werden nicht modelliert. MIT-Lizenz, gepflegt von mlco2.
 Website: https://github.com/mlco2/codecarbon — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/code-carbon.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: CO2-Fußabdruck, Python
 
 ### Cookieviz
-Cookieviz ist ein Datenvisualisierungswerkzeug der CNIL, mit dem Sie in Echtzeit verfolgen können, wie Ihr Surfverhalten getrackt wird.
+Cookieviz ist ein freies Open-Source-Werkzeug zur Datenvisualisierung, seit 2013 vom LINC, dem Labor für digitale Innovation der CNIL, für Windows, Linux und Mac entwickelt. Es zeigt in Echtzeit, wie Cookies und andere Tracker beim eigenen Surfen eingesetzt werden, und benennt jeden Akteur mit Datenzugriff als Histogramm, Voronoi-Diagramm oder Graph. Das Projekt wird seit Version 2.3 vom Juni 2022 nicht mehr gepflegt.
 Website: https://linc.cnil.fr/cookieviz-une-dataviz-en-temps-reel-du-tracking-de-votre-navigation — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/cookieviz.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: CNIL, Cookie, Datenschutz
 
 ### Data centre KPIs
-Kennzahlen zur Energie- und Umweltleistung von Rechenzentren und Hinweise zu ihrer Interpretation.
+Whitepaper der Alliance Green IT, erstellt mit France Datacenter und Gimélec, zu Kennzahlen für Energie- und Umweltleistung von Rechenzentren. Es gliedert sich in Kapitel (Energie, Wasser, Lebensende, Treibhausgase, Ressourcen, Lebenszyklus) und schlägt eine Methode vor, um ein Umweltgesundheitsbuch eines Rechenzentrums zu erstellen. Ein PDF steht zum Download bereit.
 Website: https://alliancegreenit.org/les-kpi-des-datacenters — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/data-centre-kpis.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos
 
 ### Datavizta (Boavizta)
@@ -690,11 +682,11 @@ Visualisierungsoberfläche für die Impact-Daten von Boavizta: Vergleichen Sie d
 Website: https://dataviz.boavizta.org/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/datavizta-boavizta.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Lebenszyklusanalyse, Messung, Cloud, Open Source
 
 ### Diff-JJoules
-Open-Source-Werkzeug von Davidson Consulting, das die Auswirkung einzelner Commits auf den Energieverbrauch eines Programms misst und den Build fehlschlagen lässt, wenn sich der Verbrauch verschlechtert.
+Diff-JJoules ist ein Werkzeug für Continuous Integration von Davidson Consulting, Open Source unter GPL-3.0, das misst, wie jeder Commit den Energieverbrauch eines Programms beeinflusst, und den Build bei einer Energieregression abbricht. In Java geschrieben (Java 8 und Maven 3), läuft es als Maven-Plugin mit TLPC-sensor.
 Website: https://github.com/davidson-consulting/diff-jjoules — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/diff-jjoules.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Commit, Energie
 
 ### Digital Carbon Footprint
-Einfacher, spielerischer und anpassbarer Rechner für Ihren digitalen Fußabdruck: Klicken Sie jedes Element an, um die Nutzungsparameter auf Ihre eigene Situation abzustimmen.
+Rechner für den digitalen CO2-Fußabdruck von Jens Gröger, ein privates Projekt auf Grundlage seiner Arbeit am Öko-Institut. Nutzer wählen Produkte und Dienste (durchschnittliche oder intensive digitale Nutzung, Videostreaming, Homeoffice) aus oder ziehen sie hinein und erhalten den zugehörigen CO2-Fußabdruck. Die Daten stammen aus der Öko-Institut-Studie 2020 und der Studie Green Cloud Computing 2021 des Umweltbundesamts.
 Website: https://www.digitalcarbonfootprint.eu/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/digital-carbon-footprint.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos
 
 ### Ecocode
@@ -702,7 +694,7 @@ Analysiert Quellcode und gibt Empfehlungen, um Software energieeffizienter zu ma
 Website: https://ecocode.io/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ecocode.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Ökodesign, Bewährte Praktiken
 
 ### ecoCode JavaScript
-Regeln für die statische Analyse, um den ökologischen Fußabdruck von JavaScript- und TypeScript-Programmen zu verkleinern, vom Green Code Initiative.
+Creedengo JavaScript (früher EcoCode JavaScript) ist ein statischer Analysator der Green Code Initiative, der in JavaScript- und TypeScript-Code Strukturen mit potenzieller ökologischer Auswirkung markiert. Die Regeln decken JavaScript, TypeScript, NestJS, React, React Native/Expo und Vue ab. Es gibt ihn als SonarQube-Plugin und als eigenständiges ESLint-Plugin auf npm, unter GPL-3.0.
 Website: https://github.com/green-code-initiative/creedengo-javascript — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ecocode-javascript.html — Typ: Werkzeug — Zugang: Kostenlos
 
 ### EcoDiag
@@ -717,10 +709,6 @@ Website: https://ecograder.com/ — Eintrag: https://sustainableit-tools.isit-eu
 Kostenloser Dienst, mit dem die Community die Umweltleistung einer Website oder eines Online-Dienstes anhand objektiver technischer Parameter bewerten kann, etwa der Anzahl der DOM-Elemente, der HTTP-Anfragen und der übertragenen Datenmenge.
 Website: https://www.ecoindex.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ecoindex.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Fußabdruck, Messung, Web
 
-### EcoIndex Cypress
-Cypress-Plugin, das den EcoIndex einer Seite während automatisierter Tests misst, sodass der Umweltwert wie jeder funktionale Test zu einem Abnahmekriterium wird.
-Website: https://github.com/EmmanuelDemey/eco-index-audit — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ecoindex-cypress.html — Typ: Werkzeug — Zugang: Kostenlos
-
 ### EcoSonar
 SonarQube-Plugin, das Ökodesign und Barrierefreiheit zur bestehenden Analyse der Codequalität hinzufügt: EcoIndex, Lighthouse und grüne Regeln erscheinen im selben Dashboard wie die technischen Schulden. Gepflegt vom Green Code Initiative.
 Website: https://github.com/green-code-initiative/EcoSonar — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ecosonar.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Messung, Softwarequalität, Ökodesign, Open Source
@@ -730,11 +718,11 @@ Microsoft-Dashboard, mit dem Azure-Kunden die CO2-Emissionen ihrer Cloud-Nutzung
 Website: https://marketplace.microsoft.com/en-us/product/power-bi/coi-sustainability.emissions_impact_dashboard — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/emissions-impact-dashboard-for-azure.html — Typ: Werkzeug — Zugang: Kostenlos
 
 ### Energy efficiency across programming languages
-Referenzdokument zum möglichen Einfluss der Wahl der Programmiersprache auf den ökologischen Fußabdruck eines digitalen Dienstes.
+Wissenschaftlicher Artikel von Rui Pereira und Kollegen von HASLab/INESC TEC (Universidade do Minho), NOVA LINCS und der Universität Coimbra. Er untersucht Laufzeit, Speicherbedarf und Energieverbrauch von siebenundzwanzig Programmiersprachen anhand von zehn Programmieraufgaben. Er verknüpft Geschwindigkeit, Speicher und Energie und unterstützt die Sprachwahl, wenn Energieeffizienz zählt.
 Website: https://greenlab.di.uminho.pt/wp-content/uploads/2017/09/paperSLE.pdf — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/energy-efficiency-across-programming-languages.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Back-end, Code, Programmiersprache
 
 ### Energy Profiler
-Energy Profiler hilft Ihnen herauszufinden, wo Ihre Anwendung mehr Energie verbraucht als nötig.
+Power Profiler in Android Studio, von Google, der den Stromverbrauch eines Geräts je Subsystem anzeigt (CPU, GPU, Display, WLAN, Mobilfunk, GPS, Speicher). Er liest Daten des ODPM-Monitors, verfügbar ab Pixel 6 mit Android 10 oder höher. Entwickler vergleichen damit den Verbrauch verschiedener Implementierungen einer Funktion ihrer App.
 Website: https://developer.android.com/studio/profile/power-profiler — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/energy-profiler.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Energie, Mobil
 
 ### Estimated one hour carbon footprint calculation core
@@ -742,7 +730,7 @@ Berechnungskern für den geschätzten CO2-Fußabdruck einer Stunde Nutzung.
 Website: https://hal.archives-ouvertes.fr/hal-02549565v4 — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/estimated-one-hour-carbon-footprint-calculation-core.html — Typ: Studie — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: Referenzrahmen
 
 ### Ethereum-nft-activity
-Wie viel Energie braucht der Betrieb beliebter CryptoArt-Plattformen auf Ethereum, und welche Emissionen gehören zu diesem Energieverbrauch?
+GitHub-Repository von Kyle McDonald unter MIT-Lizenz, das Energieverbrauch und Emissionen von CryptoArt-Plattformen auf Ethereum schätzt (Art Blocks, Foundation, OpenSea, Rarible, SuperRare, Zora und weitere). Skripte laden Transaktionsgebühren über Etherscan und setzen sie ins Verhältnis zu den täglichen Emissionen des Netzwerks. Die Ergebnisse liegen als CSV-, JSON- und TSV-Dateien vor.
 Website: https://github.com/kylemcdonald/ethereum-nft-activity — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ethereum-nft-activity.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: CO2, Cloud, CryptoArt, Ether, Fußabdruck
 
 ### Experiment-impact-tracker
@@ -762,7 +750,7 @@ Die Excel-Datei enthält das Global Data Center Energy Analysis Model mit Modell
 Website: https://github.com/emasanet/GlobalDCAnalysis — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/globaldcanalysis-global-data-center-energy-analysis-model.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Infrastruktur
 
 ### Google Cloud Carbon Footprint
-Kunden von Google Cloud erhalten im Active Assist Recommender eine Kategorie Umweltauswirkung, um die IT-Auswirkungen ihrer Workloads zu messen und zu verringern.
+Blogbeitrag von Google Cloud (Oktober 2021) zu Carbon Footprint, einem kostenlosen Werkzeug der Cloud Console, das die Emissionen des verbrauchten Stroms nach Projekt, Produkt und Region ausweist. Er stellt zudem eine Nachhaltigkeitskategorie im Active Assist Recommender vor, die CO2-Einsparungen durch das Löschen ungenutzter Projekte schätzt. Zielgruppe sind IT-Teams und die Nachhaltigkeitsberichterstattung.
 Website: https://cloud.google.com/blog/topics/sustainability/new-tools-to-measure-and-reduce-your-environmental-impact?utm_source=twitter&utm_medium=unpaidsoc&utm_campaign=fy21q4-googlecloud-blog-other-infeed-no-brand-global&utm_content=next-blog-day1&utm_term=- — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/google-cloud-carbon-footprint.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Cloud, CO2-Fußabdruck, Google
 
 ### GPC-ONR
@@ -770,11 +758,11 @@ Kostenloses Selbstbewertungsraster zur Priorisierung von 32 Zielen der nachhalti
 Website: https://github.com/Institut-du-Numerique-Responsable/GPC-ONR — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/gpc-onr.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Selbstbewertung, Priorisierung, Strategie
 
 ### Green Algorithms
-Kleines Online-Werkzeug, mit dem Sie prüfen können, wie grün Ihre Berechnungen sind.
+Green Algorithms, eine Initiative des Cambridge Sustainable Computing Lab (Universität Cambridge, geleitet von Loïc Lannelongue). Der Online-Rechner schätzt den CO2-Fußabdruck einer Berechnung. Die Website führt außerdem ein Dashboard zur Überwachung von Energieverbrauch und CO2-Fußabdruck der HPC-Nutzung sowie GA4HPC, die einfachere Version für einzelne Nutzer. Der Inhalt steht unter CC BY 4.0.
 Website: http://www.green-algorithms.org/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/green-algorithms.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: KI, Algorithmus, Berechnung, CO2-Fußabdruck, Maschinelles Lernen
 
 ### Green IT Switzerland tools catalogue
-Liste der von Green IT Switzerland auf Deutsch, Englisch und Französisch herausgegebenen Werkzeuge zur Bewertung guter Green-IT-Praktiken in einem Rechenzentrum.
+Werkzeugseite von Green IT Switzerland, einer Schweizer Plattform zum Austausch von Green-IT-Erfahrungen, initiiert von der Fachgruppe Green IT der Schweizer Informatik Gesellschaft und dem Verband asut. Sie bietet eine Bewertung für Rechenzentren, einen Massnahmenkatalog für Rechenzentren und einen allgemeinen Katalog von Green-IT-Massnahmen für Organisationen.
 Website: https://greenit-switzerland.ch/en/tools-2/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/green-it-switzerland-tools-catalogue.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Bewährte Praktiken, DE, Rechenzentrum, Energie, Evaluation, FR, UK
 
 ### Green Software Patterns
@@ -782,11 +770,11 @@ Katalog konkreter Maßnahmen für grünere Programmierung, wobei jedes Muster mi
 Website: https://patterns.greensoftware.foundation/catalog/cloud/delete-unused-storage-resources/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/green-software-patterns.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos
 
 ### GreenFrame
-Kostenloser Rechner, der Ihnen hilft, die Auswirkungen Ihrer Website auf den Planeten zu bewerten.
+GreenFrame, ein Open-Source-Werkzeug von Marmelab zur Messung der CO2-Emissionen einer Website. Es führt Nutzerszenarien aus, erfasst Messwerte von Browser, Netzwerk, Server und Datenbank und rechnet sie in Energie (Wh) und Emissionen (g CO2-Äquivalent) um. Der kostenlose Tarif umfasst Kommandozeile und CI-Läufe; ein kostenpflichtiger Enterprise-Tarif ergänzt eine Weboberfläche.
 Website: https://greenframe.io/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/greenframe.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenpflichtig — Schlagwörter: Fußabdruck, Web
 
 ### GreenFrame CLI
-Schätzt den CO2-Fußabdruck eines Nutzerszenarios in einer Webanwendung, über die Kommandozeile, sodass es in der Continuous Integration laufen kann. Entwickelt von Marmelab.
+GreenFrame CLI, ein Kommandozeilenwerkzeug von Marmelab, das den CO2-Fußabdruck eines Nutzerszenarios in einer Webanwendung schätzt. Es führt das Szenario mit Playwright aus, erfasst CPU, Speicher, Netzwerk und Datenträger von Docker-Containern und wandelt sie per Modell in Energie und CO2 um. Ein Schwellenwert kann einen CI-Build scheitern lassen. Elastic License v2.
 Website: https://github.com/marmelab/greenframe-cli — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/greenframe-cli.html — Typ: Werkzeug
 
 ### GreenIT-Analysis
@@ -794,7 +782,7 @@ Browser-Erweiterung, die den ökologischen Fußabdruck einer vollständigen User
 Website: https://github.com/cnumr/GreenIT-Analysis — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/greenit-analysis.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Schlagwörter: CO2-Fußabdruck, Bewährte Praktiken, Auswirkungen
 
 ### Greenoco
-Online-Werkzeug zur Messung und Optimierung von Websites: die jährlichen CO2-Emissionen der Website sowie die Emissionen jeder einzelnen Seite.
+Greenoco, eine Online-Plattform von Resilio, die den CO2-Fußabdruck einer Website prüft: bis zu 75 Seiten in unter fünf Minuten, nach Besucherzahl gewichtet. Sie beziffert die Emissionen je Seite, schlägt Optimierungen je Datei samt Einsparpotenzial vor und stellt einen einbettbaren Eco-Score aus. Zielgruppe sind Agenturen, Entwickler, Berater und Bildungsträger. Ein kostenloses Konto ist verfügbar.
 Website: https://greenoco.io/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/greenoco.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenpflichtig
 
 ### Greenprint
@@ -806,15 +794,15 @@ Simulator für die Umweltauswirkungen einer Besprechung, vor Ort oder aus der Fe
 Website: https://impactometre.fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/impactometre.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos
 
 ### Intel PCM (formerly Power Gadget)
-Misst den Energieverbrauch über eine kleine Desktop-Anwendung, die sowohl auf PC als auch auf Mac läuft.
+Intel PCM (Performance Counter Monitor), eine API und Werkzeugsammlung von Intel unter BSD-3-Clause-Lizenz. Sie misst Leistung und Energie von Intel-Core-, Xeon-, Atom- und Xeon-Phi-Prozessoren: Befehle pro Takt, Frequenz, Speicherbandbreite, Cache-Fehlzugriffe sowie Energieverbrauch von CPU und Speicher. Läuft unter Linux, Windows, FreeBSD und ChromeOS.
 Website: https://github.com/intel/pcm — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/intel-pcm-formerly-power-gadget.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos
 
 ### ISIT calculator
-Berechnet Ihren beruflichen ökologischen Fußabdruck.
+MyImpact ist der Rechner für den digitalen CO2-Fußabdruck von ISIT, gepflegt mit den belgischen und Schweizer Instituten. Er schätzt die jährlichen beruflichen Emissionen in kg CO2e aus Geräten, Online-Video und Surfen, Cloud-Speicher, E-Mails und Geschäftsreisen. Die Emissionsfaktoren stammen überwiegend von ADEME, ENERGY STAR und einer Studie des Umweltbundesamts.
 Website: https://myimpact.isit-europe.org/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/inr-calculator.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Fußabdruck, ISIT
 
 ### JoularJX
-Misst den Stromverbrauch des Quellcodes von Java-Anwendungen bis auf die Ebene der einzelnen Methode.
+JoularJX, ein Java-Agent zur Messung des Stromverbrauchs von Software auf Quellcode-Ebene, bis hinunter zur einzelnen Methode. Er wird vom Joular-Projekt unter GPL v3 oder höher veröffentlicht. Das GitLab-Repository ist archiviert und schreibgeschützt, da das Projekt zu GitHub umgezogen ist. Geeignet für Entwickler, die die stromhungrigsten Methoden einer Java-Anwendung finden wollen.
 Website: https://gitlab.com/joular/joularjx — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/joularjx.html — Schlagwörter: Energie, Java, Messung
 
 ### Joulemeter
@@ -826,7 +814,7 @@ Website: https://joulemeter.fr.uptodown.com/windows — Eintrag: https://sustain
 Website: https://kastor.green/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/kastor-green.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: CO2-Fußabdruck, Messung, Web
 
 ### LEAF
-Simulator für die analytische Modellierung des Energieverbrauchs in Cloud-, Fog- und Edge-Computing-Umgebungen.
+LEAF, ein quelloffener Python-Simulator (MIT-Lizenz) zur Modellierung des Energieverbrauchs in Cloud-, Fog- und Edge-Computing. Er behandelt einfache Aufgaben auf einem Knoten oder Anwendungsgraphen auf verteilter, heterogener Infrastruktur, mit dynamischen Netzwerken und energiebewussten Platzierungsalgorithmen. Er baut auf SimPy und NetworkX auf und wird per pip (leafsim) installiert.
 Website: https://github.com/dos-group/leaf — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/leaf.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos
 
 ### Lean ICT Materials
@@ -834,11 +822,11 @@ Excel-Dateien, die die Arbeitsgruppe für die Berechnungen im Bericht „Lean IC
 Website: https://theshiftproject.org/app/uploads/2025/02/Lean-ICT-Materials-Liens-a-telecharger-repare-le-29-10-2019.pdf — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/lean-ict-materials.html — Typ: Studie — Zielgruppe: Content-Ersteller / Fortgeschrittene — Schlagwörter: Den eigenen Umweltfußabdruck berechnen
 
 ### Lighthouse
-Automatisiertes Werkzeug von Google für Audits von Webseiten zu Leistung, Barrierefreiheit, Best Practices und SEO.
+Lighthouse, ein automatisiertes Open-Source-Werkzeug zur Prüfung der Qualität von Webseiten, entwickelt von Google Chrome. Es bewertet Leistung, Barrierefreiheit, SEO und weitere Kriterien und erklärt zu jedem nicht bestandenen Test, wie er behoben wird. Nutzbar in den Chrome DevTools, auf der Kommandozeile, als Node-Modul für Continuous Integration oder über PageSpeed Insights.
 Website: https://developer.chrome.com/docs/lighthouse/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/lighthouse.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Web, Barrierefreiheit
 
 ### Likwid
-Likwid ist eine leicht zu installierende Sammlung von Kommandozeilenwerkzeugen für Programmierer, die auf Leistung hin arbeiten. Es läuft mit Intel- und AMD-Prozessoren unter Linux.
+Likwid, eine Kommandozeilen-Suite für Leistungsüberwachung und Benchmarking, veröffentlicht von RRZE-HPC (FAU) unter GPL-3.0. Sie enthält unter anderem likwid-perfctr für Hardware-Zähler, likwid-powermeter für RAPL-Energiedaten, likwid-topology und likwid-pin. Sie läuft unter Linux auf Intel-, AMD-, ARMv8- und POWER9-Prozessoren, mit Unterstützung für Nvidia- und AMD-GPUs.
 Website: https://github.com/RRZE-HPC/likwid — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/likwid.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Performance
 
 ### Microsoft sustainability calculator
@@ -846,11 +834,11 @@ Quantifiziert die CO2-Auswirkungen jedes Azure-Abonnements für einen gegebenen 
 Website: https://www.microsoft.com/en-us/corporate-responsibility/sustainability — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/microsoft-sustainability-calculator.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Cloud
 
 ### Monconvertisseurco2
-Werkzeug, das CO2-Äquivalente in Maßeinheiten übersetzt, die für alle verständlich sind.
+CO2-Vergleichsrechner der Website Impact CO2, der eine CO2-Menge in Alltagsäquivalente umrechnet. Nutzer geben eine Zahl in kg CO2e ein, können Äquivalente hinzufügen oder neu erzeugen und das Ergebnis teilen, einbetten oder herunterladen. Die Website macht Umweltdaten der ADEME (Base Empreinte) verständlich. Offener Quellcode auf GitHub und eine öffentliche API.
 Website: https://impactco2.fr/outils/comparateur — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/monconvertisseurco2.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: Kommunikation, Wandler
 
 ### Mx Power Gadget
-Fortschrittlicher Systemmonitor für den Mac mit Plug-ins für Temperatur und Lüfter, der die Leistungsaufnahme in der Menüleiste anzeigt.
+Mx Power Gadget, eine Systemüberwachungs-App für Macs mit Apple Silicon unter macOS 14 oder neuer, herausgegeben von Seense (Fabrice Leyne). Sie verfolgt die Geräteleistung in Echtzeit aus der Menüleiste, mit Plugins für Temperatur und Lüfter. Teil der MenuBar-Stats-Familie. Kostenloser Download.
 Website: https://www.seense.com/menubarstats/mxpg/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/mx-power-gadget.html — Typ: Werkzeug — Zugang: Kostenlos
 
 ### MyClimatePal
@@ -858,7 +846,7 @@ Wir wissen meist, dass Fleischkonsum und Fliegen dem Klima schaden, doch wirksam
 Website: https://github.com/mowolf/MyClimatePal — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/myclimatepal.html — Schlagwörter: Den eigenen Umweltfußabdruck berechnen
 
 ### Node.js EcoIndex
-Node.js-Code zur Berechnung des EcoIndex Ihrer Webseite.
+Node.js-Modul unter MIT-Lizenz, das den Ecoindex einer Webseite berechnet, den Umweltscore von ecoindex.fr. Es erhält drei Werte: Anzahl der DOM-Elemente, Anzahl externer Anfragen und Gesamtgröße der Seite in KB. Es liefert einen Score von 0 bis 100, eine Note von A bis G sowie Schätzungen zu Treibhausgasemissionen und Wasserverbrauch.
 Website: https://github.com/cyve/ecoindex_node — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/node-js-ecoindex.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Messung
 
 ### nr-analysis-cli
@@ -870,7 +858,7 @@ Berechnet den ökologischen Fußabdruck eines gesamten Informationssystems, also
 Website: https://gitlab-forge.din.developpement-durable.gouv.fr/pub/numeco/m4g/numecoeval — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/numecoeval.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos
 
 ### Numerik EA
-Solidarisches Zentrum für Webentwicklung zur Beschäftigung von Arbeitnehmenden mit Behinderung.
+Webagentur, 2016 gegründet und als "entreprise adaptée" (französischer Inklusionsbetrieb) anerkannt, spezialisiert auf digitale Barrierefreiheit. Sie bietet Barrierefreiheits-Audits, Erstellung und Neugestaltung von Websites, Content-Pflege sowie Newsletter- und SMS-Kampagnen. 2023 beschäftigte sie 22 Mitarbeitende, davon 90 % mit Behinderungen. Sie gehört zur Gruppe ctrla.
 Website: https://www.numerik-ea.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/numerik-ea.html — Schlagwörter: Digitale Vermittlung, Beschäftigte mit Behinderung, Webagentur
 
 ### openLCA
@@ -894,7 +882,7 @@ Begleitdienst zu perf-sentinel: bündelt die Befunde mehrerer Instanzen und stel
 Website: https://github.com/Institut-du-Numerique-Responsable/PerfSentinelHub — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/perfsentinelhub.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Messung, Open Source, Softwarequalität
 
 ### Pingdom
-Pingdom analysiert die Verfügbarkeit und Leistung von Websites: Überwachung von Verfügbarkeit, Performance und Interaktionen.
+Pingdom Website Speed Test, ein Werkzeug von SolarWinds, das die Ladezeit einer Seite anhand einer URL testet und Engpässe aufspürt. Es schlüsselt das Timing der Anfragen auf (DNS, SSL, Verbindung, Warten, Empfang), gruppiert sie nach Inhaltstyp und meldet HTTP-4XX- und 5XX-Fehler sowie Weiterleitungen. Pingdom bietet auch kostenpflichtiges Monitoring.
 Website: https://tools.pingdom.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/pingdom.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Fußabdruck, Messung, Web
 
 ### Power meter
@@ -902,7 +890,7 @@ Dieses Projekt enthält zwei Werkzeuge: power_meter zeichnet mehrere leistungsbe
 Website: https://gitlab.inria.fr/guenneba/mac-power-meter/-/tree/master — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/power-meter.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Energie, Messung
 
 ### Power Supply Calculator
-Simuliert das für eine Workstation-Konfiguration erforderliche Netzteil und damit ihren Energieverbrauch.
+PowerSupplyCalculator.net, ein kostenloser Online-Rechner, der den Stromverbrauch eines PCs schätzt, um ein Netzteil auszuwählen. Nutzer geben Mainboard, Prozessor, Speicher, Grafikkarten, Laufwerke, Lüfter, Peripherie und tägliche Nutzungsstunden an. Das Werkzeug nennt den Verbrauch im Leerlauf und unter Volllast und empfiehlt eine Wattzahl. Monitore und Drucker sind nicht enthalten.
 Website: https://powersupplycalculator.net/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/power-supply-calculator.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos
 
 ### PowerAPI
@@ -926,20 +914,16 @@ pTopW schätzt den Energieverbrauch jedes Prozesses und jeder Komponente in jede
 Website: https://github.com/hch-im/ptopw — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ptopw.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Energie
 
 ### pyJoules
-Software-Toolkit zur Messung des Energie-Fußabdrucks eines Rechners während der Ausführung eines Python-Codeabschnitts.
+pyJoules, ein Python-Toolkit unter MIT-Lizenz, das die vom Host-Rechner verbrauchte Energie während der Ausführung eines Codeabschnitts misst. Es unterstützt Intel-CPUs, RAM, Intel-Grafikeinheiten (über RAPL) und NVIDIA-GPUs. Ein @measure_energy-Decorator oder ein EnergyContext genügt. Nur GNU/Linux. Entwickelt von Spirals (Universität Lille, Inria) im Rahmen von PowerAPI.
 Website: https://github.com/powerapi-ng/pyJoules — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/pyjoules.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Energie, Python
 
 ### SimaPro
-LCA-Software mit großer Verbreitung und langer Erfahrung.
+SimaPro, eine Software für Ökobilanzen (LCA) von SimaPro B.V., Teil der One-Click-LCA-Gruppe. Es gibt eine Cloud-Edition und eine Desktop-Edition für fortgeschrittene Modellierung, mit Pedigree-Matrizen, Monte-Carlo-Analyse und vollständiger Rückverfolgbarkeit. Die Website nennt über 250.000 Datensätze und etwa 40 Wirkungsabschätzungsmethoden. Kommerzielle, Bildungs- und Enterprise-Lizenzen.
 Website: https://simapro.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/simapro.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenpflichtig — Schlagwörter: LCA-Software
 
 ### Speed insights page
-Verbessert die Ladegeschwindigkeit Ihrer Seiten auf allen Geräten.
+PageSpeed Insights, ein Webwerkzeug von Google zur Analyse der Ladegeschwindigkeit einer Seite. Nutzer geben eine URL ein und starten die Analyse, ohne Installation. Der Dienst basiert auf Lighthouse und soll Seiten auf allen Geräten schnell machen. Schnelleres Laden verringert auch die übertragenen Ressourcen und damit die Umweltwirkung eines digitalen Dienstes.
 Website: https://pagespeed.web.dev/?utm_source=psi&utm_medium=redirect — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/speed-insights-page.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Fußabdruck, Messung, Web
-
-### State design system
-Design-Referenzrahmen des französischen Staates.
-Website: https://gouvfr.atlassian.net/wiki/spaces/DB/overview — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/state-design-system.html — Schlagwörter: Design, Referenzrahmen
 
 ### The ice
 Diese Anwendung testet die ökologische Leistung von Entwicklung, Barrierefreiheit, Gesamtleistung (die stark mit der ökologischen Leistung zusammenhängt) und bewährten Praktiken.
@@ -950,11 +934,11 @@ Toovalu ist ein einfaches Werkzeug, um Ihre Leistung bei der Treibhausgasbilanz 
 Website: https://www.toovalu.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/toovalu.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenpflichtig — Schlagwörter: CSR, Treibhausgas-Software, LCA
 
 ### Tracarbon
-Python-Bibliothek, die den Energieverbrauch eines Geräts verfolgt und die daraus resultierenden CO2-Emissionen berechnet, mit automatischer Erkennung von Standort und Hardware.
+Tracarbon, eine Python-Bibliothek und CLI unter Apache-2.0-Lizenz, die den Energieverbrauch eines Geräts verfolgt und die resultierenden CO2-Emissionen berechnet. Sie erkennt Gerät und Standort automatisch, nutzt die Kohlenstoffintensität von Electricity Maps oder mitgelieferte Daten und exportiert nach stdout, JSON, Prometheus oder Datadog. Sie läuft auf Mac, Linux und Windows und schätzt AWS-, GCP- und Azure-Instanzen.
 Website: https://github.com/fvaleye/tracarbon — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/tracarbon.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos
 
 ### Umberto LCA+
-Umberto ist eine der führenden Softwarelösungen für Lebenszyklusanalysen (LCA) und wird von Fachleuten aus Industrie, Beratung, Forschung und Lehre empfohlen.
+Umberto, eine Modellierungssoftware für Ökobilanzen (LCA) von IPOINT, jetzt von Assent angeboten. Sie erstellt Material- und Energieflussmodelle mit Ausbeuten, Recyclingschleifen und Energieeinsatz je Schritt und erzeugt Sankey-Diagramme. Jedes Ergebnis lässt sich auf den verursachenden Prozessschritt zurückführen. Zielgruppe sind LCA-Fachleute und Expertenteams.
 Website: https://www.ipoint-systems.com/software/umberto/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/umberto-lca.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenpflichtig — Schlagwörter: LCA-Software
 
 ### Verdikt
@@ -984,19 +968,19 @@ Bibliothek mit 102 Musterklauseln, koordiniert von ISIT und der French Tech Corp
 Website: https://institutnr.org/clausier-numerique-ecoresponsable — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/clausier-numerique-responsable.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Beschaffung, Fahrplan, Öffentlicher Sektor, ISIT
 
 ### Data centre measures catalogue (Green IT Switzerland)
-Katalog mit Empfehlungen und bewährten Praktiken für Rechenzentren, geordnet nach erzielter Wirkung und zugehörigen Kosten.
+Maßnahmenkatalog für Rechenzentren von Green IT Switzerland, einer Schweizer Plattform für Austausch und Werkzeuge rund um Green IT, initiiert von der Schweizer Informatik Gesellschaft und dem Verband asut. Er bündelt Empfehlungen und bewährte Praktiken für Rechenzentren, geordnet nach erzielter Wirkung und zugehörigen Kosten. Er unterstützt bei der Auswahl der zuerst umzusetzenden Maßnahmen.
 Website: https://greenit-switzerland.ch/de/cc-mesures/?lang=fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/data-centre-measures-catalogue-green-it-switzerland.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos
 
 ### Deploying digital sobriety (The Shift Project)
-Bericht mit operativen Rahmenwerken für digitale Suffizienz: in öffentlicher Strategie und Politik, in Unternehmen und in der privaten Nutzung.
+Bericht des Shift Project, eines französischen Thinktanks, veröffentlicht am 14. Oktober 2020: dritter Teil seiner Arbeiten zu den Umweltauswirkungen der Digitalisierung. Er bietet methodische Rahmen für digitale Suffizienz in der öffentlichen Politik, in Organisationen und im privaten Gebrauch. Enthalten sind ein vollständiger Bericht mit 120 Seiten, eine vierseitige Zusammenfassung, Anhänge und das Modell STERM.
 Website: https://theshiftproject.org/publications/deployer-sobriete-numerique/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/deploying-digital-sobriety-the-shift-project.html — Typ: Leitfaden / Referenzrahmen
 
 ### Digital solidarity
-Zur Unterstützung bei Ihren alltäglichen digitalen Bedürfnissen.
+Solidarité numérique ist eine 2020 während des Lockdowns eingerichtete Plattform mit praktischen Materialien für Menschen, die mit digitalen Werkzeugen Schwierigkeiten haben. Ihre 86 Ressourcen bilden sechs Sammlungen zu Geräten, Alltagsaufgaben, Gesundheit, Kommunikation, Verwaltungsverfahren und Bildung. Sie richtet sich an selbstständig Lernende und an digitale Vermittler. Gehostet bei der ANCT.
 Website: https://lesbases.anct.gouv.fr/bases/solidarite-numerique — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/digital-solidarity.html — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Digitale Vermittlung
 
 ### GANR
-Leitfaden für verantwortungsvolle digitale Beschaffung.
+Praxisleitfaden für verantwortungsvolle digitale Beschaffung, herausgegeben von der französischen interministeriellen Mission für umweltgerechte Digitaltechnik, gesteuert von der interministeriellen Digitaldirektion und dem Ministerium für ökologischen Wandel. Er enthält Merkblätter für sechs Beschaffungskategorien: Büroausstattung, Druck, Netze und Telekommunikation, Infrastruktur und Cloud, geistige Dienstleistungen, Software. Etalab-2.0-Lizenz, vor allem für Einkäufer des Staates.
 Website: https://ecoresponsable.numerique.gouv.fr/publications/guide-pratique-achats-numeriques-responsables/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ganr.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: ISIT, Einkauf, Referenzrahmen
 
 ### Gids voor de duurzame-IT-maturiteit van stakeholders
@@ -1004,7 +988,7 @@ Leitfaden von ISIT zur Bewertung und Verbesserung des Reifegrads Nachhaltiger IT
 Website: https://institut-du-numerique-responsable.github.io/guide-maturite-parties-prenantes/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/guide-de-maturite-numerique-responsable-des-parties-prenantes.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Beschaffung, Selbstbewertung, Fahrplan, ISIT
 
 ### Green IT Switzerland measures catalogue
-Katalog mit Empfehlungen und bewährten Praktiken für Green IT, in dem jede Maßnahme nach Umweltnutzen und Umsetzungskosten bewertet ist.
+Maßnahmenkatalog von Green IT Switzerland, einer Schweizer Plattform für Austausch und Werkzeuge rund um Green IT, angestoßen von der Fachgruppe Green IT der Schweizer Informatik Gesellschaft und dem Telekommunikationsverband asut. Der Katalog listet bewährte Praktiken auf und bewertet jede Maßnahme nach Umweltnutzen und Umsetzungskosten.
 Website: https://greenit-switzerland.ch/de/catalogue-de-mesures/?lang=fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/green-it-switzerland-measures-catalogue.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Bewährte Praktiken, Messung
 
 ### Informatieoverload meten in organisaties (OICN / Mailoop)
@@ -1016,23 +1000,23 @@ Einstieg in das Toolkit Nachhaltige IT der ANCT: stellt die verfügbaren Version
 Website: https://lesbases.anct.gouv.fr/ressources/introduction-a-la-demarche-numerique-responsable — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/introduction-to-the-sustainable-it-roadmap-anct.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Kommunalverwaltungen, Fahrplan, Öffentlicher Sektor
 
 ### Les Bons Clics
-Französische Plattform mit sofort einsetzbaren Materialien für Begleitende der digitalen Inklusion: Unterrichtspläne, Übungen und Bewertungsraster zur Unterstützung von Menschen mit geringen digitalen Kompetenzen.
+Les bons clics ist eine kostenlose Plattform gegen die digitale Kluft, entwickelt von WeTechCare mit Partnern wie Google.org. Sie bietet Lerninhalte, spielerische Übungen, Werkzeuge zur Einschätzung von Kompetenzen, eine Karte und ein Forum. Sie richtet sich an digitale Helfer und Begleitorganisationen; für einige Inhalte ist eine Registrierung nötig.
 Website: https://www.lesbonsclics.fr/fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/les-bons-clics.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Digitale Vermittlung
 
 ### Offering sustainable IT support (ANCT)
-Leitfaden der ANCT für bündelnde Strukturen, etwa Gemeindeverbände und territoriale Betreiber, die mehrere Gebietskörperschaften bei ihrem Ansatz zur Nachhaltigen IT begleiten möchten.
+ANCT-Leitfaden für Zusammenschlüsse wie Gemeindeverbände, die mehrere Gebietskörperschaften auf dem Weg zu nachhaltiger IT begleiten. Er enthält einen methodischen Leitfaden, Erfahrungsberichte von Verbänden der ersten Welle und Links zu Vorgehensweisen für Gebietskörperschaften mit mehr oder weniger als 3.500 Einwohnern. PPT- und PDF-Dateien, veröffentlicht im März 2024.
 Website: https://lesbases.anct.gouv.fr/ressources/proposer-un-accompagnement-numerique-responsable — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/offering-sustainable-it-support-anct.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Kommunalverwaltungen, Fahrplan, Öffentlicher Sektor
 
 ### Planet centric toolkit
-Methoden und Werkzeuge zur Entwicklung nachhaltiger Produkte und Dienstleistungen.
+Planet Centric Design Toolkit: ein Set von Canvas-Vorlagen, um Produkte und Dienstleistungen zu entwickeln, die dem Planeten nicht schaden, und ihn in den Mittelpunkt des Designprozesses zu stellen. Erstellt von Fachleuten für Nachhaltigkeit, IT und Design bei Vincit (Finnland), für interdisziplinäre Teams und für Workshops mit Moderation. Lizenz CC BY 4.0.
 Website: https://6362597.fs1.hubspotusercontent-eu1.net/hubfs/6362597/Oppaat%20EN/Planet%20Centric%20Design%20toolkit%20-%2025.11.2019.pdf — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/planet-centric-toolkit.html — Typ: Workshop — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Design
 
 ### POP
-Übersicht von Werkzeugen für HPC-Zentren im Hinblick auf Leistung und Produktivität.
+Werkzeugseite von POP (Performance Optimisation and Productivity), einem europäischen Exzellenzzentrum für Hochleistungsrechnen. Sie führt Open-Source-Werkzeuge der Partner auf, darunter Extrae, Paraver, Score-P, Scalasca, MAQAO und MUST, sowie kommerzielle Werkzeuge. Sie analysieren das Verhalten von Anwendungen, um die Leistung zu verbessern. Das Projekt wird von EuroHPC JU gefördert.
 Website: https://pop-coe.eu/partners/tools — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/pop.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: HPC, IO, Scala
 
 ### PRESOFT
-Vorlage für einen Managementplan für Forschungssoftware.
+Vorlage für einen Managementplan für Forschungssoftware, erarbeitet im Projekt PRESOFT (Erhalt von Forschungssoftware) von T. Gomez-Diaz (CNRS/LIGM) und G. Romier (CNRS/CC-IN2P3). Zweisprachiges Dokument Französisch-Englisch, Version 3.2 vom April 2018, unter der Lizenz CC BY-SA 4.0. Es hilft, den aktuellen und künftigen Zustand einer Software zu beschreiben und ihren Erhalt zu verbessern.
 Website: https://www.france-grilles.fr/wp-content/uploads/2018/04/ModeleSMP_PRESOFTV3.2.pdf — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/presoft.html — Typ: Leitfaden / Referenzrahmen — Schlagwörter: Verwaltungsplan, Software-Verwaltungsplan
 
 ### Study: rebound effects of remote work
@@ -1040,7 +1024,7 @@ Feldstudie in 26 französischen Organisationen mit insgesamt 350.000 Beschäftig
 Website: https://librairie.ademe.fr/mobilite-et-transport/3776-caracterisation-des-effets-rebond-induits-par-le-teletravail.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/study-rebound-effects-of-remote-work.html — Typ: Studie
 
 ### Sustainable business canvas
-Werkzeug zur Gestaltung von Workshops und zur Bewertung ökologischer Kosten und Nutzen.
+Sustainable Business Model Canvas: eine Variante des Business Model Canvas, als druckbares Bild für Workshops bereitgestellt. Zu den neun klassischen Feldern (Partner, Aktivitäten, Ressourcen, Wertversprechen, Beziehungen, Kanäle, Segmente, Kosten, Einnahmen) kommen zwei hinzu: ökosoziale Kosten und ökosozialer Nutzen. Es bewertet die ökologischen Kosten und Vorteile eines Geschäftsmodells. Lizenz CC BY-SA 3.0.
 Website: https://www.case-ka.eu/wp/wp-content/uploads/2017/05/SustainableBusinessModelCanvas_highresolution.jpg — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-business-canvas.html — Typ: Workshop — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Design, Umweltkosten, Messung
 
 ### Sustainable IT Charter
@@ -1048,7 +1032,7 @@ Selbstverpflichtungscharta des Institut du Numérique Responsable: fünfzehn Pri
 Website: https://charter.isit-europe.org/?lang=fr_FR — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-it-charter.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Fahrplan, Engagement, ISIT
 
 ### Sustainable IT kit — from the administration to the territory (ANCT)
-Kit, um einen internen Ansatz zur Nachhaltigen IT auf ein ganzes Gebiet auszuweiten: einzubindende Akteure, Hebel und gebrauchsfertige Materialien.
+ANCT-Kit, um ein internes Vorgehen für nachhaltige IT auf ein ganzes Gebiet auszuweiten. Er liegt als PowerPoint- und PDF-Dateien vor und stammt aus der Pilotphase und der Welle 1 (November 2022 und September 2023), die 24 Gebietskörperschaften begleitet haben. Er richtet sich an Gebietskörperschaften und steht unter der Etalab-2.0-Lizenz, ist also wiederverwendbar und veränderbar.
 Website: https://lesbases.anct.gouv.fr/ressources/kit-nr-passer-de-l-echelle-de-l-administration-a-celle-du-territoire — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-it-kit-from-the-administration-to-the-territory-anct.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Kommunalverwaltungen, Fahrplan, Öffentlicher Sektor
 
 ### Sustainable IT roadmap (ANCT)
@@ -1056,7 +1040,7 @@ Schrittweise Methode der französischen nationalen Agentur für territorialen Zu
 Website: https://lesbases.anct.gouv.fr/ressources/demarche-numerique-responsable — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-it-roadmap-anct.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Kommunalverwaltungen, Fahrplan, Öffentlicher Sektor, Strategie
 
 ### Sustainable IT roadmap, short version (ANCT)
-Schlankere Version der ANCT-Methode für Gebietskörperschaften mit weniger als 3.500 Einwohnern und ohne eigene Digitalabteilung: dieselben Phasen, weniger Aufwand.
+Schlankere Fassung des ANCT-Vorgehens für nachhaltige IT, gedacht für Gebietskörperschaften mit weniger als 3.500 Einwohnern ohne eigene Digitalabteilung. Sie umfasst fünf Schritte: Voraussetzungen sichern, das Vorgehen offiziell starten, die digitale Reife diagnostizieren, eine Roadmap erstellen und validieren. Leitfäden als PPT und PDF, Excel-Werkzeuge und Präsentationsvorlagen unter offener Lizenz.
 Website: https://lesbases.anct.gouv.fr/ressources/demarche-numerique-responsable-flash — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-it-roadmap-short-version-anct.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Kommunalverwaltungen, Fahrplan, Öffentlicher Sektor
 
 ### SYSDEREP
@@ -1064,15 +1048,15 @@ Französisches Register für die Meldungen der Systeme der erweiterten Herstelle
 Website: https://syderep.ademe.fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sysderep.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos
 
 ### Systemic design method and toolkit
-Methode und zugehörige Werkzeuge, um die Komplexität von Organisationen und Gesellschaft beim Entwurf eines Dienstes zu erfassen.
+Systemic Design Toolkit: ein Werkzeugkasten, der hilft, Maßnahmen für komplexe organisatorische und gesellschaftliche Herausforderungen gemeinsam zu entwickeln. Er bündelt 30 Vorlagen aus dem Buch "Design Journeys through Complex Systems" mit detaillierten Anleitungen, als PDF nach Ausfüllen eines Formulars herunterladbar. Einsetzbar, um einen Dienst oder eine Intervention in einem komplexen System zu gestalten.
 Website: https://www.systemicdesigntoolkit.org/download — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/systemic-design-method-and-toolkit.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Canvas, Design
 
 ### Treebal
-Nachhaltiger Messenger, der Bäume pflanzt und Daten schützt.
+Treebal ist ein französischer Messenger. Die Pro-Version richtet sich an sichere interne Kommunikation von Unternehmen, Gebietskörperschaften, Betriebsräten, Schulen, Krankenhäusern und Vereinen: Gruppengespräche, Umfragen, ein Verwaltungs-Dashboard, geplante Mitteilungen und anonyme Meldungen. Sie wird in Europa gehostet, Nachrichten sind verschlüsselt. Die persönliche Version ist kostenlos und werbefrei; die Pro-Version ist kostenpflichtig.
 Website: https://www.treebal.green/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/treebal.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Cloud, E-Mail, Büro-Werkzeug
 
 ### Why it's time for a Green revolution for your organization's IT
-Capgemini-Bericht über Praktiken der Nachhaltigen IT in Organisationen.
+Capgemini-Bericht zu nachhaltiger IT in Unternehmen, basierend auf einer Befragung von 1.000 Organisationen mit mehr als 1 Milliarde US-Dollar Jahresumsatz. Er bewertet die Umweltwirkung der Unternehmens-IT, das Bewusstsein und die Priorisierung in den Organisationen und zeigt Anwendungsfälle und eine Roadmap auf. Nur 18 Prozent der Organisationen verfügen über eine umfassende Strategie für nachhaltige IT.
 Website: https://www.capgemini.com/wp-content/uploads/2021/05/Sustainable-IT_Report.pdf — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/why-it-s-time-for-a-green-revolution-for-your-organization-s-it.html — Typ: Leitfaden / Referenzrahmen
 
 ## Referenzen & Leitfäden
@@ -1086,31 +1070,23 @@ Gemeinschaftsprojekt, das einen umfassenden Rahmen für Entwurf und Betrieb vera
 Website: https://institut-du-numerique-responsable.github.io/BP-AIR/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/bp-air.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Architektur, Governance, Infrastruktur
 
 ### Clic Connect
-Zur Begleitung bei der Digitalisierung Ihrer Tätigkeit.
+Clic Connect ist eine Website mit praktischen Leitfäden und verständlichen Analysen zu digitalen Themen: Webentwicklung, künstliche Intelligenz, Suchmaschinenoptimierung (SEO), soziale Medien und digitale Werkzeuge. Sie veröffentlicht Artikel nach Themen wie Cybersicherheit, No-Code-Tools und digitales Marketing, um diese Themen zu verstehen und zu beherrschen.
 Website: https://www.clic-connect.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/click-connect.html — Schlagwörter: Digitale Vermittlung
 
-### Digital labor code
-Bauprojekt für eine digitale Version des französischen Arbeitsgesetzbuchs.
-Website: https://github.com/SocialGouv/code-du-travail-numerique — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/digital-labor-code.html — Schlagwörter: Code, Gesetzgebung
-
 ### Ecogine
-Grüne Suchmaschine.
+Ecogine ist eine französische Suchmaschine, die sich als ökologisch beschreibt und von Freiwilligen betrieben wird. Die Startseite bietet die Websuche und Verknüpfungen zu Wikipedia, Bildern, Karten und Nachrichten. Die Seite führt außerdem eine öffentliche Abstimmung durch, um 10.000 Euro auf Vereine zu verteilen.
 Website: https://ecogine.org/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ecogine.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Büro-Werkzeug
 
 ### Egapro
 Berechnung des Index zur Gleichstellung von Frauen und Männern in Unternehmen.
-Website: https://github.com/SocialGouv/egapro — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/egapro.html — Schlagwörter: Index zur Gleichstellung von Frauen und Männern
-
-### Etalab
-Leitfaden zu öffentlichen Algorithmen.
-Website: https://etalab.github.io/algorithmes-publics/guide.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/etalab.html — Schlagwörter: Etalab, Referenzrahmen
+Website: https://egapro.travail.gouv.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/egapro.html — Schlagwörter: Index zur Gleichstellung von Frauen und Männern
 
 ### Gdpr by design
 Der DSGVO-Leitfaden für Entwickler bietet eine erste Einführung in die wichtigsten Grundsätze der Verordnung und in die Punkte, die beim Bereitstellen von Anwendungen zu beachten sind, die die Privatsphäre der Nutzer respektieren.
 Website: https://www.cnil.fr/fr/guide-rgpd-du-developpeur — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/gdpr-by-design.html — Schlagwörter: Referenzrahmen
 
 ### Green cost explorer
-Analysiert den ökologischen Fußabdruck von Architekturen auf Amazon Web Services (AWS).
+Kommandozeilenwerkzeug der Green Web Foundation, das Nachhaltigkeitsdaten der AWS-Regionen mit AWS Cost Explorer verknüpft. Es schätzt den Anteil der Cloud-Ausgaben, der in mit fossiler Energie betriebene Regionen fließt, und zeigt grüne und graue Kosten als Prozentwerte und Dollarbeträge, monatsweise. Apache-2.0-Lizenz; das Repository wurde im September 2023 archiviert.
 Website: https://github.com/thegreenwebfoundation/green-cost-explorer — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/green-cost-explorer.html — Schlagwörter: AWS, Amazon, Cloud
 
 ### Labelia Labs (ex-Substra Foundation)
@@ -1122,11 +1098,11 @@ One Click LCA ist eine automatisierte Software für Lebenszyklusanalysen, die hi
 Website: https://oneclicklca.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/one-click-lca.html — Schlagwörter: LCA-Software
 
 ### REGIS
-REGIS ermöglicht es, Umweltleistung zu messen, zu steuern und zu kommunizieren. Kostenpflichtige Software.
+REGIS, eine Software der sinum AG (St. Gallen, Schweiz) für Ökobilanzierung und CO2-Bilanzierung von Organisationen, Produkten und Dienstleistungen über den Lebenszyklus. Sie deckt Unternehmens- und Produkt-CO2-Fußabdrücke, Umweltproduktdeklarationen und Ökobilanzen ab, mit Prüfworkflow, Dashboard und Unterstützung von ISO 14040/14044, ISO 14064 und GHG Protocol. Für Umweltverantwortliche.
 Website: https://sinum.com/regis — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/regis.html — Schlagwörter: LCA-Software
 
 ### Sustainable it wiki
-Wiki zur nachhaltigen Digitalisierung. Betaversion, in Arbeit. Veröffentlichung für September 2021 vorgesehen.
+Wiki zur verantwortungsvollen Digitalisierung, herausgegeben von ISIT im Netzwerk ISIT Europe. Es enthält 199 Artikel zu Ökodesign, digitaler Suffizienz, Barrierefreiheit und verantwortungsvoller KI, mit Themenpfaden (Messung, Referenzrahmen, Regulierung, Lebenszyklus von Geräten, Rechenzentren) und alphabetischem Index. Freier Zugang ohne Konto, Inhalte unter CC0; Schwesterwikis gibt es auf Englisch, Deutsch, Niederländisch und Spanisch.
 Website: https://fr.wiki.isit-europe.org/nr/Accueil — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-it-wiki.html — Schlagwörter: ISIT, Referenzrahmen
 
 ### WattTime
@@ -1136,7 +1112,7 @@ Website: https://watttime.org/docs-dev/coverage-map/ — Eintrag: https://sustai
 ## Sensibilisierung & Schulung
 
 ### Accessibility
-Online-Kurs, um digitale Barrierefreiheit zu verstehen und Websites und Dienste zugänglicher zu gestalten.
+Kostenloser Einführungs-MOOC zur digitalen Barrierefreiheit von Inria auf FUN MOOC. Er dauert fünf Wochen bei etwa 13 Stunden Aufwand und behandelt Behinderungssituationen, Barrierefreiheitsstandards für Websites und Software sowie die Gestaltung inklusiver digitaler Systeme. Er richtet sich an Entwickler, Designer, Studierende, Menschen mit Behinderungen, Betreuende und die Allgemeinheit, ohne Vorkenntnisse.
 Website: https://www.fun-mooc.fr/fr/cours/accessibilite-numerique/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/accessibility.html — Typ: Schulung — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Barrierefreiheit
 
 ### Act for sustainable digital
@@ -1145,10 +1121,10 @@ Website: https://metropoleposition.fr/agir-pour-un-numerique-responsable/ — Ei
 
 ### Apply the principles of green it
 Häufig heißt es, die Digitaltechnik sei "grün", habe also kaum oder keine ökologischen Auswirkungen oder verringere sogar die Auswirkungen der übrigen Wirtschaft. Dieser MOOC stellt beide Annahmen infrage. Digitale Technik hat im Gegenteil reale und wachsende ökologische Folgen: Treibhausgasemissionen, Umweltverschmutzung, giftige Abfälle. Zudem ist fraglich, ob sie die Auswirkungen der übrigen Wirtschaft verringern kann, unter anderem wegen Rebound-Effekt und geplanter Obsoleszenz.
-Website: https://openclassrooms.com/fr/courses/6227476-appliquez-les-principes-du-green-it-dans-votre-entreprise — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/apply-the-principles-of-green-it.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: MOOC, Schulung
+Website: https://openclassrooms.edu/fr/courses/6227476-appliquez-les-principes-du-green-it-dans-votre-entreprise — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/apply-the-principles-of-green-it.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: MOOC, Schulung
 
 ### Bon Pote
-Französisches Medium, das die verbreitetsten Irrtümer zum Klimawandel entkräftet, mit belegten und referenzierten Artikeln.
+Unabhängiges französisches Medium, zu 100 % von seinen Leserinnen und Lesern finanziert, ohne Werbung und ohne Anteilseigner. Es veröffentlicht Recherchen und Artikel zu Ökologie, Demokratie und Digitalem sowie Werkzeuge (Graphothèque mit Daten und Grafiken, Villes futures), druckbare Infografiken, thematische Lernpfade und einen kostenlosen wöchentlichen Newsletter.
 Website: https://bonpote.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/bon-pote.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Klimakrise, Medien, Lernen
 
 ### Camille Étienne — climate advocacy
@@ -1164,7 +1140,7 @@ Inria bietet mit diesem MOOC eine Schulung an, um Anwendungen und Objekte der di
 Website: https://www.fun-mooc.fr/fr/cours/protection-de-la-vie-privee-dans-le-monde-numerique/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/data-privacy.html — Zielgruppe: Breite Öffentlichkeit / Einsteiger
 
 ### Denton declaration
-Manifest für offene Daten.
+Die Denton Declaration ist ein Manifest für offene Daten, das am 22. Mai 2012 bei einem Treffen an der University of North Texas von Technologen, Bibliothekaren, Forschenden und Verwaltungsleuten verfasst wurde. Sie formuliert 13 Prinzipien für den offenen Zugang zu Forschungsdaten und behandelt Langzeitarchivierung, Finanzierung, Metadaten und Vertraulichkeit der Studienteilnehmenden.
 Website: https://openaccess.unt.edu/denton-declaration — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/denton-declaration.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: Daten, Open Data
 
 ### Digital Collage (Fresque du Numérique)
@@ -1176,7 +1152,7 @@ Sensibilisierungsspiel zum Ökodesign digitaler Dienste; in wenigen Minuten erfa
 Website: https://jeu.digital.green/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/digital-green.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Ökodesign
 
 ### Digital impacts
-Inria bietet eine Reihe von Lehrblättern an, um die Auswirkungen der Digitaltechnik zu verstehen.
+Ressourcenportal des MOOC zu den Umweltauswirkungen der Digitaltechnik, 2021 von ClassCode und Inria für Lehrkräfte und die breite Öffentlichkeit koproduziert. Es bündelt 34 Konzeptblätter in vier Teilen: Infrastruktur und Rechenzentren, Indikatoren, Lebenszyklus von Smartphones, Suffizienz und Ökodesign, 5G. Die Inhalte stehen unter CC-BY.
 Website: https://learninglab.gitlabpages.inria.fr/mooc-impacts-num/mooc-impacts-num-ressources/index.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/digital-impacts.html — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: MOOC, Schulung
 
 ### Eco-design tomorrow
@@ -1204,11 +1180,11 @@ Green IT, die Materie des Immateriellen.
 Website: https://hal.archives-ouvertes.fr/hal-02492252 — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/green-it-the-material-of-the-intangible.html — Typ: Studie — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: Referenzrahmen
 
 ### Green Web Foundation
-Dieser Dienst zeigt Ihnen, ob das Rechenzentrum, das Ihre Website hostet, grüne Energie nutzt.
+Unabhängige gemeinnützige Stiftung mit Sitz in Amsterdam und Berlin, die erfasst, welcher Anteil des Internets mit Ökostrom läuft, mit dem Ziel eines fossilfreien Internets bis 2030. Der Green Web Check zeigt, ob eine Website auf grünem Hosting läuft. Die Stiftung veröffentlicht außerdem den Green Web Dataset mit API, CO2.js, carbon.txt und ein Hosting-Verzeichnis.
 Website: https://www.thegreenwebfoundation.org/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/green-web-foundation.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Fußabdruck, Messung, Web
 
 ### Inclusive
-Webanwendung zum Aufspüren gegenderter Wörter, damit Sie diese in Ihren redaktionellen Inhalten anpassen können.
+Französisches Online-Wörterbuch für inklusives Schreiben mit etwa 78.000 Wörtern. Es schlägt inklusive, nicht geschlechtsspezifische, nichtbinäre oder neutrale Alternativen vor, mit Einstellungen für binäre oder nichtbinäre Formen, Singular oder Plural und das Trennzeichen (Mittelpunkt, Punkt oder Bindestrich). Ein Übersetzungswerkzeug ergänzt das Angebot.
 Website: https://eninclusif.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/inclusive.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: Inklusives Schreiben
 
 ### IPCC reports
@@ -1224,39 +1200,35 @@ Spielerischer Fragebogen des französischen Observatoire de l'infobésité (OICN
 Website: https://www.infobesite.org/outils/numericotest — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/numericotest.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Informationsüberflutung, Sensibilisierung, Nutzung, Wohlbefinden am Arbeitsplatz
 
 ### Learn accessibility
-Um die Herausforderungen und Probleme der Barrierefreiheit verstehen zu lernen.
+Englischsprachige Website mit dem Untertitel "Accessibility for everyone" zum Erlernen der digitalen Barrierefreiheit. Das Hauptmenü behandelt visuelle Barrierefreiheit, Sehschwäche und Farbe, körperliche und auditive Barrierefreiheit sowie kognitive Barrierefreiheit, dazu einen Bereich über das Überzeugen anderer von ihrem Nutzen. Der Herausgeber wird nicht genannt.
 Website: https://www.learn-accessibility.org/index.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/learn-accessibility.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Barrierefreiheit
-
-### Lowtus
-Diese Website ordnet Sites nach Kriterien wie Performance, SEO, Sicherheit und bewährten Praktiken. Lowtus will nicht sagen, welche Site besser ist als eine andere. Es testet Webseiten, liefert aber keine feinen Indikatoren, mit denen sich eine gezielte Qualitätsverbesserung anstoßen ließe. Lowtus hat weder ein Geschäftsmodell noch ein Rentabilitätsziel: Es will vor allem einen anderen Blick auf die Qualitätskontrolle von Webseiten bieten. Der Code ist vorerst nicht veröffentlicht, nicht aus Zurückhaltung, sondern weil er noch sehr spezifisch ist; die Architektur muss sich erst setzen.
-Website: https://lowtus.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/lowtus.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: SEO
 
 ### Man has eaten the Earth
 Dokumentarfilm über das Wettrennen um Entwicklung von der industriellen Revolution bis heute und über den Zeitpunkt, an dem das Anthropozän begann.
 Website: https://www.facebook.com/VisitAnalalava405/videos/lhomme-a-mang%C3%A9-la-terre/4553542684671140/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/man-has-eaten-the-earth.html — Typ: Video — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos
 
 ### Manifesto for an ecological awakening
-Studierendeninitiative von 2018, die junge Absolventinnen und Absolventen vereint, die sich verpflichten, nur für Arbeitgeber zu arbeiten, die mit den ökologischen Grenzen vereinbar sind.
+Manifest von Studierenden und jungen Absolventen des 2018 gegründeten Kollektivs Pour un réveil écologique. Es argumentiert, dass wachstumsbasierte Systeme in eine ökologische und menschliche Katastrophe führen, ruft Unternehmen, Behörden und Vereine zum Handeln auf und lädt die Unterzeichnenden ein, Lebensstil und Berufswahl zu ändern.
 Website: https://manifeste.pour-un-reveil-ecologique.org/fr — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/manifesto-for-an-ecological-awakening.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Ökologie, Lernen
 
 ### Master class green it
-Masterclass der Société Générale zu ihrem Ansatz für Green IT.
+Seite der Société Générale zu ihrem Green-IT-Schulungsprogramm: ein MOOC zu verantwortungsvoller Digitalisierung, gemeinsam mit ISIT erstellt, in einer vollständigen Fassung (4,5 Stunden) oder einer kurzen (30 Minuten), sowie vier Masterclasses zu Auswirkungen der Digitaltechnik, digitaler Barrierefreiheit, Green-IT-Architektur und Ökodesign. Die Zertifizierung kostet 20 Euro für Studierende und 50 Euro für Arbeitsuchende.
 Website: https://careers.societegenerale.com/green-it-program — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/master-class-green-it.html — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: MOOC, Schulung
 
 ### Periodic table of scarcity
-Zugängliche Darstellung der neunzig Elemente, aus denen unsere Welt besteht, mit den jeweils verbleibenden Mengen und der Angabe, welche davon in einem Smartphone stecken.
+Periodensystem der EuChemS, der European Chemical Society, in den Ausgaben 2019, 2021, 2022 und 2023, mit kostenlosen PDFs, Hinweisen, Lehrmaterial und Übersetzungen aus der Community. Ein Farbcode kennzeichnet Versorgungsrisiken, Elemente aus Konfliktregionen und gestörte biogeochemische Kreisläufe. Ein Smartphone enthält etwa 30 Elemente, von denen mehr als die Hälfte Anlass zur Sorge geben kann.
 Website: https://www.euchems.eu/euchems-periodic-table/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/periodic-table-of-scarcity.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Verstehen, Infografik, Rohstoffe
 
 ### Political ecology: challenge of sustainability for democracies
-Kurs der Universität Lausanne, gehalten von Dominique Bourg und Gabriel Salerno.
+Französischsprachiger Kurs der Université de Lausanne auf Coursera, geleitet von Dominique Bourg und Gabriel Salerno. Vier Module, etwa 11 Stunden, für Einsteiger: Geschichte der politischen Ökologie, wichtige Strömungen, Bezüge zu nachhaltiger Entwicklung und Postwachstum sowie die Schwierigkeiten von Demokratien mit langfristigen Problemen. Für benotete Inhalte ist ein kostenpflichtiges Zertifikat nötig.
 Website: https://www.coursera.org/learn/ecologie-politique — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/political-ecology-challenge-of-sustainability-for-democracies.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: MOOC, Schulung
 
 ### Principles of Green Software
-Prinzipien und praktische Leitlinien, um Software mit geringerem ökologischem Fußabdruck zu entwerfen und zu entwickeln. Die Green Software Principles sind grundlegende (Manifest-)Prinzipien zur Definition, Entwicklung und zum Betrieb nachhaltiger Softwareanwendungen.
+Website Principles of Green Software Engineering mit Grundprinzipien, um nachhaltige Softwareanwendungen zu definieren, zu bauen und zu betreiben. Die Artikel behandeln die Kohlenstoffintensität von Software, saubere Elektrizität für Berechnungen, die Energieeffizienz von Microservices, verantwortungsvolle N-Tier-Anwendungen und die Messung der Umweltwirkung. Gedacht für Softwareingenieure und Architekten.
 Website: https://principles.green/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/principles-of-green-software.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Ökodesign, Bewährte Praktiken
 
 ### Principles of sustainable software engineering
-Die Prinzipien nachhaltiger Softwareentwicklung, aus dem Kursangebot von Microsoft.
+Einführendes Microsoft-Learn-Modul in zehn Einheiten für Einsteiger (Entwickler, Architekten, DevOps-, Daten- und KI-Ingenieure). Es stellt die sechs Prinzipien nachhaltiger Softwareentwicklung vor: Kohlenstoffeffizienz, Energieeffizienz, Kohlenstoffbewusstsein, Hardwareeffizienz, Messung und Klimaverpflichtungen. Es endet mit einer Wissensüberprüfung auf der Plattform Microsoft Learn; allgemeine Kenntnisse der Informatik sind Voraussetzung.
 Website: https://learn.microsoft.com/fr-fr/learn/modules/sustainable-software-engineering-overview/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/principles-of-sustainable-software-engineering.html — Typ: Dokumentation — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: MOOC, Schulung
 
 ### Qu'est-ce qu'on fait ?!
@@ -1284,11 +1256,11 @@ Die 17 Ziele der Vereinten Nationen für nachhaltige Entwicklung als Rahmen für
 Website: https://sdgs.un.org/goals — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-development-goals.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Nachhaltige Entwicklung
 
 ### Sustainable development: challenges and trajectories
-Dieser MOOC bietet eine Reflexion über nachhaltige Entwicklung und schärft das Bewusstsein für ihre Herausforderungen aus historischer, ökologischer und sozioökonomischer Perspektive.
+MOOC der Université Laval, gemeinsam mit dem Institut EDS, zur nachhaltigen Entwicklung aus historischer, ökologischer und sozioökonomischer Sicht. Die Sitzung 2027 dauert acht Wochen (3 bis 4 Stunden pro Woche) und umfasst sieben Module auf Französisch: Bewusstseinsbildung, die neun planetaren Grenzen und Zukunftspfade. Angemeldete Teilnehmende erhalten das digitale Lehrbuch kostenlos.
 Website: https://www.ulaval.ca/etudes/mooc-formation-en-ligne-ouverte-a-tous/developpement-durable-enjeux-et-trajectoires — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-development-challenges-and-trajectories.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: MOOC, Schulung
 
 ### Sustainable it academy
-Der MOOC zur Sensibilisierung für nachhaltige Digitaltechnik ist ein Weiterbildungsprogramm für alle.
+Online-Lernplattform von ISIT mit vier kostenlosen MOOCs zu den ökologischen, sozialen und ethischen Auswirkungen der Digitaltechnik: Sensibilisierung (30 Minuten), vollständige Schulung (4,5 Stunden, 14 Module), verantwortungsvolle Gestaltung eines digitalen Dienstes (1,5 Stunden, nur Französisch) und verantwortungsvolle KI (1 Stunde). Lizenz: CC BY-NC-ND 4.0.
 Website: https://www.academie-nr.org/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-it-academy.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: ISIT, MOOC, Schulung
 
 ### Sustainable IT awareness course (Académie NR)
@@ -1296,7 +1268,7 @@ Dreißigminütige Einführung in die ökologischen, sozialen und ethischen Frage
 Website: https://www.academie-nr.org/mooc-sensibilisation/fr/index.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-it-awareness-course-academie-nr.html — Typ: MOOC — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Schulung, Sensibilisierung, ISIT
 
 ### Sustainable IT course — full programme (Académie NR)
-Elf Module zu den Grundlagen der nachhaltigen IT: ökologische, soziale, wirtschaftliche und geopolitische Auswirkungen, danach konkrete Lösungen. Das Referenzprogramm der Akademie des ISIT.
+Referenzkurs der ISIT-Akademie (Académie NR): 14 Module, etwa 4,5 Stunden, für alle offen und kostenlos. Er behandelt die ökologischen, sozialen, wirtschaftlichen und geopolitischen Auswirkungen der Digitaltechnik, deren Messung, dann konkrete Maßnahmen und die Gestaltung von Diensten. Ein Wissenszertifikat ist über eine separate kostenpflichtige Prüfung möglich. CC BY-NC-ND 4.0; französische, englische und niederländische Fassung.
 Website: https://www.academie-nr.org/mooc-nr/fr/index.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/sustainable-it-course-full-programme-academie-nr.html — Typ: MOOC — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Schulung, Sensibilisierung, ISIT
 
 ### The gdpr workshop
@@ -1308,21 +1280,21 @@ Synthese der Arbeitsgruppe für den französischen Plan zur Transformation der W
 Website: https://theshiftproject.org/app/uploads/2025/01/PTEF-Decarboner-lindustrie-SYNTHESE.pdf — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/the-shift-project-decarbonising-industry.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Verstehen, Wirtschaft, Industrie
 
 ### The Shift Project: decarbonising the French economy
-Der Plan de transformation de l'économie française (Plan zur Transformation der französischen Wirtschaft), angestoßen von Jean-Marc Jancovici, schlägt pragmatische Dekarbonisierungspfade Sektor für Sektor vor.
+Website des Plan de transformation de l'économie française (PTEF) von The Shift Project, einem französischen Think Tank, der die Wirtschaft von der CO2-Beschränkung befreien will. Der Plan zielt auf 5 % weniger Emissionen pro Jahr und deckt 15 Sektoren ab. Jeder Sektor zeigt die aktuelle Lage, vorgeschlagene Maßnahmen und ein Szenario nach der Transformation, mit Berichten, Zusammenfassungen und Infografiken.
 Website: https://ilnousfautunplan.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/the-shift-project-decarbonising-the-french-economy.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Verstehen, Wirtschaft, Industrie
 
 ### Thinkerview
-Kanal mit langen Interviews, der Argumente auf die Probe stellt und unterrepräsentierten Standpunkten Raum gibt, auch zu den Grenzen von Energie und Rohstoffen.
+Unabhängige, im Internet entstandene Gruppe, die lange Videointerviews nach Themen veröffentlicht: Geopolitik, Finanzen, Medien, Gesellschaft und Technologie. Sie will Argumente prüfen, wenig beachteten Standpunkten Raum geben und die Komplexität aktueller Fragen ausloten. Von Freiwilligen betrieben und durch Spenden der Zuschauer finanziert.
 Website: https://www.thinkerview.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/thinkerview.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Klima, Wirtschaft, Industrie, Lernen
 
 ## Web-Ökodesign
 
 ### Avolin
-Energiemanagement für IT-Bestände.
+Verdiem, eine Software für das Energiemanagement von PC-Flotten von IgniteTech. Sie wendet automatisierte Energierichtlinien an, weckt Computer aus der Ferne (Wake-On-WAN) für Sicherheitsupdates und schaltet sie danach ab, und bietet ein Dashboard zur Verbrauchsanalyse. Sie lässt sich in SCCM und andere Verwaltungsplattformen integrieren. Zielgruppe sind IT-Abteilungen.
 Website: https://ignitetech.ai:443/software-library/verdiem/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/avolin.html — Schlagwörter: Werkzeug
 
 ### Carbon emissions tracker
-Berechnet den CO2-Ausstoß auf Grundlage von Akkuverbrauch, Autofahrten und weiteren Faktoren. Die Informationen werden dem Nutzer angezeigt und fördern so das Umweltbewusstsein.
+Open-Source-Anwendung unter MIT-Lizenz mit dem Titel Carbon Emissions Tracker, die CO2-Emissionen aus Akkunutzung, Autofahrten und weiteren Faktoren berechnet und das Ergebnis dem Nutzer anzeigt, um das Umweltbewusstsein zu fördern. Das GitHub-Repository enthält ein mit Gradle erstelltes Anwendungsprojekt, die Ergebnisse erscheinen direkt in der Anwendung.
 Website: https://github.com/yang573/carbon-footprint — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/carbon-emissions-tracker.html — Schlagwörter: Fußabdruck
 
 ### Cauldron
@@ -1330,7 +1302,7 @@ Vollständig barrierefreies Front-end-Framework mit HTML-, CSS- und JavaScript-K
 Website: https://cauldron.dequelabs.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/cauldron.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Barrierefreiheit, Framework, Mobil, Web
 
 ### Checklist 115 good practices
-Checkliste mit 115 bewährten Praktiken für Web-Ökodesign, um anzugeben, ob sie umgesetzt wurden, und den eigenen Reifegrad-Score zu ermitteln.
+Seite des Collectif Conception responsable de service numérique mit den 115 bewährten Verfahren des Web-Ökodesigns in einer nummerierten Tabelle, mit Rubrik und Beschreibung. Die Verfahren verteilen sich auf Spezifikation (4), Konzeption (25), Umsetzung (39), Produktion (28), Nutzung (15) sowie Support, Wartung und Lebensende (4). Eine neuere Ausgabe liegt unter rweb.greenit.fr.
 Website: https://collectif.greenit.fr/ecoconception-web/115-bonnes-pratiques-eco-conception_web.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/checklist-115-good-practices.html — Typ: Dokumentation — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Schlagwörter: Ökodesign, Referenzrahmen
 
 ### ColdCMS
@@ -1338,11 +1310,11 @@ Ein CMS, das auf ökologische Leistung ausgelegt ist. ColdCMS ist ein Django-Pro
 Website: https://gitlab.com/hashbangfr/coldcms — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/coldcms.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: CMS, Framework, Lowtech
 
 ### Dareboost
-Die eigene Website testen, analysieren und optimieren.
+Dareboost ist ein Werkzeug für Geschwindigkeitstests und Qualitätsanalysen von Webseiten, herausgegeben von Dareboost, einem Teil von Contentsquare. Es erkennt Probleme bei Ladezeit und Qualität, schlägt Korrekturen vor, bietet laufendes Monitoring und vergleicht Seiten nebeneinander. Laut Seite ist der Dienst eingestellt und durch Speed Analysis von Contentsquare ersetzt.
 Website: https://www.dareboost.com/en — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/dareboost.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenpflichtig — Schlagwörter: Web-Evaluation
 
 ### Dark Patterns study (CNIL LINC)
-Lesraster, veröffentlicht vom Labor für digitale Innovation der CNIL, um irreführendes Design zu charakterisieren. Die Studie analysierte programmatisch 53.000 Seiten auf rund 11.000 Websites.
+Dark Patterns ist eine Studie des LINC, des Labors für digitale Innovation der CNIL, mit einem Raster zur Einordnung irreführender Gestaltung. Die automatisierte Analyse von 53.000 Seiten auf etwa 11.000 E-Commerce-Websites erfasste 1.841 Fälle in 15 Typen und 7 Kategorien: Täuschung, Dringlichkeit, Ablenkung, sozialer Druck, Knappheit, Behinderung und erzwungene Handlung.
 Website: https://www.calameo.com/read/007567583e85a4130362c — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/dark-patterns-study-cnil-linc.html — Typ: Dokumentation — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos
 
 ### Data CO2 Calculator V4
@@ -1354,11 +1326,11 @@ Excel-Datei zur Bewertung des CO2-Fußabdrucks digitaler Geräte.
 Website: https://www.dropbox.com/s/bp7xrr7evtqfard/Device%20CO2%20Calculator%20V4.xlsx — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/device-co2-calculator-v4.html — Schlagwörter: CO2, Gerät, Fußabdruck, Endgeräte
 
 ### Ecodesign web compliance checklist
-Konformitäts-Checkliste, um einheitlich und objektiv zu bewerten, inwieweit die bewährten Praktiken des Ökodesigns auf einer Website umgesetzt sind.
+Konformitätsreferenzsystem für Web-Ökodesign (RCEW) 3.0, eine von GreenIT.fr unter Leitung von Frédéric Bordage veröffentlichte Tabelle, basierend auf dem Buch Écoconception web : les 115 bonnes pratiques (Eyrolles, 3. Auflage, 2019). Jede Zeile nennt Front- oder Back-Ebene, Lebenszyklusphase, Kategorie, Testregel und Schwellenwert zur Berechnung eines Reifegrads. Lizenz CC BY-NC-ND 4.0.
 Website: https://collectif.greenit.fr/ecoconception-web/2019-05-Ref-eco_web-conformite.v3.xls — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ecodesign-web-compliance-checklist.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Ökodesign, Referenzrahmen
 
 ### EcoIndex simulator
-Kleiner Simulator, um zu bestimmen, an welchen Stellschrauben beim Ökodesign der eigenen Websites anzusetzen ist.
+Open-Source-Simulator, von Rachel Pellin entwickelt und gepflegt, um vorrangige Optimierungen und realistische Ökodesign-Ziele für Websites zu bestimmen. Der Nutzer gibt DOM-Größe, Seitengewicht in Kilobyte und Anzahl der Anfragen ein; der Simulator liefert den zugehörigen EcoIndex-Wert. Der Quellcode ist auf GitHub veröffentlicht.
 Website: https://rachelwe.github.io/Simulateur-ecoindex/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ecoindex-simulator.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Index, Messung
 
 ### Energy usage
@@ -1378,7 +1350,7 @@ Testet die Kompatibilität mit erweiterten Suchergebnissen (Rich Results). So wi
 Website: https://search.google.com/test/rich-results — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/google-richtxt.html — Schlagwörter: SEO, Web
 
 ### GR491
-Referenzleitfaden von ISIT für die verantwortungsvolle Gestaltung digitaler Dienste, gegliedert in Empfehlungsfamilien und überprüfbare Kriterien.
+GR491 ist der Referenzleitfaden für die verantwortungsvolle Gestaltung digitaler Dienste, herausgegeben von ISIT. Er enthält 61 Empfehlungen und 516 Kriterien in 8 Familien, die dem Gestaltungszyklus von der Strategie bis zum Hosting folgen. Er richtet sich an Produkt-, Design-, Entwicklungs-, Einkaufs- und Digitalleitungsteams und steht unter der Etalab Open Licence 2.0.
 Website: https://gr491.isit-europe.org — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/gr491.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos
 
 ### GTmetrix
@@ -1390,15 +1362,15 @@ Misst den Energieverbrauch von Code auf Intel-Prozessoren.
 Website: https://software.intel.com/content/www/us/en/develop/articles/intel-power-gadget.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/intel-power-gadget.html — Schlagwörter: CPU, Energie, Intel
 
 ### IONOS
-Website-Analyse, die eine erste Bewertung der Einhaltung von Sicherheitsanforderungen, der Ladegeschwindigkeit der Seiten sowie UX-Empfehlungen für Darstellung und Sichtbarkeit liefert.
+Kostenloses Website-Analysewerkzeug von IONOS. Es testet die Leistung einer Website und gibt Hinweise in vier Bereichen: Darstellung (Mobiloptimierung, Favicon, Titel), Sichtbarkeit (SEO, Sitemap, Social-Media-Links), Sicherheit (Cookies, SSL-Verschlüsselung, Serverversion) und Ladezeit (CDN, Seitengröße, gzip-Komprimierung). Der Dienst ist vollständig kostenlos und läuft online.
 Website: https://www.ionos.fr/tools/analyse-site-web — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ionos.html — Schlagwörter: Fußabdruck, Messung, Web
 
 ### Linux extended BPF
-Programme zum Tracen und Bearbeiten des Kernels.
+Seite von Brendan Gregg zu Linux-Tracing-Werkzeugen auf Basis von eBPF (extended BPF) im Kernel. Sie behandelt eBPF-Konzepte, die Frontends BCC, bpftrace und perf, Installationshinweise, Einzeiler, Beispielausgaben und Hinweise zur Programmierung. Sie richtet sich an Ingenieure, die die Leistung von Linux-Systemen analysieren.
 Website: https://www.brendangregg.com/ebpf.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/linux-extended-bpf.html — Schlagwörter: Energie
 
 ### Opquast
-Bewährte Praktiken für Webqualität.
+Das Opquast-Referenzwerk Digitale Qualität, herausgegeben von Opquast, einem französischen Unternehmen für Schulung und Zertifizierung in Webqualität. Es bündelt 245 Regeln für digitale Dienste in 14 Themen, darunter Inhalt, personenbezogene Daten, E-Commerce, Formulare, Links, Navigation, Sicherheit und Serverleistung. Es dient Webteams als Checkliste.
 Website: https://checklists.opquast.com/fr/qualite-numerique/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/opquast.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Content-Ersteller / Fortgeschrittene — Schlagwörter: Referenzrahmen
 
 ### PETrA
@@ -1410,7 +1382,7 @@ Werkzeug, das verschiedene Plug-ins ausführt, um die Qualität des eigenen Java
 Website: https://www.npmjs.com/package/qualscan — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/qualscan.html — Typ: Werkzeug — Zielgruppe: IT-Fachleute / Experten — Zugang: Kostenlos — Schlagwörter: Codequalität
 
 ### Responsible design of a digital service (Académie NR)
-Zehn Videomodule zu den ersten Schlüsseln der verantwortungsvollen Gestaltung: Methode, Werkzeuge, Referenzrahmen und Berufspraxis. Gerichtet an Teams, die digitale Dienste entwerfen.
+Kostenloser MOOC der Académie NR, herausgegeben von ISIT, mit zehn Videomodulen, zu denen jeweils ein PDF und ein Podcast gehören. Er vermittelt die ersten Schlüssel zur verantwortungsvollen Gestaltung digitaler Dienste: Vorgehen, Werkzeuge, Referenzrahmen und berufliche Praxis. Er richtet sich an Studierende und an Teams, die digitale Dienste entwerfen.
 Website: https://www.academie-nr.org/mooc-conception/fr/index.html — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/responsible-design-of-a-digital-service-academie-nr.html — Typ: MOOC — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Schulung, Ökodesign, ISIT
 
 ### RGESN — French general framework for digital service eco-design
@@ -1434,7 +1406,7 @@ Testet die Performance mobiler Websites.
 Website: https://business.google.com/en-all/think/future-of-marketing/mobile-tools-to-optimize-site-and-app/?ucbcb=1 — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/test-my-site.html — Schlagwörter: Fußabdruck, Messung, Mobil, Web
 
 ### Uptrends
-Testet die Geschwindigkeit einer Website.
+Kostenloser Website-Geschwindigkeitstest von Uptrends, einem Unternehmen der ITRS-Gruppe. Er lädt die Seite in Chrome oder Edge, auf Desktop oder Mobilgerät, und misst Core Web Vitals, W3C-Navigationszeiten, einen PageSpeed-Insights-Wert, ein Wasserfalldiagramm der Seitenelemente und eine Bildfolge von Screenshots. Er ist von 10 Standorten aus kostenlos.
 Website: https://www.uptrends.fr/outils-gratuits/speed-test-site-web — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/uptrends.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Schlagwörter: Messung, Web
 
 ### Web Sustainability Guidelines (W3C)
@@ -1446,37 +1418,33 @@ Testet die Performance einer Website, mit einer Bewertung von Sicherheit, Cache,
 Website: https://www.webpagetest.org/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/web-page-test.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Fußabdruck, Messung, Web
 
 ### YSlow
-Open-Source-Projekt, das Webseiten analysiert und Verbesserungen auf Grundlage eines Regelsatzes für performante Seiten vorschlägt.
+YSlow ist ein Open-Source-Projekt, auf GitHub von marcelduran gepflegt, das Webseiten bewertet und Leistungsverbesserungen nach den Yahoo!-Regeln für schnelle Websites vorschlägt. Es gibt es als Erweiterung für Firefox, Chrome, Opera und Safari, als mobiles Bookmarklet, als Kommandozeilenwerkzeug, PhantomJS und Node.js-Server. Es prüft 23 der 34 Regeln.
 Website: https://yslow.org — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/yslow.html — Typ: Werkzeug — Zugang: Kostenlos
 
 ## Webdesign
 
 ### DINUM sustainable IT toolbox
-Bewusst kurze, ausgewählte Liste der französischen Digitaldirektion, mit einer Gliederung und den empfohlenen Werkzeugen.
+Kurze Auswahl kostenloser Open-Source-Werkzeuge zur Messung der Umweltwirkung digitaler Technik, herausgegeben von DINUM und dem französischen Ministerium für ökologischen Wandel (MiNumEco), aktualisiert am 18. Juli 2023. Die Werkzeuge sind nach Web, Cloud, KI, Software, Organisation und Server geordnet. Die Liste bürgt nicht für die Verlässlichkeit der Methoden. Für Verwaltungen, Kommunen und IT-Fachleute.
 Website: https://ecoresponsable.numerique.gouv.fr/publications/boite-outils/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/dinum-sustainable-it-toolbox.html — Typ: Leitfaden / Referenzrahmen — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: DINUM, RGESN, Toolbox
 
-### Ecodit
-Bewertungswerkzeug von Keleo, basierend auf GR491 und dem französischen Rahmenwerk RGESN für ökologisches Design, um die Umweltauswirkungen eines digitalen Dienstes zu schätzen.
-Website: https://ecodit.keleo.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/ecodit.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos
-
 ### eleventy-dsfr
-Vorlage, um mit Eleventy eine Website auf Basis des Designsystems des französischen Staates zu bauen. Durch die statische Generierung bleibt der Serververbrauch minimal.
+Website-Vorlage mit dem Designsystem des französischen Staates (DSFR) und Eleventy, von codegouvfr unter MIT-Lizenz veröffentlicht. Eleventy erzeugt statische Seiten, was den Serverressourcenverbrauch begrenzt und das Laden beschleunigt. Die Demo-Seite enthält Artikel, einen Dokumentationsblog, einen RSS-Feed, eine Sitemap, FR/EN-Fassungen und helle oder dunkle Themen.
 Website: https://codegouvfr.github.io/eleventy-dsfr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/eleventy-dsfr.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos
 
 ### Inclusive design toolkit
-Toolkits, um Gründe für Inklusion und Ausgrenzung sichtbar zu machen.
+Seite "Tools and guidance" von Microsoft Design zu inklusivem Design. Sie bietet Zugang zu einem Leitfaden Inclusive 101, Aktivitätskarten und einer Einführung in KI-Verzerrungen, mit Themen wie körperliche Barrierefreiheit, psychische Gesundheit und Neurodiversität. Die Toolkits helfen, Gründe für Inklusion und Ausgrenzung zu erkennen. Für Design- und Produktteams.
 Website: https://inclusive.microsoft.design/tools-and-guidance — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/inclusive-design-toolkit.html — Typ: Infografik — Zielgruppe: IT-Fachleute / Experten — Schlagwörter: Design, Inklusion
 
 ### Lisio
-Dynamischer Website-Reader, Barrierefreiheit, CO2-Auswirkungen.
+Französischer B2B-Softwareanbieter, der Websites inklusiver, barrierefreier und ökologischer macht. Das Angebot umfasst Lisio Humanity (ein personalisiertes Inklusions-Plugin), Lisio Welcome (Übersetzung in mehr als 30 Sprachen) und Lisio Conformity (Barrierefreiheits-Audits und Schulung). Kommerzielle Lösung auf Angebot oder per Demo, für Organisationen und ihre Websitebesucher.
 Website: https://lisio.fr/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/lisio.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenpflichtig — Schlagwörter: Design
 
 ### TinyPNG
-Komprimiert Bilder, damit sie weniger wiegen, bevor sie auf einer Website veröffentlicht werden.
+Online-Bildkomprimierer und -konverter von Tinify. Er verarbeitet AVIF, JPEG XL, WebP, PNG und JPEG sowie SVG, APNG und GIF, um Bilder vor der Veröffentlichung leichter zu machen. Die Web-Version ist kostenlos, begrenzt auf 20 Bilder mit je 5 MB pro Durchgang. Eine Developer-API und ein Image-CDN werden angeboten.
 Website: https://tinypng.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/tinypng.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Design, Bild, Sparsamkeit
 
 ### Unused CSS
-Spürt Stilregeln auf, die nie angewendet werden, damit sie aus dem Download der Besucher entfernt werden können.
+Webdienst von Unused CSS mit Sitz in London, der überflüssiges CSS entfernt. Er untersucht HTML und JavaScript einer Website, findet nie angewendete Regeln und stellt bereinigte CSS-Dateien zum Download bereit, mit visuellen Vergleichen und Änderungsprüfungen. Die Preise des Hauptdienstes stehen auf einer eigenen Seite.
 Website: https://unused-css.com — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/unused-css.html — Typ: Werkzeug — Zielgruppe: Content-Ersteller / Fortgeschrittene
 
 ### Video Optimizer

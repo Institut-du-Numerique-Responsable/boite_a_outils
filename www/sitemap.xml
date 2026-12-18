@@ -181,12 +181,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/de/tools/arneo.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/tools/aro.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -344,12 +338,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/tools/carbontracker.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/de/tools/carbonviz-equiwatt.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -661,12 +649,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/de/tools/digital-labor-code.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/tools/digital-solidarity.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -727,12 +709,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/de/tools/ecodit.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/tools/ecogine.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -740,12 +716,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/tools/ecograding.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/de/tools/ecoindex-cypress.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -884,12 +854,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/tools/estimated-one-hour-carbon-footprint-calculation-core.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/de/tools/etalab.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1370,12 +1334,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/tools/low-web.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/de/tools/lowtus.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1862,12 +1820,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/tools/speed-insights-page.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/de/tools/state-design-system.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2449,12 +2401,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/en/tools/arneo.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/aro.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -2612,12 +2558,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/carbontracker.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/en/tools/carbonviz-equiwatt.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -2929,12 +2869,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/en/tools/digital-labor-code.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/digital-solidarity.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -2995,12 +2929,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/en/tools/ecodit.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/ecogine.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -3008,12 +2936,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/ecograding.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/en/tools/ecoindex-cypress.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -3152,12 +3074,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/estimated-one-hour-carbon-footprint-calculation-core.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/en/tools/etalab.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -3638,12 +3554,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/low-web.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/en/tools/lowtus.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4130,12 +4040,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/speed-insights-page.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/en/tools/state-design-system.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -4723,12 +4627,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/arneo.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/aro.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -4886,12 +4784,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/carbontracker.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/carbonviz-equiwatt.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5203,12 +5095,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/digital-labor-code.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/digital-solidarity.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -5269,12 +5155,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/ecodit.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/ecogine.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -5282,12 +5162,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/ecograding.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/ecoindex-cypress.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5426,12 +5300,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/estimated-one-hour-carbon-footprint-calculation-core.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/etalab.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -5912,12 +5780,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/low-web.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/lowtus.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -6404,12 +6266,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/speed-insights-page.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/state-design-system.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -6973,12 +6829,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/outils/arneo.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/aro.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -7153,12 +7003,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/outils/carbonviz-equiwatt.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/catalogue-des-outils-green-it-switzerland.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -7297,12 +7141,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/outils/code-du-travail-numerique.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/coldcms.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -7418,12 +7256,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/deployer-la-sobriete-numerique-du-shift-project.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/outils/design-system-de-l-etat.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -7561,12 +7393,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://sustainableit-tools.isit-europe.org/outils/ecodit.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/ecogine.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -7574,12 +7400,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/ecograder.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/outils/ecoindex-cypress.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -7712,12 +7532,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/estimation-de-l-empreinte-carbone-d-une-heure-coeur-de-calcul.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/outils/etalab.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -8318,12 +8132,6 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/low-web.html</loc>
-    <lastmod>2026-08-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://sustainableit-tools.isit-europe.org/outils/lowtus.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
