@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — volledige catalogus
 
 Bron: https://sustainableit-tools.isit-europe.org/nl/ — Institute for Sustainable IT (ISIT).
-Gegenereerd op 2026-12-18. 354 hulpmiddelen.
+Gegenereerd op 2026-12-18. 359 hulpmiddelen.
 
 ## AI
 
@@ -40,6 +40,14 @@ Website: https://github.com/gwittebolle/claude-carbon — Fiche: https://sustain
 ### CLEER Dashboard (Cleerdash)
 Publiek dashboard van de Sustainable AI Group (SAIG) dat het energieverbruik en de CO₂-uitstoot van AI-modelinferentie schat — ook van gesloten modellen (GPT, Claude, Gemini) waarvan de aanbieders deze cijfers niet publiceren. Gebaseerd op de CLEER-methodologie (Closed-model Latent Energy Estimation Range) vergelijkt het modellen op representatieve gebruikssituaties (chat, agents), rekening houdend met de energie van accelerators, servers, koeling en de productie van hardware, plus de koolstofintensiteit van de elektriciteitsmix, aanpasbaar per regio. Data en code zijn gedeeltelijk open (CC BY 4.0, Apache-2.0); commercieel gebruik vereist toestemming van SAIG.
 Website: https://cleerdash.sustainableaigroup.com/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/cleer-dashboard-cleerdash.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Meting, CO2-voetafdruk, Energie
+
+### compar:IA
+Een publieke arena van de Franse overheid: je stelt een vraag, twee anonieme taalmodellen antwoorden en je stemt op het antwoord dat je verkiest. De modelcatalogus toont een schatting van het energieverbruik per antwoord, berekend met EcoLogits als er genoeg technische gegevens zijn. Gratis, zonder account, interface in het Frans. Code onder Apache 2.0-licentie, open datasets.
+Website: https://comparia.beta.gouv.fr/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/compar-ia.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: AI, LLM, Energie, Bewustmaking, Open source
+
+### Eco2AI
+Een Python-bibliotheek die het energieverbruik van CPU's en GPU's volgt terwijl een script draait, bijvoorbeeld het trainen van een model, en daaruit de CO2-uitstoot afleidt met de emissiefactor van de regio. Twee regels code volstaan, en elke run komt in een lokaal CSV-bestand. Apache 2.0-licentie, documentatie in het Engels.
+Website: https://github.com/sb-ai-lab/Eco2AI — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/eco2ai.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Energie, CO2-voetafdruk, Python, Open source
 
 ### EcoLogits
 Open source-bibliotheek om de milieu-impact van generatieve AI-modellen te schatten.
@@ -85,6 +93,14 @@ Website: https://christophm.github.io/interpretable-ml-book/ — Fiche: https://
 ML CO2 Impact is een online rekenmodule die de CO2-uitstoot van machine-learningberekeningen schat. Gebruikers voeren het type hardware, de gebruiksduur, de cloudaanbieder, de regio, de koolstofefficiëntie en het gecompenseerde aandeel in. De tool geeft de uitstoot in kg CO2eq en een LaTeX-sjabloon voor publicaties. Makers zijn Schmidt, Luccioni, Lacoste en Dandres.
 Website: https://mlco2.github.io/impact/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/ml-co2-impact.html — Type: Hulpmiddel — Doelgroep: Contentmaker / Gemiddeld — Toegang: Gratis — Trefwoorden: AI, Machine learning
 
+### Optimum-Benchmark (Hugging Face)
+Een tool van Hugging Face die AI-modellen vergelijkt bij training en inferentie: latentie, doorvoer, geheugen en energieverbruik. Hij ondersteunt Transformers, Diffusers, vLLM en llama.cpp, en meet het effect van kwantisatie of ander hardware. Hij draait het LLM-Perf-klassement. Apache 2.0-licentie. De auteurs noemen hem nog in ontwikkeling. Documentatie in het Engels.
+Website: https://github.com/huggingface/optimum-benchmark — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/optimum-benchmark-hugging-face.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Energie, Benchmark, Open source
+
+### perun
+Een Python-pakket van Helmholtz AI dat het energieverbruik van een script of functie meet via sensoren van Intel, NVIDIA en AMD. Het volgt ook MPI-toepassingen verspreid over honderden nodes, wat past bij training op een supercomputer. Te gebruiken via de opdrachtregel of als Python-decorator. BSD-3-licentie, documentatie in het Engels.
+Website: https://github.com/Helmholtz-AI-Energy/perun — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/perun.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Energie, HPC, Python, Open source
+
 ### Responsible AI course (Académie NR)
 Gratis MOOC "Verantwoorde AI" van Académie NR, een initiatief van het Institut du Numérique Responsable (INR), over de ethische, ecologische en bestuurlijke vraagstukken van kunstmatige intelligentie. Zes modules (M0 tot M5): inleiding, drie themahoofdstukken, conclusie en een quiz die tot een certificaat leidt. Duur ongeveer een uur, open voor iedereen, in het Frans, Engels en Nederlands.
 Website: https://www.academie-nr.org/mooc-ia/fr/index.html — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/responsible-ai-course-academie-nr.html — Type: MOOC — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Opleiding, AI, ISIT
@@ -100,6 +116,10 @@ Website: https://github.com/tensorflow/tfjs-models — Fiche: https://sustainabl
 ### The Turing Way
 The Turing Way is een handboek voor reproduceerbare, ethische en samenwerkende data science. Het project betrekt en ondersteunt een diverse gemeenschap van bijdragers om data science toegankelijk, begrijpelijk en doeltreffend te maken voor iedereen. Doel is onderzoekers en data scientists uit de academische wereld, de industrie en de publieke sector bij de start van hun project alle informatie te geven die nodig is om het later eenvoudig te kunnen herhalen.
 Website: https://github.com/the-turing-way/the-turing-way — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/the-turing-way.html — Type: Documentatie — Doelgroep: IT-professional / Expert — Trefwoorden: Data, Data science, Handboek, Open data
+
+### Zeus (ML.ENERGY)
+Een Python-bibliotheek die het energieverbruik meet van het trainen en draaien van deep-learningmodellen, op NVIDIA- en AMD-GPU's, CPU's, geheugen, Apple Silicon en Jetson. Ze biedt ook optimizers die dat verbruik verlagen, en exporteert de metingen naar Prometheus. Onderdeel van het PyTorch-ecosysteem, Apache 2.0-licentie. Documentatie in het Engels.
+Website: https://ml.energy/zeus/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/zeus-ml-energy.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Energie, GPU, Meting, Open source
 
 ## Bewustmaking & opleiding
 

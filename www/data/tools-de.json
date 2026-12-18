@@ -6098,6 +6098,110 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
+  },
+  {
+   "id": "compar-ia",
+   "nom": "compar:IA",
+   "description": "Eine öffentliche Arena des französischen Staates: Sie stellen eine Frage, zwei anonyme Sprachmodelle antworten, und Sie stimmen für die bessere Antwort. Der Modellkatalog zeigt eine Schätzung des Energieverbrauchs jeder Antwort, berechnet mit EcoLogits, sofern genug technische Daten vorliegen. Kostenlos, ohne Konto, Oberfläche auf Französisch. Code unter Apache-2.0-Lizenz, offene Datensätze.",
+   "url": "https://comparia.beta.gouv.fr/",
+   "theme": "KI",
+   "domaine": "Übergreifend",
+   "type": "Werkzeug",
+   "profil": "Breite Öffentlichkeit / Einsteiger",
+   "cout": "Kostenlos",
+   "tags": [
+    "KI",
+    "LLM",
+    "Energie",
+    "Sensibilisierung",
+    "Open Source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "zeus-ml-energy",
+   "nom": "Zeus (ML.ENERGY)",
+   "description": "Eine Python-Bibliothek, die den Energieverbrauch beim Training und bei der Inferenz von Deep-Learning-Modellen misst, auf NVIDIA- und AMD-GPUs, CPUs, Arbeitsspeicher, Apple Silicon und Jetson. Sie bietet auch Optimierer, die diesen Verbrauch senken, und exportiert ihre Messwerte nach Prometheus. Teil des PyTorch-Ökosystems, Apache-2.0-Lizenz. Dokumentation auf Englisch.",
+   "url": "https://ml.energy/zeus/",
+   "theme": "KI",
+   "domaine": "Back-end",
+   "type": "Werkzeug",
+   "profil": "IT-Fachleute / Experten",
+   "cout": "Kostenlos",
+   "tags": [
+    "KI",
+    "Energie",
+    "GPU",
+    "Messung",
+    "Open Source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "eco2ai",
+   "nom": "Eco2AI",
+   "description": "Eine Python-Bibliothek, die den Energieverbrauch von CPUs und GPUs während eines Skriptlaufs verfolgt, etwa beim Training eines Modells, und daraus die CO2-Emissionen mit dem Emissionsfaktor der Region ableitet. Zwei Codezeilen genügen, und jeder Lauf landet in einer lokalen CSV-Datei. Apache-2.0-Lizenz, Dokumentation auf Englisch.",
+   "url": "https://github.com/sb-ai-lab/Eco2AI",
+   "theme": "KI",
+   "domaine": "Back-end",
+   "type": "Werkzeug",
+   "profil": "IT-Fachleute / Experten",
+   "cout": "Kostenlos",
+   "tags": [
+    "KI",
+    "Energie",
+    "CO2-Fußabdruck",
+    "Python",
+    "Open Source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "perun",
+   "nom": "perun",
+   "description": "Ein Python-Paket von Helmholtz AI, das den Energieverbrauch eines Skripts oder einer Funktion über Sensoren von Intel, NVIDIA und AMD misst. Es verfolgt auch MPI-Anwendungen über Hunderte von Knoten, was zum Training auf einem Supercomputer passt. Nutzbar über die Kommandozeile oder als Python-Dekorator. BSD-3-Lizenz, Dokumentation auf Englisch.",
+   "url": "https://github.com/Helmholtz-AI-Energy/perun",
+   "theme": "KI",
+   "domaine": "Back-end",
+   "type": "Werkzeug",
+   "profil": "IT-Fachleute / Experten",
+   "cout": "Kostenlos",
+   "tags": [
+    "KI",
+    "Energie",
+    "HPC",
+    "Python",
+    "Open Source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
+  },
+  {
+   "id": "optimum-benchmark-hugging-face",
+   "nom": "Optimum-Benchmark (Hugging Face)",
+   "description": "Ein Werkzeug von Hugging Face, das KI-Modelle bei Training und Inferenz vergleicht: Latenz, Durchsatz, Speicher und Energieverbrauch. Es unterstützt Transformers, Diffusers, vLLM und llama.cpp und misst die Wirkung einer Quantisierung oder eines Hardwarewechsels. Es betreibt die LLM-Perf-Rangliste. Apache-2.0-Lizenz. Die Autoren bezeichnen es noch als in Entwicklung. Dokumentation auf Englisch.",
+   "url": "https://github.com/huggingface/optimum-benchmark",
+   "theme": "KI",
+   "domaine": "Back-end",
+   "type": "Werkzeug",
+   "profil": "IT-Fachleute / Experten",
+   "cout": "Kostenlos",
+   "tags": [
+    "KI",
+    "Energie",
+    "Benchmark",
+    "Open Source"
+   ],
+   "lien_ok": "ok",
+   "verifie_le": "2026-12-18",
+   "ajoute_le": "2026"
   }
  ]
 }

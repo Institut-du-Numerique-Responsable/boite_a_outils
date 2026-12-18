@@ -487,6 +487,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/de/tools/compar-ia.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/tools/comparateur-de-services-unlock-my-data.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -675,6 +681,12 @@
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/tools/eco-design-tomorrow.html</loc>
     <lastmod>2026-08-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sustainableit-tools.isit-europe.org/de/tools/eco2ai.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1489,6 +1501,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/de/tools/optimum-benchmark-hugging-face.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/tools/parcours-guide-unlock-my-data.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -1527,6 +1545,12 @@
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/tools/personal-data.html</loc>
     <lastmod>2026-08-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sustainableit-tools.isit-europe.org/de/tools/perun.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2161,6 +2185,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/de/tools/zeus-ml-energy.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/topics/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -2204,7 +2234,7 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/de/topics/ki.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2701,6 +2731,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/en/tools/compar-ia.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/comparateur-de-services-unlock-my-data.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -2889,6 +2925,12 @@
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/eco-design-tomorrow.html</loc>
     <lastmod>2026-08-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sustainableit-tools.isit-europe.org/en/tools/eco2ai.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -3703,6 +3745,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/en/tools/optimum-benchmark-hugging-face.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/parcours-guide-unlock-my-data.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -3741,6 +3789,12 @@
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/tools/personal-data.html</loc>
     <lastmod>2026-08-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sustainableit-tools.isit-europe.org/en/tools/perun.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4375,6 +4429,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/en/tools/zeus-ml-energy.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/topics/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -4388,7 +4448,7 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/en/topics/ai.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -4921,6 +4981,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/compar-ia.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/comparateur-de-services-unlock-my-data.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -5109,6 +5175,12 @@
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/eco-design-tomorrow.html</loc>
     <lastmod>2026-08-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/eco2ai.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -5923,6 +5995,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/optimum-benchmark-hugging-face.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/parcours-guide-unlock-my-data.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -5961,6 +6039,12 @@
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/tools/personal-data.html</loc>
     <lastmod>2026-08-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/perun.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -6595,6 +6679,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/nl/tools/zeus-ml-energy.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/topics/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -6602,7 +6692,7 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/nl/topics/ai.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -7147,6 +7237,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/outils/compar-ia.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/comparateur-de-services-unlock-my-data.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -7347,6 +7443,12 @@
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/eco-responsable-au-bureau.html</loc>
     <lastmod>2026-08-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sustainableit-tools.isit-europe.org/outils/eco2ai.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8305,6 +8407,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/outils/optimum-benchmark-hugging-face.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/page-speed-insights.html</loc>
     <lastmod>2026-08-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -8337,6 +8445,12 @@
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/outils/perfsentinelhub.html</loc>
     <lastmod>2026-08-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://sustainableit-tools.isit-europe.org/outils/perun.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8893,6 +9007,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://sustainableit-tools.isit-europe.org/outils/zeus-ml-energy.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://sustainableit-tools.isit-europe.org/themes/</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -8942,7 +9062,7 @@
   </url>
   <url>
     <loc>https://sustainableit-tools.isit-europe.org/themes/ia.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
