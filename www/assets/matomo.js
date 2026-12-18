@@ -33,11 +33,15 @@
         if (refusee()) window.localStorage.removeItem(CLE_REFUS);
         else window.localStorage.setItem(CLE_REFUS, "1");
       } catch (e) { /* stockage indisponible : rien à mémoriser */ }
-      // Arrête aussi la mesure sur la page déjà ouverte (clics, défilement) :
-      // requireConsent bloque l'envoi, setConsentGiven le rétablit. Le second
-      // argument false empêche Matomo de réactiver les cookies au passage.
-      if (window._paq) {
-        window._paq.push(refusee() ? ["requireConsent"] : ["setConsentGiven", false]);
+      if (refusee()) {
+        // Les trackers du conteneur Tag Manager (clics, défilement) ne passent
+        // pas par _paq : rien ne permet de les arrêter sur la page ouverte.
+        // On bloque d'abord le tracker principal, puis on recharge : au
+        // rechargement, ce script s'arrête avant de charger quoi que ce soit.
+        if (window._paq) window._paq.push(["requireConsent"]);
+        window.location.replace(window.location.pathname + "#refuser-la-mesure");
+        window.location.reload();
+        return;
       }
       afficher();
     });
