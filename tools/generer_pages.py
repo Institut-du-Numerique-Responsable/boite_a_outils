@@ -119,13 +119,13 @@ for _code, _name, _folder, _topics in (
 
 # Interface néerlandaise : le catalogue reste masqué jusqu'à validation éditoriale.
 LANGUES["nl"].update({
-    "titre_site": "Sustainable IT Toolbox",
+    "titre_site": "Duurzame IT-toolbox",
     "nav": [("../", "Hulpmiddelen"), ("../../a-propos.html", "Over ons"),
             ("https://institutnr.org", "ISIT-website")],
     "autre_langue": ("../../", "Français", "fr"),
     "intro": "{n} hulpmiddelen voor duurzame IT binnen het thema « {theme} », geselecteerd en "
              "gecontroleerd door het Institute for Sustainable IT (ISIT).",
-    "meta_accueil": "De Sustainable IT Toolbox: {n} duurzame IT-hulpmiddelen, gidsen en "
+    "meta_accueil": "De Duurzame IT-toolbox: {n} duurzame IT-hulpmiddelen, gidsen en "
                     "referentiekaders, samengesteld door ISIT. Alle links zijn gecontroleerd.",
     "intro_court": "{n} hulpmiddelen voor duurzame IT: {theme}. Geselecteerd door ISIT.",
     "meta_fiche": "{description} Hulpmiddel « {theme} », geselecteerd door ISIT.",
@@ -138,7 +138,8 @@ LANGUES["nl"].update({
     "gratuit": "Gratis",
     "payant": "Betaald",
     "sommaire_titre": "De catalogus per thema",
-    "sommaire_intro": "Elk thema bundelt hulpmiddelen over één domein van duurzame IT.",
+    "sommaire_intro": "Elk thema bundelt hulpmiddelen over één domein van duurzame IT. De volledige "
+                      "zoekfunctie, met alle filters, staat op de startpagina.",
     "ressources": "hulpmiddelen",
     "acceder": "Naar de bron",
     "site_officiel": "Officiële website",
@@ -151,13 +152,13 @@ LANGUES["nl"].update({
 })
 # Interface allemande.
 LANGUES["de"].update({
-    "titre_site": "Sustainable IT Toolbox",
+    "titre_site": "Toolbox für nachhaltige IT",
     "nav": [("../", "Werkzeuge"), ("../../a-propos.html", "Über uns"),
             ("https://institutnr.org", "ISIT-Website")],
     "autre_langue": ("../../", "Français", "fr"),
     "intro": "{n} Ressourcen für nachhaltige IT zum Thema « {theme} », ausgewählt und "
              "geprüft vom Institute for Sustainable IT (ISIT).",
-    "meta_accueil": "Die Sustainable IT Toolbox: {n} Werkzeuge, Leitfäden und Referenzrahmen "
+    "meta_accueil": "Die Toolbox für nachhaltige IT: {n} Werkzeuge, Leitfäden und Referenzrahmen "
                     "für nachhaltige IT, ausgewählt vom ISIT. Alle Links sind geprüft.",
     "intro_court": "{n} Ressourcen für nachhaltige IT: {theme}. Ausgewählt vom ISIT.",
     "meta_fiche": "{description} Ressource « {theme} », ausgewählt vom ISIT.",
@@ -170,7 +171,8 @@ LANGUES["de"].update({
     "gratuit": "Kostenlos",
     "payant": "Kostenpflichtig",
     "sommaire_titre": "Der Katalog nach Themen",
-    "sommaire_intro": "Jedes Thema bündelt Ressourcen aus einem Bereich der nachhaltigen IT.",
+    "sommaire_intro": "Jedes Thema bündelt Ressourcen aus einem Bereich der nachhaltigen IT. Die "
+                      "vollständige Suche mit allen Filtern finden Sie auf der Startseite.",
     "ressources": "Ressourcen",
     "acceder": "Zur Ressource",
     "site_officiel": "Offizielle Website",
@@ -262,7 +264,7 @@ def date_lisible(iso, lang):
     return f"{j}.{m}.{a}" if lang == "de" else f"{j}/{m}/{a}"
 
 
-def entete(lang, conf, titre, description, canonique, profondeur):
+def entete(lang, conf, titre, description, canonique, profondeur, og_type="website"):
     """profondeur = préfixe relatif vers la racine du site."""
     def lien_nav(url, libelle):
         cible = ' target="_blank" rel="noopener"' if url.startswith("http") else ""
@@ -289,7 +291,7 @@ def entete(lang, conf, titre, description, canonique, profondeur):
 <link rel="stylesheet" href="{profondeur}assets/style.css?v={VERSIONS['css']}">
 <meta property="og:title" content="{e(titre)}">
 <meta property="og:description" content="{e(description)}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{og_type}">
 <meta property="og:url" content="{e(canonique)}">
 <meta property="og:site_name" content="{e(conf['titre_site'])}">
 <meta property="og:locale" content="{ {'fr': 'fr_FR', 'nl': 'nl_NL', 'de': 'de_DE'}.get(lang, 'en_US') }">
@@ -340,7 +342,7 @@ def pied(lang, profondeur):
       <p>Site statique. <a href="{profondeur}mentions-legales.html">Mesure d'audience sans cookie</a>.</p>"""
     elif lang == "nl":
         corps = f"""      <p>
-        Sustainable IT Toolbox, onderhouden door het
+        Duurzame IT-toolbox, onderhouden door het
         <a href="https://institutnr.org" target="_blank" rel="noopener">Institute for Sustainable IT (ISIT)</a>.
       </p>
     </div>
@@ -349,7 +351,7 @@ def pied(lang, profondeur):
       <p>Statische site. Cookievrije meting.</p>"""
     elif lang == "de":
         corps = f"""      <p>
-        Sustainable IT Toolbox, betreut vom
+        Toolbox für nachhaltige IT, betreut vom
         <a href="https://institutnr.org" target="_blank" rel="noopener">Institute for Sustainable IT (ISIT)</a>.
       </p>
     </div>
@@ -418,6 +420,14 @@ def carte_html(outil, conf, lang):
     return '    <li class="carte">\n' + "\n".join(morceaux) + "\n    </li>"
 
 
+def titre_court(complet, nom, conf):
+    """Google coupe vers 60 caractères : on retire le détail, puis la marque."""
+    for titre in (f"{complet} | {conf['titre_site']}", f"{nom} | {conf['titre_site']}"):
+        if len(titre) <= 60:
+            return titre
+    return nom
+
+
 def page_outil(outil, voisines, conf, lang, url_page, url_theme):
     """Une fiche par ressource : l'unité que Google indexe et qu'un modèle cite."""
     profondeur = conf["racine"]
@@ -425,9 +435,7 @@ def page_outil(outil, voisines, conf, lang, url_page, url_theme):
     description = outil.get("description") or f"{nom} — ressource du numérique responsable."
     resume = description if len(description) <= 155 else description[:152].rsplit(" ", 1)[0] + "…"
     # Google coupe vers 60 caractères : le thème ne figure que s'il tient.
-    titre = f"{nom} — {outil['theme']} | {conf['titre_site']}"
-    if len(titre) > 60:
-        titre = f"{nom} | {conf['titre_site']}"
+    titre = titre_court(f"{nom} — {outil['theme']}", nom, conf)
     # Une description trop courte ne décrit rien dans les résultats : on la situe.
     if len(resume) < 70:
         complement = conf["meta_fiche"].format(description=resume.rstrip(". ") + ".",
@@ -512,7 +520,7 @@ def page_outil(outil, voisines, conf, lang, url_page, url_theme):
                          f'  <p><a href="../{conf["dossier_theme"]}/{slug(outil["theme"])}.html">'
                          f'{e(outil["theme"])} →</a></p>\n')
 
-    page = entete(lang, conf, titre, resume, url_page, profondeur)
+    page = entete(lang, conf, titre, resume, url_page, profondeur, og_type="article")
     page += jsonld_outil(outil, url_page, url_theme, conf, lang)
     page += f"""
 
@@ -560,6 +568,8 @@ def jsonld_outil(outil, url_page, url_theme, conf, lang):
         fiche["keywords"] = ", ".join(outil["tags"])
     if outil.get("profil"):
         fiche["audience"] = {"@type": "Audience", "audienceType": outil["profil"]}
+    if outil.get("verifie_le"):
+        fiche["dateModified"] = outil["verifie_le"]
 
     nom_institut = ("Institut du Numérique Responsable" if lang == "fr"
                     else "Institute for Sustainable IT")
@@ -614,9 +624,11 @@ def jsonld_theme(theme, outils, url_page, lang):
         "name": theme,
         "url": url_page,
         "inLanguage": lang,
-        "isPartOf": {"@type": "WebSite", "name": "Boîte à outils NR", "url": DOMAINE + "/"},
+        "isPartOf": {"@type": "WebSite", "name": LANGUES[lang]["titre_site"],
+                     "url": DOMAINE + "/" + (LANGUES[lang]["dossier"] + "/" if LANGUES[lang]["dossier"] else "")},
         "publisher": {"@type": "Organization", "name": nom_institut,
-                      "url": "https://institutnr.org"},
+                      "url": "https://institutnr.org",
+                      "sameAs": ["https://github.com/Institut-du-Numerique-Responsable"]},
         "mainEntity": {"@type": "ItemList", "numberOfItems": len(outils),
                        "itemListElement": elements},
     }
@@ -631,15 +643,13 @@ def jsonld_accueil(nombre, lang, url):
     donnees = {
         "@context": "https://schema.org",
         "@type": "WebSite",
-        "name": "Boîte à outils NR" if lang == "fr" else "Sustainable IT Toolbox",
+        "name": LANGUES[lang]["titre_site"],
         "url": url,
         "inLanguage": lang,
-        "description": (f"{nombre} outils, guides et référentiels du numérique responsable, "
-                        "sélectionnés et vérifiés par l'INR." if lang == "fr" else
-                        f"{nombre} sustainable IT tools, guides and frameworks, curated and "
-                        "checked by the ISIT."),
+        "description": LANGUES[lang]["meta_accueil"].format(n=nombre),
         "publisher": {"@type": "Organization", "name": nom_institut,
                       "url": "https://institutnr.org",
+                      "sameAs": ["https://github.com/Institut-du-Numerique-Responsable"],
                         "logo": DOMAINE + "/assets/" + ("inr-logo-horizontal-couleur.svg" if lang == "fr" else "logo-isit.png")},
         "potentialAction": {
             "@type": "SearchAction",
@@ -1214,7 +1224,8 @@ def ecrire_selecteur_langues():
     os.makedirs(dossier, exist_ok=True)
     url = DOMAINE + "/langues/"
     page = entete("fr", LANGUES["fr"], "Choisir la langue | Boîte à outils NR",
-                  "Choisissez la langue de la boîte à outils du Numérique Responsable.",
+                  "Choisissez la langue de la boîte à outils du Numérique Responsable : français, "
+                  "anglais, néerlandais ou allemand.",
                   url, "../")
     options = []
     for locale in published_locales():
@@ -1266,6 +1277,29 @@ def main():
                           e(conf["og_accueil"].format(n=len(outils)))),
                       page, count=1)
         page = re.sub(r'(id="total-outils">)\d+', r"\g<1>" + str(len(outils)), page, count=1)
+
+        # ---- liste des thèmes en HTML statique ---------------------------------
+        # La grille d'outils se remplit en JavaScript : sans ce bloc, un robot qui
+        # n'exécute pas le JS ne voit sur l'accueil ni les thèmes ni leurs liens.
+        comptes = {}
+        for outil in outils:
+            comptes[outil["theme"]] = comptes.get(outil["theme"], 0) + 1
+        elements = "\n".join(
+            f'      <li><a href="{conf["dossier_theme"]}/{slug(t)}.html">{e(t)}</a> '
+            f'— {n} {conf["ressources"]}</li>'
+            for t, n in sorted(comptes.items()))
+        bloc = (f'<!-- themes-statiques -->\n'
+                f'  <section class="page" aria-labelledby="titre-themes">\n'
+                f'    <h2 id="titre-themes">{e(conf["sommaire_titre"])}</h2>\n'
+                f'    <p>{e(conf["sommaire_intro"])}</p>\n'
+                f'    <ul>\n{elements}\n    </ul>\n'
+                f'  </section>\n'
+                f'<!-- /themes-statiques -->')
+        if "<!-- themes-statiques -->" in page:
+            page = re.sub(r"<!-- themes-statiques -->.*?<!-- /themes-statiques -->",
+                          lambda _: bloc, page, count=1, flags=re.S)
+        else:
+            page = page.replace("\n</main>", "\n" + bloc + "\n</main>", 1)
         with open(chemin_accueil, "w", encoding="utf-8") as sortie:
             sortie.write(page)
 
@@ -1280,9 +1314,7 @@ def main():
             fichier_theme = slug(theme) + ".html"
             url_page = f"{url_accueil}{conf['dossier_theme']}/{fichier_theme}"
 
-            titre = f"{theme} — {len(liste)} {conf['ressources']} | {conf['titre_site']}"
-            if len(titre) > 60:
-                titre = f"{theme} | {conf['titre_site']}"
+            titre = titre_court(f"{theme} — {len(liste)} {conf['ressources']}", theme, conf)
             description = conf["intro"].format(n=len(liste), theme=theme)
 
             cartes = "\n".join(carte_html(o, conf, lang) for o in liste)
