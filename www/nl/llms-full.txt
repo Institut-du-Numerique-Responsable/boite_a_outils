@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — volledige catalogus
 
 Bron: https://sustainableit-tools.isit-europe.org/nl/ — Institute for Sustainable IT (ISIT).
-Gegenereerd op 2026-12-16. 365 hulpmiddelen.
+Gegenereerd op 2026-12-17. 371 hulpmiddelen.
 
 ## AI
 
@@ -36,6 +36,10 @@ Website: https://www.greens-efa.eu/fr/article/document/digital-technologies-in-e
 ### claude-carbon
 Opensource-extensie die de koolstofvoetafdruk van een Claude Code-sessie rechtstreeks in de statusregel van de terminal toont: kosten, quotagebruik en uitgestoten grammen CO₂, doorlopend bijgewerkt. Maakt de impact van dagelijks AI-gebruik zichtbaar terwijl het gebeurt. MIT-licentie.
 Website: https://github.com/gwittebolle/claude-carbon — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/claude-carbon.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Meting, CO2-voetafdruk, Open source
+
+### CLEER Dashboard (Cleerdash)
+Publiek dashboard van de Sustainable AI Group (SAIG) dat het energieverbruik en de CO₂-uitstoot van AI-modelinferentie schat — ook van gesloten modellen (GPT, Claude, Gemini) waarvan de aanbieders deze cijfers niet publiceren. Gebaseerd op de CLEER-methodologie (Closed-model Latent Energy Estimation Range) vergelijkt het modellen op representatieve gebruikssituaties (chat, agents), rekening houdend met de energie van accelerators, servers, koeling en de productie van hardware, plus de koolstofintensiteit van de elektriciteitsmix, aanpasbaar per regio. Data en code zijn gedeeltelijk open (CC BY 4.0, Apache-2.0); commercieel gebruik vereist toestemming van SAIG.
+Website: https://cleerdash.sustainableaigroup.com/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/cleer-dashboard-cleerdash.html — Type: Hulpmiddel — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: AI, Meting, CO2-voetafdruk, Energie
 
 ### EcoLogits
 Open source-bibliotheek om de milieu-impact van generatieve AI-modellen te schatten.
@@ -993,9 +997,17 @@ Website: https://www.capgemini.com/wp-content/uploads/2021/05/Sustainable-IT_Rep
 
 ## Privacy, transparantie & ethiek
 
+### Accounts verwijderen Unlock My Data
+Maakt AVG-conforme vergeetverzoeken (artikel 17) klaar voor de diensten die u wilt verlaten: voorgemekte e-mails om vanuit uw eigen mailbox te verzenden. De site verzamelt niets, u blijft meester over de verzending. Toegang tot procedures voor het verwijderen van accounts.
+Website: https://unlock-my-data.com/supprimer-mes-donnees/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/suppression-de-comptes-unlock-my-data.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Persoonlijke gegevens, AVG, Recht op vergeetachtigheid
+
 ### Captology matrix
 Analyse van de aandachtsvangst en de overtuigingstechnieken van een dienst.
 Website: https://docs.google.com/spreadsheets/d/1dj_KIKzyPlSND1-fSYNb0BgupCmh2XoYTPkFTKPiaq0/edit#gid=1991215211 — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/captology-matrix.html — Type: Documentatie — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Aandacht, Captologie, Design
+
+### Catalogue Unlock My Data
+Gids van online diensten geanalyseerd door Unlock My Data: voor elke app een privacyscore, de gevraagde rechten, de trackers, het land van verwerking en tips om uw rechten uit te oefenen. Zoek en raadpleeg de fiches van digitale diensten.
+Website: https://unlock-my-data.com/liste-applications/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/catalogue-unlock-my-data.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Persoonlijke gegevens, Privacy, Catalogus
 
 ### Data & design
 Gebruikerstrajecten samen opbouwen met respect voor de AVG en de privacy.
@@ -1004,6 +1016,10 @@ Website: https://design.cnil.fr/ — Fiche: https://sustainableit-tools.isit-eur
 ### Data Science Ethics Checklist
 Ethische checklist voor data science.
 Website: https://deon.drivendata.org/#data-science-ethics-checklist — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/data-science-ethics-checklist.html — Type: Documentatie — Doelgroep: Contentmaker / Gemiddeld — Toegang: Gratis — Trefwoorden: Data, Ethiek
+
+### Datalek-melding Unlock My Data
+Stapsgewijze interactieve gids om te reageren na een melding van een datalek: controleren of de melding echt is, phishing onderscheiden van een echt incident, de getroffen wachtwoorden wijzigen, twee-factor-authenticatie inschakelen en kritieke accounts beveiligen.
+Website: https://unlock-my-data.com/ateliers/urgence-fuite/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/alerte-fuite-de-donnees-unlock-my-data.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Persoonlijke gegevens, Beveiliging, Datalek, Phishing
 
 ### Deda (data ethics decision aid)
 Een toolbox die helpt ethische kwesties in kaart te brengen in projecten met gegevensverwerking. Ontwikkeld in samenwerking met datapraktijkmensen door de Utrecht Data School en de Universiteit Utrecht. Ze laat organisaties toe de groeiende uitdagingen waarmee ze te maken krijgen te analyseren.
@@ -1041,6 +1057,10 @@ Website: https://github.com/LINCnil/pia — Fiche: https://sustainableit-tools.i
 Privacy Badger blokkeert automatisch onzichtbare trackers.
 Website: https://privacybadger.org/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/privacy-bager.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Browser, Gegevensbescherming, Kantoorhulpmiddel
 
+### Rondleiding Unlock My Data
+Startpagina en rondleiding van Unlock My Data om een app te identificeren, te begrijpen wat deze over u weet en verzamelt, en vervolgens te leren hoe u uw persoonlijke gegevens kunt opschonen.
+Website: https://unlock-my-data.com/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/parcours-guide-unlock-my-data.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Persoonlijke gegevens, Privacy, Rondleiding
+
 ### Scanner de cookies (ConsentLab)
 Analyseert online de cookies en trackers die een pagina plaatst vóór de toestemming van de bezoeker, met hun looptijd en de trackers van derden, en geeft een AVG-conformiteitsscore. Gratis, zonder registratie.
 Website: https://consentlab.eu/fr/scanner-cookies — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/scanner-de-cookies-consentlab.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: AVG, Cookie, Gegevensbescherming, CNIL
@@ -1048,6 +1068,10 @@ Website: https://consentlab.eu/fr/scanner-cookies — Fiche: https://sustainable
 ### uBlock Origin
 Vrije en opensource-advertentieblokkeerder.
 Website: https://ublockorigin.com/fr — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/ublock-origin.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Trefwoorden: Reclame blokkeren, Kantoorautomatisering, Eindapparatuur
+
+### Vergelijker van diensten Unlock My Data
+Gepersonaliseerde vergelijking van maximaal drie online apps of diensten: rechten, trackers, data-export en minpunten zij aan zij, om hun praktijken rond persoonlijke gegevens te beoordelen en met kennis van zaken te kiezen.
+Website: https://unlock-my-data.com/comparer/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/comparateur-de-services-unlock-my-data.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Persoonlijke gegevens, Privacy, Vergelijking
 
 ## Referenties & gidsen
 
