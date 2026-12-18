@@ -108,6 +108,33 @@ RewriteRule ^en/tools/front-end\.html$ https://sustainableit-tools.isit-europe.o
 RewriteRule ^en/tools/the-right-clicks\.html$ https://sustainableit-tools.isit-europe.org/en/tools/les-bons-clics.html [L,R=301]
 RewriteRule ^en/tools/substra-foundation\.html$ https://sustainableit-tools.isit-europe.org/en/tools/labelia-labs.html [L,R=301]
 RewriteRule ^outils/substra-foundation\.html$ https://sustainableit-tools.isit-europe.org/outils/labelia-labs.html [L,R=301]
+# ------------------------------------------------ fiches d'outils : doublons
+# Fiches fusionnées le 2026-12-18 : deux fiches décrivaient le même outil.
+# La fiche retirée renvoie vers celle qui reste.
+RewriteRule ^outils/scaphandre-hubblo\.html$ https://sustainableit-tools.isit-europe.org/outils/scaphandre.html [L,R=301]
+RewriteRule ^outils/greenframe-2\.html$ https://sustainableit-tools.isit-europe.org/outils/greenframe.html [L,R=301]
+RewriteRule ^outils/mlco2\.html$ https://sustainableit-tools.isit-europe.org/outils/ml-co2-impact.html [L,R=301]
+RewriteRule ^outils/aequitas-framework\.html$ https://sustainableit-tools.isit-europe.org/outils/aequitas.html [L,R=301]
+RewriteRule ^outils/recommandation-pour-les-datacenter-de-green-it-swtzerland\.html$ https://sustainableit-tools.isit-europe.org/outils/recommandations-pour-les-datacenter-de-green-it-swtzerland.html [L,R=301]
+RewriteRule ^outils/dareboost-contentsquare\.html$ https://sustainableit-tools.isit-europe.org/outils/dareboost.html [L,R=301]
+RewriteRule ^en/tools/scaphandre-hubblo\.html$ https://sustainableit-tools.isit-europe.org/en/tools/scaphandre.html [L,R=301]
+RewriteRule ^en/tools/greenframe-2\.html$ https://sustainableit-tools.isit-europe.org/en/tools/greenframe.html [L,R=301]
+RewriteRule ^en/tools/mlco2\.html$ https://sustainableit-tools.isit-europe.org/en/tools/ml-co2-impact.html [L,R=301]
+RewriteRule ^en/tools/aequitas-framework\.html$ https://sustainableit-tools.isit-europe.org/en/tools/aequitas.html [L,R=301]
+RewriteRule ^en/tools/axis\.html$ https://sustainableit-tools.isit-europe.org/en/tools/axe-devtools.html [L,R=301]
+RewriteRule ^en/tools/data-centre-recommendations-green-it-switzerland\.html$ https://sustainableit-tools.isit-europe.org/en/tools/data-centre-measures-catalogue-green-it-switzerland.html [L,R=301]
+RewriteRule ^nl/tools/scaphandre-hubblo\.html$ https://sustainableit-tools.isit-europe.org/nl/tools/scaphandre.html [L,R=301]
+RewriteRule ^nl/tools/greenframe-2\.html$ https://sustainableit-tools.isit-europe.org/nl/tools/greenframe.html [L,R=301]
+RewriteRule ^nl/tools/mlco2\.html$ https://sustainableit-tools.isit-europe.org/nl/tools/ml-co2-impact.html [L,R=301]
+RewriteRule ^nl/tools/aequitas-framework\.html$ https://sustainableit-tools.isit-europe.org/nl/tools/aequitas.html [L,R=301]
+RewriteRule ^nl/tools/axis\.html$ https://sustainableit-tools.isit-europe.org/nl/tools/axe-devtools.html [L,R=301]
+RewriteRule ^nl/tools/data-centre-recommendations-green-it-switzerland\.html$ https://sustainableit-tools.isit-europe.org/nl/tools/data-centre-measures-catalogue-green-it-switzerland.html [L,R=301]
+RewriteRule ^de/tools/scaphandre-hubblo\.html$ https://sustainableit-tools.isit-europe.org/de/tools/scaphandre.html [L,R=301]
+RewriteRule ^de/tools/greenframe-2\.html$ https://sustainableit-tools.isit-europe.org/de/tools/greenframe.html [L,R=301]
+RewriteRule ^de/tools/mlco2\.html$ https://sustainableit-tools.isit-europe.org/de/tools/ml-co2-impact.html [L,R=301]
+RewriteRule ^de/tools/aequitas-framework\.html$ https://sustainableit-tools.isit-europe.org/de/tools/aequitas.html [L,R=301]
+RewriteRule ^de/tools/axis\.html$ https://sustainableit-tools.isit-europe.org/de/tools/axe-devtools.html [L,R=301]
+RewriteRule ^de/tools/data-centre-recommendations-green-it-switzerland\.html$ https://sustainableit-tools.isit-europe.org/de/tools/data-centre-measures-catalogue-green-it-switzerland.html [L,R=301]
 
 # ---------------------------------------------------- compression statique
 # Les .br et .gz sont produits une fois par tools/precompresser.py, au niveau
@@ -171,6 +198,8 @@ RewriteRule ^outils/substra-foundation\.html$ https://sustainableit-tools.isit-e
   ExpiresByType image/svg+xml "access plus 1 year"
   ExpiresByType image/webp "access plus 1 year"
   ExpiresByType image/x-icon "access plus 1 year"
+  # PNG sans empreinte dans l'URL (og-image, logo ISIT) : cache d'une semaine.
+  ExpiresByType image/png "access plus 1 week"
   # Les données changent à chaque mise à jour du catalogue : cache court.
   ExpiresByType application/json "access plus 1 day"
   ExpiresByType text/html "access plus 1 hour"

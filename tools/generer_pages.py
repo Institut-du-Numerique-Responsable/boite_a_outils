@@ -533,6 +533,12 @@ def page_outil(outil, voisines, conf, lang, url_page, url_theme):
     return page + pied(lang, profondeur)
 
 
+def categorie_schema(outil):
+    """applicationCategory attend une valeur de schema.org, pas un thème du site."""
+    domaine = (outil.get("domaine") or "").lower()
+    return "DeveloperApplication" if domaine in ("back-end", "front-end") else "UtilitiesApplication"
+
+
 def jsonld_outil(outil, url_page, url_theme, conf, lang):
     type_schema = "SoftwareApplication" if outil.get("type") in TYPES_OUTIL else "CreativeWork"
     fiche = {
@@ -540,8 +546,9 @@ def jsonld_outil(outil, url_page, url_theme, conf, lang):
         "name": outil["nom"],
         "url": url_page,
         "inLanguage": lang,
-        "applicationCategory": outil["theme"],
     }
+    if type_schema == "SoftwareApplication":
+        fiche["applicationCategory"] = categorie_schema(outil)
     if outil.get("description"):
         fiche["description"] = outil["description"]
     if outil.get("url"):
@@ -584,11 +591,12 @@ def jsonld_theme(theme, outils, url_page, lang):
             "@type": "ListItem",
             "position": rang,
             "item": {
-                "@type": "SoftwareApplication" if outil.get("type") == "Outil" else "CreativeWork",
+                "@type": "SoftwareApplication" if outil.get("type") in TYPES_OUTIL else "CreativeWork",
                 "name": outil["nom"],
-                "applicationCategory": theme,
             },
         }
+        if outil.get("type") in TYPES_OUTIL:
+            element["item"]["applicationCategory"] = categorie_schema(outil)
         if outil.get("description"):
             element["item"]["description"] = outil["description"][:300]
         if outil.get("url"):
@@ -662,6 +670,12 @@ def injecter(chemin, marqueur, contenu):
 
 ALTERNATES = {}
 PAGE_ALTERNATES = {}
+# Date de dernière modification réelle de chaque page, pour le sitemap.
+DATES_PAGES = {}
+
+
+def date_outil(outil):
+    return max(filter(None, (outil.get("verifie_le"), outil.get("ajoute_le"))), default=None)
 
 THEME_EQUIVALENTS = {
     "Accessibilité & inclusivité": {"en": "Accessibility & inclusion", "nl": "Toegankelijkheid & inclusie", "de": "Barrierefreiheit & Inklusion"},
@@ -1285,6 +1299,7 @@ def main():
   <p class="chapeau">{e(description)}</p>
   <p><a href="{filtre}">{e(conf['retour'])}</a></p>
 
+  <h2 class="contenu-cache">{len(liste)} {e(conf['ressources'])}</h2>
   <ul class="grille">
 {cartes}
   </ul>
@@ -1294,6 +1309,7 @@ def main():
             with open(os.path.join(dossier, fichier_theme), "w", encoding="utf-8") as sortie:
                 sortie.write(page)
             urls_sitemap.append((url_page, "0.7"))
+            DATES_PAGES[url_page] = max(filter(None, map(date_outil, liste)), default=None)
 
         # ---- une page par ressource -----------------------------------------
         dossier_outils = os.path.join(base, conf["dossier_outil"])
@@ -1309,6 +1325,7 @@ def main():
                 with open(chemin_page, "w", encoding="utf-8") as sortie:
                     sortie.write(page)
                 urls_sitemap.append((url_page, "0.6"))
+                DATES_PAGES[url_page] = date_outil(outil)
         elagues = elaguer(dossier_outils, {o["id"] for o in outils})
         if elagues:
             print(f"[{lang}] {len(elagues)} fiche(s) obsolète(s) supprimée(s) : "
@@ -1363,7 +1380,7 @@ def main():
     lignes = []
     for url, priorite in entrees:
         lignes.append(f"  <url>\n    <loc>{url}</loc>\n"
-                      f"    <lastmod>{aujourd_hui}</lastmod>\n"
+                      f"    <lastmod>{DATES_PAGES.get(url) or aujourd_hui}</lastmod>\n"
                       f"    <changefreq>monthly</changefreq>\n"
                       f"    <priority>{priorite}</priority>\n  </url>")
     sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
