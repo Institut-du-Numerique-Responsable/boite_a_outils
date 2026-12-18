@@ -4330,25 +4330,6 @@
    "ajoute_le": "2026"
   },
   {
-   "id": "scanner-de-cookies-consentlab",
-   "nom": "Scanner de cookies (ConsentLab)",
-   "description": "Analyseert online de cookies en trackers die een pagina plaatst vóór de toestemming van de bezoeker, met hun looptijd en de trackers van derden, en geeft een AVG-conformiteitsscore. Gratis, zonder registratie.",
-   "url": "https://consentlab.eu/fr/scanner-cookies",
-   "theme": "Privacy, transparantie & ethiek",
-   "domaine": "Front-end",
-   "type": "Hulpmiddel",
-   "profil": "Algemeen publiek / Beginner",
-   "cout": "Gratis",
-   "tags": [
-    "AVG",
-    "Cookie",
-    "Gegevensbescherming",
-    "CNIL"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-12-04"
-  },
-  {
    "id": "ublock-origin",
    "nom": "uBlock Origin",
    "description": "Onofficiële presentatiesite van uBlock Origin, een gratis browserextensie onder de GPL-3.0-licentie, ontwikkeld door Raymond Hill. De extensie blokkeert advertenties, trackers en kwaadaardige domeinen met filterlijsten van de community. De volledige versie draait op Firefox (desktop en Android); uBlock Origin Lite werkt op Chrome, Edge, Firefox en Safari.",
@@ -5062,7 +5043,7 @@
   {
    "id": "scanner-d-accessibilite-consentlab",
    "nom": "Scanner d'accessibilité (ConsentLab)",
-   "description": "Een eerste toegankelijkheidscheck van een webpagina in enkele seconden: een score op 100 en de eerste problemen volgens RGAA 4 en WCAG 2.2 AA. Statische analyse van één pagina, in het Frans, gratis, zonder account of e-mailadres. Vervangt geen volledige audit.",
+   "description": "Een eerste toegankelijkheidscheck van een webpagina: een score op 100 en de eerste gevonden problemen, met hun RGAA 4- en WCAG 2.2-criteria en een correctie-advies in het Frans. De gratis versie voert 8 automatische tests uit (axe-core) op één pagina, zonder account of e-mailadres. Een score van 100 betekent niet dat de pagina conform is: vul aan met een handmatige audit. De audit van 100 pagina's is betalend. Interface in het Frans.",
    "url": "https://consentlab.eu/fr/scanner-accessibilite",
    "theme": "Toegankelijkheid & inclusie",
    "domaine": "Front-end",
@@ -5076,7 +5057,7 @@
     "Audit"
    ],
    "lien_ok": "ok",
-   "verifie_le": "2026-12-04"
+   "verifie_le": "2026-12-18"
   },
   {
    "id": "tanaguru",

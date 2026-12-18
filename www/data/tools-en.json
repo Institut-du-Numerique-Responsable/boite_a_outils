@@ -906,7 +906,7 @@
   {
    "id": "scanner-d-accessibilite-consentlab",
    "nom": "Scanner d'accessibilité (ConsentLab)",
-   "description": "A first accessibility check of a web page in a few seconds: a score out of 100 and the first issues found against RGAA 4 and WCAG 2.2 AA. Static analysis of a single page, in French, free, with no account or email address. It does not replace a full audit.",
+   "description": "A first accessibility check of a web page: a score out of 100 and the first issues found, with their RGAA 4 and WCAG 2.2 criteria and a fix in French. The free version runs 8 automated tests (axe-core engine) on a single page, with no account or email address. A score of 100 does not mean the page conforms: follow up with a manual audit. The 100-page audit is paid. Interface in French.",
    "url": "https://consentlab.eu/fr/scanner-accessibilite",
    "theme": "Accessibility & inclusion",
    "domaine": "Front-end",
@@ -920,7 +920,7 @@
     "Audit"
    ],
    "lien_ok": "ok",
-   "verifie_le": "2026-12-04"
+   "verifie_le": "2026-12-18"
   },
   {
    "id": "tanaguru",
@@ -4968,25 +4968,6 @@
    ],
    "lien_ok": "ok",
    "verifie_le": "2026-08-15"
-  },
-  {
-   "id": "scanner-de-cookies-consentlab",
-   "nom": "Scanner de cookies (ConsentLab)",
-   "description": "Scans online the cookies and trackers a page sets before the visitor consents, with their lifetimes and the third-party trackers, then gives a GDPR compliance score. Free, no sign-up.",
-   "url": "https://consentlab.eu/fr/scanner-cookies",
-   "theme": "Privacy, transparency & ethics",
-   "domaine": "Front-end",
-   "type": "Tool",
-   "profil": "General public / Beginner",
-   "cout": "Free",
-   "tags": [
-    "GDPR",
-    "Cookie",
-    "Data privacy",
-    "CNIL"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-12-04"
   },
   {
    "id": "ublock-origin",

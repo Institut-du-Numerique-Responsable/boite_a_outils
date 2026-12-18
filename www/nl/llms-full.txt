@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — volledige catalogus
 
 Bron: https://sustainableit-tools.isit-europe.org/nl/ — Institute for Sustainable IT (ISIT).
-Gegenereerd op 2026-12-18. 355 hulpmiddelen.
+Gegenereerd op 2026-12-18. 354 hulpmiddelen.
 
 ## AI
 
@@ -1025,10 +1025,6 @@ Website: https://privacybadger.org/ — Fiche: https://sustainableit-tools.isit-
 Startpagina en rondleiding van Unlock My Data om een app te identificeren, te begrijpen wat deze over u weet en verzamelt, en vervolgens te leren hoe u uw persoonlijke gegevens kunt opschonen.
 Website: https://unlock-my-data.com/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/parcours-guide-unlock-my-data.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Persoonlijke gegevens, Privacy, Rondleiding
 
-### Scanner de cookies (ConsentLab)
-Analyseert online de cookies en trackers die een pagina plaatst vóór de toestemming van de bezoeker, met hun looptijd en de trackers van derden, en geeft een AVG-conformiteitsscore. Gratis, zonder registratie.
-Website: https://consentlab.eu/fr/scanner-cookies — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/scanner-de-cookies-consentlab.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: AVG, Cookie, Gegevensbescherming, CNIL
-
 ### uBlock Origin
 Onofficiële presentatiesite van uBlock Origin, een gratis browserextensie onder de GPL-3.0-licentie, ontwikkeld door Raymond Hill. De extensie blokkeert advertenties, trackers en kwaadaardige domeinen met filterlijsten van de community. De volledige versie draait op Firefox (desktop en Android); uBlock Origin Lite werkt op Chrome, Edge, Firefox en Safari.
 Website: https://ublockorigin.com/fr — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/ublock-origin.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Trefwoorden: Reclame blokkeren, Kantoorautomatisering, Eindapparatuur
@@ -1202,7 +1198,7 @@ Algemeen referentiekader voor het verbeteren van toegankelijkheid (RGAA), uitgeg
 Website: https://www.numerique.gouv.fr/offre-accompagnement/reference-accessibilite-rgaa/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/rgaa.html — Type: Documentatie — Doelgroep: Contentmaker / Gemiddeld — Toegang: Gratis — Trefwoorden: Toegankelijkheid, Referentiekader
 
 ### Scanner d'accessibilité (ConsentLab)
-Een eerste toegankelijkheidscheck van een webpagina in enkele seconden: een score op 100 en de eerste problemen volgens RGAA 4 en WCAG 2.2 AA. Statische analyse van één pagina, in het Frans, gratis, zonder account of e-mailadres. Vervangt geen volledige audit.
+Een eerste toegankelijkheidscheck van een webpagina: een score op 100 en de eerste gevonden problemen, met hun RGAA 4- en WCAG 2.2-criteria en een correctie-advies in het Frans. De gratis versie voert 8 automatische tests uit (axe-core) op één pagina, zonder account of e-mailadres. Een score van 100 betekent niet dat de pagina conform is: vul aan met een handmatige audit. De audit van 100 pagina's is betalend. Interface in het Frans.
 Website: https://consentlab.eu/fr/scanner-accessibilite — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/scanner-d-accessibilite-consentlab.html — Type: Hulpmiddel — Doelgroep: Algemeen publiek / Beginner — Toegang: Gratis — Trefwoorden: Toegankelijkheid, RGAA, WCAG, Audit
 
 ### Tanaguru
