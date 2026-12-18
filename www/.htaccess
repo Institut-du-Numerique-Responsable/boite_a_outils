@@ -180,6 +180,15 @@ RewriteRule ^de/tools/digital-labor-code\.html$ https://sustainableit-tools.isit
 RewriteRule ^de/tools/etalab\.html$ https://sustainableit-tools.isit-europe.org/de/topics/referenzen-leitfaden.html [L,R=301]
 RewriteRule ^de/tools/ecodit\.html$ https://sustainableit-tools.isit-europe.org/de/topics/webdesign.html [L,R=301]
 
+# -------------------------------------------- fiches d'outils : outil trompeur
+# Fiche retirée le 2026-12-18 : le scanner de cookies de ConsentLab annonce une
+# visite simulée, mais renvoie un score de 100 sur des sites qui chargent Google
+# Analytics avant consentement. L'ancienne fiche renvoie vers son thème.
+RewriteRule ^outils/scanner-de-cookies-consentlab\.html$ https://sustainableit-tools.isit-europe.org/themes/respect-de-la-vie-privee-transparence-et-ethique.html [L,R=301]
+RewriteRule ^en/tools/scanner-de-cookies-consentlab\.html$ https://sustainableit-tools.isit-europe.org/en/topics/privacy-transparency-ethics.html [L,R=301]
+RewriteRule ^nl/tools/scanner-de-cookies-consentlab\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/privacy-transparantie-ethiek.html [L,R=301]
+RewriteRule ^de/tools/scanner-de-cookies-consentlab\.html$ https://sustainableit-tools.isit-europe.org/de/topics/datenschutz-transparenz-ethik.html [L,R=301]
+
 # ---------------------------------------------------- compression statique
 # Les .br et .gz sont produits une fois par tools/precompresser.py, au niveau
 # maximal. Les servir tels quels évite de recompresser à chaque requête : plus

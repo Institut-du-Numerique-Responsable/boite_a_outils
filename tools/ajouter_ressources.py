@@ -495,10 +495,12 @@ NOUVELLES = [
     },
     {
         "nom": "Scanner d'accessibilité (ConsentLab)",
-        "description": "Premier diagnostic d'accessibilité d'une page web en quelques secondes : "
-                       "score sur 100 et premiers problèmes détectés au regard du RGAA 4 et des "
-                       "WCAG 2.2 AA. Analyse statique d'une seule page, en français, gratuite, sans "
-                       "compte ni adresse e-mail. Ne remplace pas un audit complet.",
+        "description": "Premier diagnostic d'accessibilité d'une page web : score sur 100 et "
+                       "premiers défauts relevés, avec leurs critères RGAA 4 et WCAG 2.2 et une "
+                       "consigne de correction en français. La version gratuite lance 8 tests "
+                       "automatiques (moteur axe-core) sur une seule page, sans compte ni adresse "
+                       "e-mail. Un score de 100 ne signifie pas que la page est conforme : "
+                       "complétez par un audit manuel. L'audit de 100 pages est payant.",
         "url": "https://consentlab.eu/fr/scanner-accessibilite",
         "theme": "Accessibilité & inclusivité",
         "domaine": "Front-end",
@@ -507,19 +509,9 @@ NOUVELLES = [
         "cout": "Gratuit",
         "tags": ["Accessibilité", "RGAA", "WCAG", "Audit"],
     },
-    {
-        "nom": "Scanner de cookies (ConsentLab)",
-        "description": "Analyse en ligne les cookies et traceurs qu'une page dépose avant le "
-                       "consentement de l'internaute, avec leurs durées et les traceurs tiers, puis "
-                       "donne un score de conformité RGPD. Gratuit, sans inscription.",
-        "url": "https://consentlab.eu/fr/scanner-cookies",
-        "theme": "Respect de la vie privée, transparence et éthique",
-        "domaine": "Front-end",
-        "type": "Outil",
-        "profil": "Tout public/débutant",
-        "cout": "Gratuit",
-        "tags": ["RGPD", "Cookie", "Data privacy", "CNIL"],
-    },
+    # Scanner de cookies (ConsentLab) : retiré le 2026-12-18. Il annonce une
+    # visite simulée, mais répond en 0,3 s et donne 100/100 à des sites qui
+    # chargent Google Analytics avant consentement. Ne pas le rajouter.
     {
         "nom": "ImpactBench (MIT Media Lab)",
         "description": "Banc d'essai ouvert du MIT Media Lab qui mesure l'effet des modèles d'IA "

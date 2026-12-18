@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — vollständiger Katalog
 
 Quelle: https://sustainableit-tools.isit-europe.org/de/ — Institute for Sustainable IT (ISIT).
-Erstellt am 2026-12-18. 355 Ressourcen.
+Erstellt am 2026-12-18. 354 Ressourcen.
 
 ## Barrierefreiheit & Inklusion
 
@@ -118,7 +118,7 @@ Allgemeines Referenzwerk zur Verbesserung der Barrierefreiheit (RGAA), herausgeg
 Website: https://www.numerique.gouv.fr/offre-accompagnement/reference-accessibilite-rgaa/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/rgaa.html — Typ: Dokumentation — Zielgruppe: Content-Ersteller / Fortgeschrittene — Zugang: Kostenlos — Schlagwörter: Barrierefreiheit, Referenzrahmen
 
 ### Scanner d'accessibilité (ConsentLab)
-Eine erste Barrierefreiheitsprüfung einer Webseite in wenigen Sekunden: ein Score von 100 und die ersten Probleme nach RGAA 4 und WCAG 2.2 AA. Statische Analyse einer einzelnen Seite, auf Französisch, kostenlos, ohne Konto und ohne E-Mail-Adresse. Ersetzt kein vollständiges Audit.
+Eine erste Barrierefreiheitsprüfung einer Webseite: ein Score von 100 und die ersten gefundenen Mängel, mit ihren Kriterien nach RGAA 4 und WCAG 2.2 und einem Korrekturhinweis auf Französisch. Die kostenlose Version führt 8 automatische Tests (axe-core) auf einer einzelnen Seite aus, ohne Konto und ohne E-Mail-Adresse. Ein Score von 100 bedeutet nicht, dass die Seite konform ist: ergänzen Sie ihn durch ein manuelles Audit. Das Audit von 100 Seiten ist kostenpflichtig. Oberfläche auf Französisch.
 Website: https://consentlab.eu/fr/scanner-accessibilite — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/scanner-d-accessibilite-consentlab.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Barrierefreiheit, RGAA, WCAG, Audit
 
 ### Tanaguru
@@ -222,10 +222,6 @@ Website: https://privacybadger.org/ — Eintrag: https://sustainableit-tools.isi
 ### Rondleiding Unlock My Data
 Startseite und geführte Tour von Unlock My Data, um eine App zu identifizieren, zu verstehen, was sie über Sie weiß und erhebt, und anschließend zu lernen, wie Sie Ihre persönlichen Daten bereinigen.
 Website: https://unlock-my-data.com/ — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/parcours-guide-unlock-my-data.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: Personenbezogene Daten, Privatsphäre, Rundgang
-
-### Scanner de cookies (ConsentLab)
-Analysiert online die Cookies und Tracker, die eine Seite vor der Einwilligung des Besuchers setzt, mit ihrer Laufzeit und den Trackern von Drittanbietern, und liefert einen DSGVO-Konformitätswert. Kostenlos, ohne Registrierung.
-Website: https://consentlab.eu/fr/scanner-cookies — Eintrag: https://sustainableit-tools.isit-europe.org/de/tools/scanner-de-cookies-consentlab.html — Typ: Werkzeug — Zielgruppe: Breite Öffentlichkeit / Einsteiger — Zugang: Kostenlos — Schlagwörter: DSGVO, Cookie, Datenschutz, CNIL
 
 ### uBlock Origin
 Inoffizielle Vorstellungsseite für uBlock Origin, eine kostenlose Browser-Erweiterung unter der Lizenz GPL-3.0, entwickelt von Raymond Hill. Sie blockiert Werbung, Tracker und schädliche Domains anhand von Filterlisten der Community. Die Vollversion läuft auf Firefox (Desktop und Android); uBlock Origin Lite deckt Chrome, Edge, Firefox und Safari ab.

@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-12-18. 369 ressources.
+Généré le 2026-12-18. 368 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -134,7 +134,7 @@ Référentiel général d'amélioration de l'accessibilité, publié par la DINU
 Site : https://www.numerique.gouv.fr/offre-accompagnement/reference-accessibilite-rgaa/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/rgaa.html — Type : Documentation — Public : Créateur contenu/Intermédiaire — Accès : Gratuit — Mots-clés : Accessibilité, Référentiel
 
 ### Scanner d'accessibilité (ConsentLab)
-Premier diagnostic d'accessibilité d'une page web en quelques secondes : score sur 100 et premiers problèmes détectés au regard du RGAA 4 et des WCAG 2.2 AA. Analyse statique d'une seule page, en français, gratuite, sans compte ni adresse e-mail. Ne remplace pas un audit complet.
+Premier diagnostic d'accessibilité d'une page web : score sur 100 et premiers défauts relevés, avec leurs critères RGAA 4 et WCAG 2.2 et une consigne de correction en français. La version gratuite lance 8 tests automatiques (moteur axe-core) sur une seule page, sans compte ni adresse e-mail. Un score de 100 ne signifie pas que la page est conforme : complétez par un audit manuel. L'audit de 100 pages est payant.
 Site : https://consentlab.eu/fr/scanner-accessibilite — Fiche : https://sustainableit-tools.isit-europe.org/outils/scanner-d-accessibilite-consentlab.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Accessibilité, RGAA, WCAG, Audit
 
 ### Site web "Design Accessible"
@@ -753,10 +753,6 @@ Site : https://github.com/LINCnil/pia — Fiche : https://sustainableit-tools.is
 ### Privacy bager
 Privacy Badger est une extension de navigateur gratuite créée par l'EFF, organisation de défense des droits numériques, pour bloquer les traqueurs invisibles. Elle est disponible pour Chrome, Firefox, Safari, Edge, Opera et Brave. Elle gère aussi les widgets de réseaux sociaux et le signal Global Privacy Control, et la page détaille son fonctionnement dans une FAQ.
 Site : https://privacybadger.org/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/privacy-bager.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : Data Privacy, Navigateur, Outils Bureautique
-
-### Scanner de cookies (ConsentLab)
-Analyse en ligne les cookies et traceurs qu'une page dépose avant le consentement de l'internaute, avec leurs durées et les traceurs tiers, puis donne un score de conformité RGPD. Gratuit, sans inscription.
-Site : https://consentlab.eu/fr/scanner-cookies — Fiche : https://sustainableit-tools.isit-europe.org/outils/scanner-de-cookies-consentlab.html — Type : Outil — Public : Tout public/débutant — Accès : Gratuit — Mots-clés : RGPD, Cookie, Data privacy, CNIL
 
 ### Suppression de comptes Unlock My Data
 Prépare des demandes d'effacement conformes au RGPD (article 17) pour les services que vous voulez quitter : e-mails pré-rédigés à envoyer depuis votre propre messagerie. Le site ne collecte rien, vous restez maître de l'envoi. Accède aux procédures de suppression de comptes.

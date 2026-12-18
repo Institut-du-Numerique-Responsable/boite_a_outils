@@ -4328,25 +4328,6 @@
    "ajoute_le": "2026"
   },
   {
-   "id": "scanner-de-cookies-consentlab",
-   "nom": "Scanner de cookies (ConsentLab)",
-   "description": "Analysiert online die Cookies und Tracker, die eine Seite vor der Einwilligung des Besuchers setzt, mit ihrer Laufzeit und den Trackern von Drittanbietern, und liefert einen DSGVO-Konformitätswert. Kostenlos, ohne Registrierung.",
-   "url": "https://consentlab.eu/fr/scanner-cookies",
-   "theme": "Datenschutz, Transparenz & Ethik",
-   "domaine": "Front-end",
-   "type": "Werkzeug",
-   "profil": "Breite Öffentlichkeit / Einsteiger",
-   "cout": "Kostenlos",
-   "tags": [
-    "DSGVO",
-    "Cookie",
-    "Datenschutz",
-    "CNIL"
-   ],
-   "lien_ok": "ok",
-   "verifie_le": "2026-12-04"
-  },
-  {
    "id": "ublock-origin",
    "nom": "uBlock Origin",
    "description": "Inoffizielle Vorstellungsseite für uBlock Origin, eine kostenlose Browser-Erweiterung unter der Lizenz GPL-3.0, entwickelt von Raymond Hill. Sie blockiert Werbung, Tracker und schädliche Domains anhand von Filterlisten der Community. Die Vollversion läuft auf Firefox (Desktop und Android); uBlock Origin Lite deckt Chrome, Edge, Firefox und Safari ab.",
@@ -5060,7 +5041,7 @@
   {
    "id": "scanner-d-accessibilite-consentlab",
    "nom": "Scanner d'accessibilité (ConsentLab)",
-   "description": "Eine erste Barrierefreiheitsprüfung einer Webseite in wenigen Sekunden: ein Score von 100 und die ersten Probleme nach RGAA 4 und WCAG 2.2 AA. Statische Analyse einer einzelnen Seite, auf Französisch, kostenlos, ohne Konto und ohne E-Mail-Adresse. Ersetzt kein vollständiges Audit.",
+   "description": "Eine erste Barrierefreiheitsprüfung einer Webseite: ein Score von 100 und die ersten gefundenen Mängel, mit ihren Kriterien nach RGAA 4 und WCAG 2.2 und einem Korrekturhinweis auf Französisch. Die kostenlose Version führt 8 automatische Tests (axe-core) auf einer einzelnen Seite aus, ohne Konto und ohne E-Mail-Adresse. Ein Score von 100 bedeutet nicht, dass die Seite konform ist: ergänzen Sie ihn durch ein manuelles Audit. Das Audit von 100 Seiten ist kostenpflichtig. Oberfläche auf Französisch.",
    "url": "https://consentlab.eu/fr/scanner-accessibilite",
    "theme": "Barrierefreiheit & Inklusion",
    "domaine": "Front-end",
@@ -5074,7 +5055,7 @@
     "Audit"
    ],
    "lien_ok": "ok",
-   "verifie_le": "2026-12-04"
+   "verifie_le": "2026-12-18"
   },
   {
    "id": "tanaguru",

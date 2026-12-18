@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — full catalogue
 
 Source: https://sustainableit-tools.isit-europe.org/en/ — Institute for Sustainable IT (ISIT).
-Generated on 2026-12-18. 355 resources.
+Generated on 2026-12-18. 354 resources.
 
 ## AI
 
@@ -216,7 +216,7 @@ General framework for improving accessibility (RGAA), published by DINUM, the Fr
 Website: https://www.numerique.gouv.fr/offre-accompagnement/reference-accessibilite-rgaa/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/rgaa.html — Type: Documentation — Audience: Content creator / Intermediate — Access: Free — Keywords: Accessibility, Referential
 
 ### Scanner d'accessibilité (ConsentLab)
-A first accessibility check of a web page in a few seconds: a score out of 100 and the first issues found against RGAA 4 and WCAG 2.2 AA. Static analysis of a single page, in French, free, with no account or email address. It does not replace a full audit.
+A first accessibility check of a web page: a score out of 100 and the first issues found, with their RGAA 4 and WCAG 2.2 criteria and a fix in French. The free version runs 8 automated tests (axe-core engine) on a single page, with no account or email address. A score of 100 does not mean the page conforms: follow up with a manual audit. The 100-page audit is paid. Interface in French.
 Website: https://consentlab.eu/fr/scanner-accessibilite — Entry: https://sustainableit-tools.isit-europe.org/en/tools/scanner-d-accessibilite-consentlab.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: Accessibility, RGAA, WCAG, Audit
 
 ### Tanaguru
@@ -1180,10 +1180,6 @@ Website: https://github.com/LINCnil/pia — Entry: https://sustainableit-tools.i
 ### Privacy bager
 Privacy Badger is a free browser extension made by the EFF, a digital rights nonprofit, to block hidden trackers. It is available for Chrome, Firefox, Safari, Edge, Opera and Brave. It handles social media widgets and the Global Privacy Control signal, and the page details how it works in a FAQ.
 Website: https://privacybadger.org/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/privacy-bager.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: Browser, Data privacy, Office Tool
-
-### Scanner de cookies (ConsentLab)
-Scans online the cookies and trackers a page sets before the visitor consents, with their lifetimes and the third-party trackers, then gives a GDPR compliance score. Free, no sign-up.
-Website: https://consentlab.eu/fr/scanner-cookies — Entry: https://sustainableit-tools.isit-europe.org/en/tools/scanner-de-cookies-consentlab.html — Type: Tool — Audience: General public / Beginner — Access: Free — Keywords: GDPR, Cookie, Data privacy, CNIL
 
 ### Ublock origin
 Unofficial presentation site for uBlock Origin, a free browser extension under the GPL-3.0 licence developed by Raymond Hill. It blocks ads, trackers and malicious domains using community-maintained filter lists. The full version runs on Firefox (desktop and Android); uBlock Origin Lite covers Chrome, Edge, Firefox and Safari.
