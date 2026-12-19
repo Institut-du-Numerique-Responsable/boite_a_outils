@@ -1,7 +1,7 @@
 # Boîte à outils du Numérique Responsable — catalogue intégral
 
 Source : https://sustainableit-tools.isit-europe.org/ — Institut du Numérique Responsable (INR).
-Généré le 2026-12-18. 373 ressources.
+Généré le 2026-12-19. 373 ressources.
 
 ## Accessibilité & inclusivité
 
@@ -786,7 +786,7 @@ Site : https://ublockorigin.com/fr — Fiche : https://sustainableit-tools.isit-
 
 ### BP-AIR
 Projet collaboratif proposant un cadre complet pour concevoir et exploiter des systèmes informatiques responsables. Combine un guide unifié de fondations théoriques et des recommandations pratiques réparties en six volets thématiques : gouvernance, mesure, conception durable, infrastructure, chaîne de valeur et déploiement — de la stratégie à la mise en œuvre et la communication.
-Site : https://institut-du-numerique-responsable.github.io/BP-AIR/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/bp-air.html — Type : Guide / Référentiel — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Architecture, Gouvernance, Infrastructure
+Site : https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/ — Fiche : https://sustainableit-tools.isit-europe.org/outils/bp-air.html — Type : Guide / Référentiel — Public : Informaticien/Expert — Accès : Gratuit — Mots-clés : Architecture, Gouvernance, Infrastructure
 
 ### Ecogine
 Ecogine est un moteur de recherche français, présenté comme écologique et animé par des bénévoles. La page d'accueil propose la recherche web et des raccourcis vers Wikipédia, les images, les cartes et l'actualité. Le site organise aussi un vote public pour répartir une dotation de 10 000 euros entre associations.

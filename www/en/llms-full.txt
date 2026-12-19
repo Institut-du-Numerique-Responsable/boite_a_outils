@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — full catalogue
 
 Source: https://sustainableit-tools.isit-europe.org/en/ — Institute for Sustainable IT (ISIT).
-Generated on 2026-12-18. 359 resources.
+Generated on 2026-12-19. 359 resources.
 
 ## AI
 
@@ -1221,7 +1221,7 @@ Website: https://aws.amazon.com/codeguru/profiler/ — Entry: https://sustainabl
 
 ### BP-AIR
 A collaborative project offering a comprehensive framework for designing and operating responsible IT systems. Combines a unified guide to theoretical foundations with practical recommendations across six themed areas: governance, measurement, sustainable design, infrastructure, value chain and deployment — from strategy through implementation and communication.
-Website: https://institut-du-numerique-responsable.github.io/BP-AIR/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/bp-air.html — Type: Guide / Framework — Audience: IT professional / Expert — Access: Free — Keywords: Architecture, Governance, Infrastructure
+Website: https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/ — Entry: https://sustainableit-tools.isit-europe.org/en/tools/bp-air.html — Type: Guide / Framework — Audience: IT professional / Expert — Access: Free — Keywords: Architecture, Governance, Infrastructure
 
 ### Click connect
 Clic Connect is a website of practical guides and accessible analyses on digital topics: web development, artificial intelligence, search engine optimization (SEO), social media and digital tools. It publishes articles by theme, such as cybersecurity, no-code tools and digital marketing, to help readers understand and master these subjects.
