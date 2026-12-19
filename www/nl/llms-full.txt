@@ -1,7 +1,7 @@
 # Sustainable IT Toolbox — volledige catalogus
 
 Bron: https://sustainableit-tools.isit-europe.org/nl/ — Institute for Sustainable IT (ISIT).
-Gegenereerd op 2026-12-18. 359 hulpmiddelen.
+Gegenereerd op 2026-12-19. 359 hulpmiddelen.
 
 ## AI
 
@@ -1061,7 +1061,7 @@ Website: https://aws.amazon.com/codeguru/profiler/ — Fiche: https://sustainabl
 
 ### BP-AIR
 Samenwerkingsproject dat een volledig kader biedt voor het ontwerpen en beheren van duurzame IT-systemen. Combineert een uniforme gids met theoretische grondslagen en praktische aanbevelingen binnen zes themagebieden: governance, meting, duurzaam ontwerp, infrastructuur, waardeketen en implementatie — van strategie tot uitvoering en communicatie.
-Website: https://institut-du-numerique-responsable.github.io/BP-AIR/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/bp-air.html — Type: Gids / Referentiekader — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Architectuur, Governance, Infrastructuur
+Website: https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/ — Fiche: https://sustainableit-tools.isit-europe.org/nl/tools/bp-air.html — Type: Gids / Referentiekader — Doelgroep: IT-professional / Expert — Toegang: Gratis — Trefwoorden: Architectuur, Governance, Infrastructuur
 
 ### Clic Connect
 Clic Connect is een website met praktische gidsen en toegankelijke analyses over digitale onderwerpen: webontwikkeling, kunstmatige intelligentie, zoekmachineoptimalisatie (SEO), sociale media en digitale tools. Het publiceert artikelen per thema, zoals cyberbeveiliging, no-codetools en digitale marketing, om deze onderwerpen te begrijpen en te beheersen.

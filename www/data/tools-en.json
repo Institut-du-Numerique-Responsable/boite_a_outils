@@ -5045,7 +5045,7 @@
    "id": "bp-air",
    "nom": "BP-AIR",
    "description": "A collaborative project offering a comprehensive framework for designing and operating responsible IT systems. Combines a unified guide to theoretical foundations with practical recommendations across six themed areas: governance, measurement, sustainable design, infrastructure, value chain and deployment — from strategy through implementation and communication.",
-   "url": "https://institut-du-numerique-responsable.github.io/BP-AIR/",
+   "url": "https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/",
    "theme": "References & guides",
    "domaine": "Reference",
    "type": "Guide / Framework",
