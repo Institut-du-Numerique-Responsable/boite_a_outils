@@ -67,6 +67,10 @@ RewriteRule ^(index\.php)?$ https://sustainableit-tools.isit-europe.org/themes/e
 RewriteCond %{QUERY_STRING} (^|&)cat=12(&|$)
 RewriteRule ^(index\.php)?$ https://sustainableit-tools.isit-europe.org/themes/conception-web.html? [L,R=301]
 
+# Les mots-clés (?hashtag=450) n'ont pas d'équivalent : ces URL doublaient l'accueil.
+RewriteCond %{QUERY_STRING} (^|&)hashtag=
+RewriteRule ^(index\.php)?$ https://sustainableit-tools.isit-europe.org/? [L,R=301]
+
 # Les fiches juridiques sont désormais des fiches ouvertes côté client.
 RewriteRule ^fiche-outils\.php$ https://sustainableit-tools.isit-europe.org/themes/juridique-et-reglementation.html? [L,R=301]
 
@@ -179,6 +183,12 @@ RewriteRule ^de/tools/state-design-system\.html$ https://sustainableit-tools.isi
 RewriteRule ^de/tools/digital-labor-code\.html$ https://sustainableit-tools.isit-europe.org/de/topics/referenzen-leitfaden.html [L,R=301]
 RewriteRule ^de/tools/etalab\.html$ https://sustainableit-tools.isit-europe.org/de/topics/referenzen-leitfaden.html [L,R=301]
 RewriteRule ^de/tools/ecodit\.html$ https://sustainableit-tools.isit-europe.org/de/topics/webdesign.html [L,R=301]
+
+# checkmycolours.com ne répond plus (erreur SSL 525) : fiche retirée du catalogue.
+RewriteRule ^outils/checkmycolor\.html$ https://sustainableit-tools.isit-europe.org/themes/accessibilite-inclusivite.html [L,R=301]
+RewriteRule ^en/tools/checkmycolor\.html$ https://sustainableit-tools.isit-europe.org/en/topics/accessibility-inclusion.html [L,R=301]
+RewriteRule ^nl/tools/checkmycolor\.html$ https://sustainableit-tools.isit-europe.org/nl/topics/toegankelijkheid-inclusie.html [L,R=301]
+RewriteRule ^de/tools/checkmycolor\.html$ https://sustainableit-tools.isit-europe.org/de/topics/barrierefreiheit-inklusion.html [L,R=301]
 
 # -------------------------------------------- fiches d'outils : outil trompeur
 # Fiche retirée le 2026-12-18 : le scanner de cookies de ConsentLab annonce une
