@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-blanc.svg">
+    <img src="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-couleur.svg" alt="Institut du Numérique Responsable" width="300">
+  </picture>
+</p>
+
 # Boîte à outils du Numérique Responsable
 
 [![Licence: MIT + CC BY 4.0](https://img.shields.io/badge/Licence-MIT%20%2B%20CC%20BY%204.0-yellow.svg)](https://creativecommons.org/licenses/by/4.0/)
