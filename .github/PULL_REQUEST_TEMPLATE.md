@@ -26,6 +26,14 @@ Décrivez brièvement les changements apportés.
 - [ ] Le lien est valide et répond en 200
 - [ ] J'ai rempli tous les champs obligatoires (id, nom, description, url, theme, tags, lien_ok, verifie_le)
 
+## Usage de l'IA
+
+<!-- Outil et modèle avec sa version, rôle, ce que vous avez relu ou testé. Sans IA, écrivez « aucune ». -->
+
+- Outil et modèle :
+- Rôle :
+- Relu ou testé par vous :
+
 ## Notes supplémentaires
 
 Ajoutez ici toute information utile pour les relecteurs.
